@@ -1,0 +1,112 @@
+{
+  "setId": "s329",
+  "videoId": "daily-s329",
+  "title": "Set 329",
+  "madeAt": "2026-11-29",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "18일부터 22일까지는 되는데, 금요일에 출발하면 회사에서 일찍 나와야 하거든. 그러니까 그냥 토요일 아침에 가면 안 될까?",
+      "text": "I can do the eighteenth through the twenty-second, but if we're flying out on a Friday, I'd have to leave work early, so can we just go Saturday morning instead?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Eighteenth to the twenty-second works for me, but a Friday flight means bailing on work early, so can we just do Saturday morning?"
+        },
+        {
+          "style": "formal",
+          "text": "I am available from the eighteenth through the twenty-second; however, a Friday departure would require me to leave work early. Would it be possible to depart on Saturday morning instead?"
+        }
+      ],
+      "note": "**the eighteenth through the twenty-second** 는 18일부터 22일까지라는 뜻으로, through 를 쓰면 마지막 날까지 들어갑니다. 캐주얼한 **bailing on work early** 는 회사를 일찍 빠져나온다는 말입니다.",
+      "situation": "친구랑 여행 일정 맞추기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "아니야, 나 괜찮아. 밥도 잘 먹고 잠도 잘 자고 다 좋아. 아니 뭐, 회사 일이 좀 정신없긴 한데, 그건 걱정 안 해도 돼, 알았지?",
+      "text": "Yeah, no, I'm fine, I'm eating, I'm sleeping, everything's good. I mean, work's been kind of crazy, but you don't need to worry about it, okay?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Nah, I'm good, really. Eating, sleeping, all fine. Work's been kinda nuts, but don't worry about it, okay?"
+        },
+        {
+          "style": "formal",
+          "text": "I am perfectly well, thank you. I am eating and sleeping properly, and everything is fine. Work has been rather hectic lately, but there is no need for you to worry about it."
+        }
+      ],
+      "note": "**Yeah, no** 는 상대가 걱정할 때 아니야 괜찮아 하고 안심시키는 말버릇입니다. **kind of crazy** 는 좀 정신없다, 장난 아니다 정도의 느낌입니다.",
+      "situation": "부모님 안부 전화에서 잘 지낸다고 둘러대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "정말 미안한데 나 이제 가 봐야 돼. 내일 아침 일찍 비행기라서, 오늘 밤에 짐 안 싸면 분명히 안 쌀 것 같거든.",
+      "text": "I'm so sorry, I have to get going. I've got an early flight tomorrow, and if I don't pack tonight, I know I'm just not gonna do it.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Ugh, sorry, I gotta run. Early flight tomorrow, and if I don't pack tonight, I know it's not gonna happen."
+        },
+        {
+          "style": "formal",
+          "text": "I do apologize, but I must leave now. I have an early flight tomorrow, and if I do not pack this evening, I am certain I will not do it at all."
+        }
+      ],
+      "note": "**get going** 은 이제 일어나 봐야겠다며 자리를 뜰 때 쓰는 말입니다. 캐주얼한 **I gotta run** 도 같은 뜻으로 아주 흔히 씁니다.",
+      "situation": "저녁 모임에서 먼저 일어날 구실 만들기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "이사를 갈까 말까 계속 왔다 갔다 해. 여기 월세가 좀 말도 안 되게 올랐는데, 이웃들이 정말 좋아서 다른 데 가서도 이런 이웃을 또 만날 수 있을지 모르겠어.",
+      "text": "I keep going back and forth on moving. The rent here's gotten kind of ridiculous, but I really like my neighbors, and I don't know if I'd find that again somewhere else.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Can't decide if I should move or not. Rent's gotten kinda insane, but I love my neighbors, and who knows if I'd find that anywhere else."
+        },
+        {
+          "style": "formal",
+          "text": "I have been uncertain about whether to move. The rent here has become rather excessive, but I am very fond of my neighbors, and I am not sure I would find the same elsewhere."
+        }
+      ],
+      "note": "**going back and forth** 는 마음을 못 정하고 이랬다저랬다 한다는 뜻입니다. **ridiculous** 는 값이 터무니없이 비쌀 때 자주 씁니다.",
+      "situation": "이사를 갈까 말까 고민 털어놓기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "저기, 또 귀찮게 해서 죄송한데요, 식기세척기 물이 아직도 안 빠져요. 지난주에 오셨던 기사님은 고쳤다고 하셨는데 증상이 똑같아요. 그래서 이번에는 다른 분을 좀 보내 주실 수 있을까요?",
+      "text": "Hey, sorry to bug you again, but the dishwasher still isn't draining. The guy who came out last week said he fixed it, but it's doing the exact same thing, so could you maybe send someone else this time?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Sorry, me again. Dishwasher's still not draining. The guy last week said it was fixed, but it's doing the same exact thing, so can you send somebody else this time?"
+        },
+        {
+          "style": "formal",
+          "text": "I apologize for contacting you again, but the dishwasher is still not draining. The technician who visited last week said he had repaired it, but the problem is exactly the same. Would you be able to send a different technician this time?"
+        }
+      ],
+      "note": "**bug** 는 동사로 쓰면 귀찮게 하다라는 뜻입니다. **came out** 은 기사가 집까지 출장 왔다는 말이고, **the exact same thing** 은 완전히 똑같은 증상이라는 뜻입니다.",
+      "situation": "집주인이랑 고장 난 것 고쳐 달라고 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "2번 한국어: 부모님께 하는 말인데 '네가 그거까지 걱정할 필요는 없어' 라고 해서 말투가 맞지 않음. '그건 걱정 안 해도 돼, 알았지?' 로 고침"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "setId": "s328",
+  "videoId": "daily-s328",
+  "title": "Set 328",
+  "madeAt": "2026-11-29",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "잠깐, 이거 우리 거 아니야. 주소는 우리 집인데 이름이 케빈으로 돼 있어. 집집마다 문 두드려 봐야 돼, 아니면 그냥 식당에 전화할까?",
+      "text": "Wait, this isn't ours. It's got our address on it, but the name says Kevin, so do I go knock on doors or should I just call the restaurant?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Hang on, this isn't ours. Our address, but it's for some Kevin? Do I knock on doors or just call the place?"
+        },
+        {
+          "style": "formal",
+          "text": "Hold on, this does not appear to be ours. It has our address on it, but the name says Kevin. Should I ask the neighbors, or would it be better to call the restaurant?"
+        }
+      ],
+      "note": "**It's got our address on it** 은 거기에 우리 주소가 적혀 있다는 말입니다. **knock on doors** 는 집집마다 문을 두드리며 찾아다닌다는 뜻입니다.",
+      "situation": "배달 시켰는데 엉뚱한 게 와서 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "애 재우는 데 한 시간 반은 걸렸는데, 살금살금 나오려는 순간 바닥이 삐걱해서 애가 또 말똥말똥 깼어. 그래서 지금은 너무 피곤해서 저녁 할 힘도 없어.",
+      "text": "It took me like an hour and a half to get her down, and the second I tried to sneak out, the floor creaked and she was wide awake again. So now I'm too tired to even make dinner.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Took me like an hour and a half to get her to sleep, then I tried sneaking out, the floor creaked, and boom, she's up again. Now I'm way too wiped to make dinner."
+        },
+        {
+          "style": "formal",
+          "text": "It took me approximately an hour and a half to get her to sleep, and the moment I tried to leave quietly, the floor creaked and she was fully awake again. As a result, I am now too tired even to prepare dinner."
+        }
+      ],
+      "note": "**get her down** 은 아이를 재운다는 뜻입니다. **the second** 는 ~하는 순간, **wide awake** 는 잠이 완전히 깬 상태를 말합니다.",
+      "situation": "아이 재우다가 진 빠진 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "이사 정말 도와주고 싶은데, 그 토요일엔 언니네 애들 봐 주기로 이미 말해 놨어. 다른 주말이었으면 무조건 갔지.",
+      "text": "I'd really love to help you move, but I already told my sister I'd watch her kids that Saturday. If it were any other weekend, I'd totally be there.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Ugh, I wish I could, but I'm babysitting my sister's kids that Saturday. Any other weekend and I'm totally there."
+        },
+        {
+          "style": "formal",
+          "text": "I would very much like to help you move, but I have already promised my sister that I would look after her children that Saturday. If it were any other weekend, I would certainly be there."
+        }
+      ],
+      "note": "**watch her kids** 는 아이들을 봐 준다는 뜻입니다. **I'd totally be there** 는 상황만 됐으면 당연히 갔을 거라는 말입니다.",
+      "situation": "친구 부탁을 부드럽게 거절하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "딱 한 편만 더 보자고 계속 그랬는데, 다음 편이 자꾸 저절로 시작되는 거야. 지금 새벽 두 시인데 여섯 시에 일어나야 돼.",
+      "text": "I kept telling myself just one more episode, but the next one just kept starting on its own, and now it's two in the morning and I have to be up at six.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "I was like, okay, one more episode, but it kept auto-playing the next one, and now it's 2 a.m. and I gotta be up at six."
+        },
+        {
+          "style": "formal",
+          "text": "I kept telling myself I would watch only one more episode, but the next one continued to start automatically. It is now two in the morning, and I have to be up at six."
+        }
+      ],
+      "note": "**kept telling myself** 는 속으로 계속 되뇌었다는 뜻입니다. **on its own** 은 저절로, 알아서라는 말입니다.",
+      "situation": "유튜브 보다가 시간 다 날린 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "자, 지난번엔 네가 골랐잖아. 그래서 버섯 다큐를 처음부터 끝까지 다 봤고. 그러니까 오늘은 내 차례야. 자막 있는 건 안 볼 거야.",
+      "text": "Okay, you picked last time, and we ended up watching that whole documentary about mushrooms. So tonight it's my turn, and I'm not watching anything with subtitles.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Come on, you picked last time and we sat through that whole mushroom documentary. Tonight's my pick, and no subtitles."
+        },
+        {
+          "style": "formal",
+          "text": "You chose last time, and we ended up watching that entire documentary about mushrooms. So tonight it is my turn, and I will not be watching anything with subtitles."
+        }
+      ],
+      "note": "**ended up watching** 은 어쩌다 보니 결국 보게 됐다는 뜻입니다. **it's my turn** 은 내 차례라는 말이고, casual 의 **sat through** 는 지루한 것을 끝까지 참고 봤다는 뜻입니다.",
+      "situation": "넷플릭스에서 뭐 볼지 정하다가 옥신각신하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "1번 casual 의 go knocking around 는 빈둥거리며 돌아다닌다는 뜻이라 집집마다 찾는다는 뜻이 아님 → knock on doors 로 고침",
+    "1번 formal 의 Excuse me 는 같이 사는 사람에게 하는 말과 안 맞음 → Hold on 으로 고침",
+    "3번 casual 이 text 와 앞부분(I'd love to help you move)이 겹침 → 더 짧은 구어로 새로 씀",
+    "4번 casual 의 I kept going 은 계속 봤다는 뜻으로도 읽혀 헷갈림 → I was like 로 고침",
+    "5번 formal 의 I would prefer not to 는 안 볼 거라는 단호한 뜻을 눅임 → I will not be watching 으로 고침"
+  ]
+}

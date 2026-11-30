@@ -1,0 +1,113 @@
+{
+  "setId": "s331",
+  "videoId": "daily-s331",
+  "title": "Set 331",
+  "madeAt": "2026-11-30",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "작동은 잘 돼요. 근데 솔직히 말하면 이제 배터리가 충전이 잘 안 돼서, 아마 거의 항상 충전기를 꽂아 두고 써야 할 거예요.",
+      "text": "It works fine, but I'll be honest, the battery doesn't really hold a charge anymore, so you'd probably have to keep it plugged in most of the time.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Works okay, but honestly the battery's pretty much shot, so you'd kinda have to leave it plugged in most of the time."
+        },
+        {
+          "style": "formal",
+          "text": "It functions properly, but to be candid, the battery no longer holds a charge well, so you would likely need to keep it plugged in most of the time."
+        }
+      ],
+      "note": "**hold a charge** 는 배터리가 충전된 상태를 유지한다는 뜻이에요. **I'll be honest** 는 솔직히 말하면 하고 아쉬운 얘기를 꺼낼 때 써요. casual 의 **shot** 은 완전히 맛이 갔다는 뜻이에요.",
+      "situation": "중고로 물건 팔면서 상태 솔직히 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "이모 고모들이 한 명도 빠짐없이 언제 결혼하냐고 물어봐서, 네 번째쯤 되니까 그냥 내년에 한다고 했어. 그래야 더 안 물어볼 것 같아서.",
+      "text": "Every single aunt asked me when I'm getting married, and by the fourth one I just started saying next year so they'd leave me alone.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "All my aunts kept asking when I'm getting married, and by aunt number four I was just like, next year, so they'd drop it."
+        },
+        {
+          "style": "formal",
+          "text": "Each of my aunts asked me when I intend to marry, and by the fourth one I simply began answering next year so that they would stop asking."
+        }
+      ],
+      "note": "**leave me alone** 은 나 좀 가만히 내버려 두라는 뜻이에요. **every single** 은 every 를 강조해서 하나도 빠짐없이라는 느낌을 줘요. casual 의 **drop it** 은 그 얘기를 그만두다예요.",
+      "situation": "친척들 모인 자리에서 질문 공세 받은 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "2시에 배송 완료됐다고 나오는데, 나 하루 종일 집에 있었거든. 그러니까 다른 집에 두고 갔거나 누가 들고 간 거야.",
+      "text": "It says it was delivered at two, but I've been home all day, so either they left it at the wrong house or somebody walked off with it.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Tracking says it got dropped off at two, but I've been here all day, so they either left it at the wrong place or somebody swiped it."
+        },
+        {
+          "style": "formal",
+          "text": "According to the tracking, it was delivered at two o'clock, but I have been at home all day, so either it was left at the wrong address or someone has taken it."
+        }
+      ],
+      "note": "**walked off with** 는 남의 물건을 슬쩍 가져가 버렸다는 뜻이에요. **either ... or** 로 둘 중 하나라고 추측할 수 있어요. casual 의 **swiped** 도 훔쳐 갔다는 구어예요.",
+      "situation": "택배가 안 와서 답답한 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "늦어서 정말 미안해요. 밤사이에 폰이 꺼져서 알람이 아예 안 울렸고, 옆집 개가 짖기 시작할 때까지 못 일어났어요.",
+      "text": "I'm so sorry I'm late. My phone died overnight, so my alarm never went off, and I didn't wake up till my neighbor's dog started barking.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Sorry, sorry, I know I'm late. My phone died last night so no alarm, and I only woke up when the neighbor's dog started going off."
+        },
+        {
+          "style": "formal",
+          "text": "I sincerely apologize for being late. My phone lost power overnight, so my alarm did not go off, and I did not wake up until my neighbor's dog began barking."
+        }
+      ],
+      "note": "**my phone died** 는 폰 배터리가 나가서 꺼졌다는 뜻이에요. 알람이 울렸다는 **went off** 라고 해요. casual 의 **going off** 는 개가 막 짖어 대다라는 뜻이에요.",
+      "situation": "늦잠 자서 늦은 이유 둘러대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "아드님도 올해 피터슨 선생님 반이에요? 우리 애는 수학을 하나도 모르겠다는 소리를 맨날 하면서 와요. 선생님 때문인지 그냥 애가 집중을 안 해서 그런지 모르겠어요.",
+      "text": "Does your son have Mr. Peterson this year too? Mine keeps coming home saying he doesn't get any of the math, and I can't tell if it's the teacher or if he's just not paying attention.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Your son got Mr. Peterson this year too? Mine keeps coming home like, I don't get any of this math, and I can't tell if it's the teacher or he's just zoning out."
+        },
+        {
+          "style": "formal",
+          "text": "Is your son also in Mr. Peterson's class this year? Mine frequently comes home saying that he does not understand any of the math, and I cannot tell whether it is the teacher or whether he is simply not paying attention."
+        }
+      ],
+      "note": "**have Mr. Peterson** 은 그 선생님 수업을 듣는다는 뜻이에요. **I can't tell if** 는 ~인지 잘 모르겠다예요. casual 의 **zoning out** 은 멍하니 딴생각한다는 뜻이에요.",
+      "situation": "애들 학교 얘기 나누기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "3번 note 에서 별표로 감싼 **either A or B** 는 문장에 그대로 나오지 않아서, 문장에 실제로 있는 형태인 **either ... or** 로 바꿈",
+    "5번 casual 의 going he doesn't get the math 는 going 뒤에 남의 말을 3인칭으로 옮겨 붙여 어색해서, 아이가 한 말을 그대로 옮기는 like, I don't get any of this math 로 고침"
+  ]
+}

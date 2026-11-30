@@ -1,0 +1,117 @@
+{
+  "setId": "s330",
+  "videoId": "daily-s330",
+  "title": "Set 330",
+  "madeAt": "2026-11-30",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "너 회사 그만둘 때 다른 데 이미 구해 놓고 나온 거야, 아니면 그냥 나온 거야? 나도 진짜 그만두고 싶은데, 월급 없이 두어 달 넘게 버틸 자신이 없어서.",
+      "text": "Did you already have another job when you quit, or did you just leave? Because I really want out, but I don't think I could go more than a couple of months without a paycheck.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "When you quit, did you have something lined up, or did you just walk? I really wanna get out, but I dunno if I could last more than a couple months with no paycheck."
+        },
+        {
+          "style": "formal",
+          "text": "When you resigned, had you already secured another position, or did you simply leave? I would very much like to leave my job, but I do not believe I could manage more than a couple of months without a salary."
+        }
+      ],
+      "note": "**want out** 은 지금 있는 자리에서 빠져나오고 싶다는 뜻이에요. **paycheck** 는 월급을 가리키는 일상적인 말이에요. casual 의 **lined up** 은 다음 일을 미리 잡아 뒀다는 뜻이고, **just walk** 는 미련 없이 그냥 나와 버렸다는 말이에요.",
+      "situation": "회사를 그만둘까 고민된다고 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "내 폰이 배터리 한 40퍼센트쯤에서 자꾸 꺼져. 배터리 넉넉하게 남았다고 나오다가 그냥 꺼져 버려서, 이제는 충전기 없으면 집 밖에 못 나가.",
+      "text": "My phone keeps dying at like forty percent. It says there's plenty of battery left, and then it just turns off, so now I can't leave the house without a charger.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Ugh, my phone's been dying at forty percent. Says there's tons left, then boom, it's off. Can't go anywhere without a charger now."
+        },
+        {
+          "style": "formal",
+          "text": "My phone repeatedly shuts down when the battery is at approximately forty percent. It indicates that there is ample charge remaining and then simply turns off, so I am now unable to leave the house without a charger."
+        }
+      ],
+      "note": "**keeps dying** 은 기계나 배터리가 자꾸 꺼진다는 뜻이에요. 숫자 앞의 **like** 는 대충 그쯤이라는 말버릇이에요.",
+      "situation": "폰이 자꾸 이상하다고 설명하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "나 그 도자기 수업 등록했던 거 기억나? 처음 세 번은 갔는데, 일 때문에 한 번 빠지고 나니까 너무 뒤처진 것 같아서 다시 못 가겠더라. 그러니까 200달러 내고 삐뚤어진 그릇 하나 건진 셈이야.",
+      "text": "I signed up for that pottery class, remember? I went to the first three, but then I missed one because of work, and after that I felt too far behind to go back. So I basically paid two hundred dollars for one lopsided bowl.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Remember that pottery class I signed up for? Went to the first three, then missed one 'cause of work, and after that I felt way too far behind to go back. So yeah, I basically paid two hundred bucks for one wonky bowl."
+        },
+        {
+          "style": "formal",
+          "text": "Do you recall that I enrolled in that pottery class? I attended the first three sessions, but then I missed one due to work, and afterward I felt too far behind to return. In essence, I paid two hundred dollars for a single uneven bowl."
+        }
+      ],
+      "note": "**too far behind** 는 남들보다 너무 뒤처졌다는 뜻이에요. **lopsided** 는 한쪽으로 기울어 삐뚤어진 모양을 말하고, **basically** 는 따지고 보면 결국 그렇다는 느낌이에요.",
+      "situation": "새 취미를 시작했다가 흐지부지된 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "드디어 무릎 병원 가서 봤는데, 별거 아니래. 의사가 몇 주만 달리기 쉬라고 하더라. 근데 솔직히 그 말 은근히 기다리고 있었어.",
+      "text": "So I finally got my knee looked at, and it's nothing serious. The doctor just told me to stop running for a few weeks, which, honestly, I was kind of hoping he'd say.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Got my knee checked, finally. It's fine. Doc said no running for a few weeks, and honestly? Kinda what I wanted to hear."
+        },
+        {
+          "style": "formal",
+          "text": "I finally had my knee examined, and it is nothing serious. The doctor simply advised me to refrain from running for a few weeks, which, to be candid, was rather what I had hoped he would say."
+        }
+      ],
+      "note": "**got my knee looked at** 은 무릎을 남에게 봐 달라고 했다는 뜻으로, 병원에서 진찰받았다는 말이에요. **nothing serious** 는 별거 아니라는 뜻이에요.",
+      "situation": "병원 갔다 온 얘기 가볍게 하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "우리 개가 또 집배원 아저씨한테 짖기 시작했어. 매일 똑같은 사람인데 왜 그러는지 모르겠어. 자기가 짖어서 그 아저씨를 쫓아낸다고 생각하는 게 좋은가 봐.",
+      "text": "Our dog's started barking at the mail carrier again, which makes no sense, because it's the same guy every single day. I think she just likes thinking she's the one who makes him leave.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "The dog's back to barking at the mail guy, which makes zero sense, 'cause it's the same dude every single day. I think she just likes thinking she's the one making him leave."
+        },
+        {
+          "style": "formal",
+          "text": "Our dog has begun barking at the mail carrier once again, which is quite puzzling, as it is the same gentleman each and every day. I believe she simply enjoys thinking that she is the one who causes him to leave."
+        }
+      ],
+      "note": "**makes no sense** 는 말이 안 된다, 이해가 안 된다는 뜻이에요. **every single day** 는 every day 를 강조해서 하루도 빠짐없이라는 느낌을 줘요.",
+      "situation": "키우는 강아지나 고양이 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "1번 note: **go without a paycheck** 는 영어 문장에 붙어서 나오지 않음(go more than a couple of months without a paycheck 으로 떨어져 있음). 실제로 나오는 표현으로 바꿈",
+    "2번 casual: At like forty percent 를 문장 맨 앞에 둔 것은 말이라기보다 글 같은 어순이라, 더 짧은 구어로 새로 씀",
+    "3번 casual: way too behind 는 어색함. way too far behind 로 고침",
+    "4번 casual: 앞부분이 text 와 거의 같아서(Finally got my knee... nothing serious) 더 짧고 끊어지는 구어로 새로 씀",
+    "4번 formal: is somewhat what I had been hoping he would say 는 시제와 어순이 어색해서 was rather what I had hoped he would say 로 고침",
+    "4번 ko: 좀 그 말 듣고 싶었어 는 어순이 번역투라 그 말 은근히 기다리고 있었어 로 고침"
+  ]
+}

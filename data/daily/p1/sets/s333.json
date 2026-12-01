@@ -1,0 +1,116 @@
+{
+  "setId": "s333",
+  "videoId": "daily-s333",
+  "title": "Set 333",
+  "madeAt": "2026-12-01",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "애가 같은 책을 여섯 번은 읽게 했는데, 한 장 건너뛰려고 할 때마다 딱 걸렸어. 그래서 겨우 잠들었을 땐 나도 애 옆 바닥에 거의 뻗어 있었어.",
+      "text": "She made me read the same book like six times, and every time I tried to skip a page she caught me, so by the time she finally fell asleep I was basically passed out on the floor next to her.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Had me read the same book like six times, and any time I tried skipping a page she'd catch me, so by the time she finally crashed I was pretty much out cold on the floor next to her."
+        },
+        {
+          "style": "formal",
+          "text": "She had me read the same book about six times, and each time I tried to skip a page, she noticed. By the time she finally fell asleep, I was practically asleep on the floor beside her."
+        }
+      ],
+      "note": "**made me read** 는 억지로 읽게 했다는 뜻이에요. **passed out** 은 기절하듯 곯아떨어졌다는 말이고, casual의 **out cold** 도 같은 뜻이에요.",
+      "situation": "아이 재우다가 진 빠진 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "싱크대 고치는 법 찾으려고 유튜브 들어간 건데, 어떤 남자가 낡은 차 고치는 영상이 뜨는 바람에 그런 걸 네 개쯤 보고 말았어. 아 참, 싱크대는 아직도 물 새.",
+      "text": "I only went on YouTube to figure out how to fix the sink, but then it showed me this video of a guy fixing up an old car, and I ended up watching like four of those. The sink's still leaking, by the way.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Went on YouTube just to figure out the sink, and then it hit me with this guy fixing up an old car, and I ended up watching like four of 'em. Sink's still leaking, by the way."
+        },
+        {
+          "style": "formal",
+          "text": "I only went on YouTube to learn how to repair the sink, but it then suggested a video of a man restoring an old car, and I ended up watching about four of them. The sink is still leaking, incidentally."
+        }
+      ],
+      "note": "**ended up watching** 은 그럴 생각이 없었는데 결국 보게 됐다는 뜻이에요. **by the way** 는 말끝에 덧붙일 때 아 참, 그나저나 정도로 써요.",
+      "situation": "유튜브 보다가 시간 다 날린 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "부모님 근처로 이사 갈까 생각 중인데, 나 미친 걸까? 아니, 부모님도 나이 드시고 애들 키우는 데도 진짜 도움이 될 텐데, 그러면 새 직장을 구해야 하잖아. 내가 그럴 준비가 됐는지 모르겠어.",
+      "text": "Do you think I'm crazy for thinking about moving closer to my parents? I mean, they're getting older and it'd really help with the kids, but I'd have to find a new job, and I don't know if I'm ready for that.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Am I nuts for thinking about moving closer to my parents? Like, they're getting older and it'd be a huge help with the kids, but I'd need a new job, and I dunno if I'm ready for that."
+        },
+        {
+          "style": "formal",
+          "text": "Do you think it would be unreasonable of me to consider moving closer to my parents? They are getting older, and it would be very helpful with the children, but I would need to find a new position, and I am not certain I am ready for that."
+        }
+      ],
+      "note": "**Do you think I'm crazy for** 는 내가 이러는 게 이상한지 물을 때 써요. casual의 **nuts** 도 crazy와 같은 뜻이고, **I mean** 은 앞말을 풀어 설명할 때 붙여요.",
+      "situation": "이사를 갈까 말까 고민 털어놓기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "있잖아, 우리 팀에 무슨 메일이든 전체 답장하는 사람이 있거든. 그냥 고맙다는 말만 할 때도. 근데 오늘 전 직원한테 간 메일에다 그걸 한 거야. 그러고 나서 미안하다고 또 전체 메일을 보냈어.",
+      "text": "Okay, so there's this guy on my team who hits reply all on everything, even when it's just to say thanks, and today he did it on an email that went to the whole company. And then he sent another one to everyone to say sorry.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Okay, so this guy on my team hits reply all on literally everything, even just to say thanks, and today he did it on an email to the whole company. Then he sent everyone another one saying sorry."
+        },
+        {
+          "style": "formal",
+          "text": "There is a colleague on my team who uses reply all for every message, even simply to say thank you, and today he did so on an email that had been sent to the entire company. He then sent a further message to everyone to apologize."
+        }
+      ],
+      "note": "**reply all** 은 메일의 전체 답장이에요. **even when it's just to say thanks** 는 그냥 고맙다고 할 때조차라는 뜻이에요.",
+      "situation": "회사 사람 때문에 짜증난 걸 친구한테 털어놓기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "이번 주말에 드디어 차고를 정리했어. 오후 한나절이면 끝날 줄 알았는데, 옛날 물건이 자꾸 나와서 그때마다 들여다보느라 반밖에 못 했어. 그래도 고등학교 졸업앨범을 찾아서 재밌긴 했어.",
+      "text": "We finally cleaned out the garage this weekend. It was supposed to take one afternoon, but we kept finding old stuff and stopping to look at it, so we only got through half. But hey, I found my high school yearbook, so that was fun.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Finally got the garage cleaned out this weekend. Was supposed to take one afternoon, but we kept finding old stuff and stopping to look, so we only got halfway. Hey, I found my high school yearbook though, so that was fun."
+        },
+        {
+          "style": "formal",
+          "text": "We finally cleaned out the garage this weekend. It was meant to take one afternoon, but we kept finding old belongings and stopping to look at them, so we only completed half. However, I did find my high school yearbook, which was fun."
+        }
+      ],
+      "note": "**was supposed to** 는 원래 그러기로 했는데 실제로는 안 됐을 때 써요. **But hey** 는 그래도 좋은 점을 꺼낼 때 붙이는 말이에요.",
+      "situation": "친구한테 주말에 뭐 했는지 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "1번 formal: nearly unconscious 는 정말 의식을 잃은 것처럼 들려 뜻이 달라짐. practically asleep 으로 고침",
+    "1번 한국어: 읽어 달라고 해서 ~ 딱 걸렸어 는 앞뒤가 이어지지 않음. 여섯 번은 읽게 했는데 로 고쳐 made me read 와 맞춤",
+    "2번 casual: btw 는 글자로 쓰는 줄임말이라 소리내어 말하는 문장에 맞지 않음. by the way 로 고침",
+    "2번 한국어: 싱크대는 아직도 새 는 주어가 어색함. 싱크대는 아직도 물 새 로 고침",
+    "5번 formal: which was enjoyable 은 지나치게 딱딱하고 어색함. which was fun 으로 고침"
+  ]
+}

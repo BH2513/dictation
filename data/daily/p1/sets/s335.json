@@ -1,0 +1,115 @@
+{
+  "setId": "s335",
+  "videoId": "daily-s335",
+  "title": "Set 335",
+  "madeAt": "2026-12-01",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "배송 조회하면 화요일부터 계속 배송 중이라고만 떠. 전화할 때마다 하루만 더 기다려 보래. 이쯤 되니까 그냥 어디 트럭 안에 처박혀 있는 거 아닌가 싶어.",
+      "text": "The tracking's been saying out for delivery since Tuesday, and every time I call they tell me to give it one more day, so I'm starting to think it's just sitting in a truck somewhere.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Tracking's said out for delivery since Tuesday, and every time I call they're like, give it one more day. I bet it's just sitting in a truck somewhere."
+        },
+        {
+          "style": "formal",
+          "text": "The tracking information has shown the package as out for delivery since Tuesday, and each time I call, I am told to wait one more day, so I am beginning to suspect that it is simply sitting in a truck somewhere."
+        }
+      ],
+      "note": "**out for delivery** 는 택배 조회에 뜨는 배송 출발, 배송 중이라는 뜻이에요. **give it one more day** 는 하루만 더 기다려 보라는 말로, give it + 시간 꼴로 자주 써요.",
+      "situation": "택배가 안 와서 답답한 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "아, 차는 괜찮아. 그냥 이상한 소리가 좀 나서 월요일에 정비소에 맡기려고. 근데 아빠한테는 말 안 해도 돼. 말하면 괜히 여기까지 차 몰고 오려고 하실 거야.",
+      "text": "Oh, the car's fine, it's just making a weird noise, so I'm taking it in on Monday. You don't need to tell Dad, though, because he'll just want to drive all the way up here.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Nah, car's fine, just making a weird noise, so I'm taking it in Monday. No need to tell Dad, though, he'll just wanna drive all the way up here."
+        },
+        {
+          "style": "formal",
+          "text": "The car is fine; it is simply making an unusual noise, so I am taking it to the shop on Monday. There is no need to tell Dad, however, as he will only want to drive all the way up here."
+        }
+      ],
+      "note": "**taking it in** 은 차를 정비소에 맡긴다는 뜻으로, 정비소라는 말 없이도 통해요. **drive all the way up here** 는 먼 길을 일부러 여기까지 차를 몰고 온다는 느낌이에요.",
+      "situation": "부모님 안부 전화에서 잘 지낸다고 둘러대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "윗집 남자가 밤 열한 시쯤에 운동을 하기 시작해서 천장이 통째로 흔들려. 올라가서 한마디 하고 싶은데, 별걸 다 따지는 이웃은 되기 싫어서.",
+      "text": "The guy upstairs has started working out at like eleven at night, so the whole ceiling shakes. I'd go up and say something, but I don't want to be the neighbor who complains about everything.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Upstairs guy's started working out around eleven at night, and the whole ceiling shakes. I'd go say something, but I don't wanna be that neighbor who complains about everything."
+        },
+        {
+          "style": "formal",
+          "text": "The gentleman who lives upstairs has begun exercising at around eleven o'clock at night, which causes the entire ceiling to shake. I would go up and mention it, but I do not wish to be the neighbor who complains about everything."
+        }
+      ],
+      "note": "**say something** 은 불만이 있을 때 한마디 한다는 뜻이에요. **at like eleven** 처럼 like 를 숫자 앞에 붙이면 대략 그쯤이라는 느낌이 돼요.",
+      "situation": "층간소음 때문에 힘들다고 하소연하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "잠깐, 그럼 너희 둘 아직 사귀는 거야? 지난번에 봤을 때는 같이 살 얘기까지 하더니, 그 뒤로 아무 소식이 없어서.",
+      "text": "Wait, so are you two still together? Because last time I saw you, you were talking about moving in, and then I just never heard anything.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Hold on, you two still together? Last I saw you, you were talking about moving in, and then I never heard a thing."
+        },
+        {
+          "style": "formal",
+          "text": "Just so I understand, are the two of you still together? When I last saw you, you were discussing moving in together, and after that I never heard anything further."
+        }
+      ],
+      "note": "**still together** 는 커플이 아직 사귄다는 뜻이에요. **moving in** 은 연인이 한집으로 들어가 같이 살기 시작한다는 말이에요.",
+      "situation": "오랜만에 만난 친구한테 근황 묻기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "이번 주말에 차 타고 호수 가려고 했는데, 눈 온다고 해서 그냥 집에 있기로 했어. 근데 솔직히 나는 그것도 나쁘지 않아.",
+      "text": "We were going to drive up to the lake this weekend, but they're saying it's gonna snow, so we're just staying home, which honestly I'm kind of okay with.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Lake trip's off this weekend. They're saying it's gonna snow, so we're just staying home, and honestly I'm kinda okay with that."
+        },
+        {
+          "style": "formal",
+          "text": "We had planned to drive up to the lake this weekend, but snow is in the forecast, so we will be staying home, which, to be honest, I am quite content with."
+        }
+      ],
+      "note": "**they're saying** 은 일기예보나 사람들이 그러더라는 뜻으로 써요. **kind of okay with** 는 그럭저럭 괜찮다, 나쁘지 않다는 말이에요.",
+      "situation": "날씨 때문에 계획 바꾼 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "1번 casual: It's said 는 '그렇다고들 한다'로도 읽혀 순간 헷갈리므로 Tracking's said 로 주어를 살리고, 끝을 more casual 하게 다듬었다",
+    "3번 note: '대략, 한 그쯤이라는' 이 어색한 한국어라 '대략 그쯤이라는' 으로 고쳤다",
+    "4번 formal: Forgive me 는 사과하는 말이라 Wait 의 뜻(잠깐, 그러니까)과 어긋나 Just so I understand 로 바꿨다",
+    "5번 formal: rather comfortable with 는 이 자리에서 어색해 quite content with 로 바꿨다"
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "setId": "s334",
+  "videoId": "daily-s334",
+  "title": "Set 334",
+  "madeAt": "2026-12-01",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "너 걔 진짜 마음에 들 거야. 근데 걔가 등산에 완전 빠져 있어서 주말을 거의 산에서 보내거든. 그러니까 너 밖에 나가 돌아다니는 거 별로 안 좋아하면 처음부터 미리 말해 둬.",
+      "text": "I think you'd really like her. She's super into hiking, though, like it's basically her whole weekend, so if you're not an outdoors person, maybe say so early on.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "You'd totally like her. She's big on hiking though, it's pretty much her whole weekend, so if you're not an outdoors person, maybe mention that early."
+        },
+        {
+          "style": "formal",
+          "text": "I believe you would genuinely like her. She is, however, very enthusiastic about hiking; it essentially takes up her entire weekend, so if you are not an outdoors person, you may wish to mention that early on."
+        }
+      ],
+      "note": "**super into** 는 무언가에 푹 빠져 있다는 뜻입니다. **an outdoors person** 은 등산이나 캠핑처럼 밖에서 하는 활동을 좋아하는 사람을 말합니다.",
+      "situation": "친구 소개팅 주선하면서 상대가 어떤 사람인지 설명하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "치킨 팟타이 시켰는데 웬 소고기 샐러드가 왔어. 그래서 전화했더니 제대로 된 걸로 다시 보내 준다고 했거든? 근데 그게 벌써 한 시간 전이야. 그래서 지금 그냥 샐러드 먹고 있어.",
+      "text": "I ordered the chicken pad thai and they sent me some kind of beef salad, so I called, and they said they'd send the right one, but that was an hour ago, so now I'm just eating the salad.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Got beef salad instead of my pad thai. Called, they said they'd send the right one, but that was an hour ago, so yeah, I'm eating the salad."
+        },
+        {
+          "style": "formal",
+          "text": "I ordered the chicken pad thai, but I received a beef salad instead. I called the restaurant, and they said they would send the correct dish; however, that was an hour ago, so I am now eating the salad."
+        }
+      ],
+      "note": "**some kind of** 는 정체를 잘 모르는 것을 가리킬 때 쓰는 말로, 한국어의 웬 이나 무슨 에 가깝습니다. **the right one** 은 원래 받았어야 할 제대로 된 것을 말합니다.",
+      "situation": "배달 시켰는데 엉뚱한 게 와서 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "내 폰이 자꾸 저 혼자 뭘 해. 내려놨다가 다시 들어 보면 앱이 세 개나 열려 있고 상사한테 아무 글자나 잔뜩 보내 놨더라. 아무래도 화면이 맛이 가나 봐.",
+      "text": "My phone keeps doing stuff on its own. Like I'll put it down, and when I pick it up again it's opened three apps and texted my boss a bunch of random letters, so I think the screen's going.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Something's up with my phone, it does stuff by itself. I'll set it down, pick it back up, and it's opened three apps and texted my boss a bunch of random letters. Pretty sure the screen's going."
+        },
+        {
+          "style": "formal",
+          "text": "My phone continues to act on its own. For instance, I will set it down, and when I pick it up again, it has opened three applications and sent my manager several random letters, so I believe the screen is failing."
+        }
+      ],
+      "note": "**on its own** 은 누가 건드리지 않았는데 저절로 라는 뜻입니다. **the screen's going** 처럼 기계에 going 을 쓰면 고장 나기 시작했다는 뜻이 됩니다.",
+      "situation": "폰이 자꾸 이상하다고 설명하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "솔직히? 색은 너한테 진짜 잘 어울리는데 어깨가 좀 끼어. 한 치수 큰 거 있으면 나라면 바꿀 것 같아.",
+      "text": "Honestly? The color looks great on you, but it's kind of tight across the shoulders, so if they have it a size up, I'd swap it.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Real talk? That color's great on you, but it's kinda tight in the shoulders, so I'd swap it for a size up if they've got one."
+        },
+        {
+          "style": "formal",
+          "text": "To be honest, the color suits you very well, but it is somewhat tight across the shoulders, so if they have it in the next size up, I would exchange it."
+        }
+      ],
+      "note": "**a size up** 은 지금보다 한 치수 큰 것입니다. **swap** 은 다른 것으로 바꾸다 라는 뜻으로, 가게에서 교환할 때 일상적으로 씁니다.",
+      "situation": "친구가 산 옷 어떠냐고 물었을 때 솔직하게 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "다이어트 진짜 잘하고 있었는데, 회사 동료가 금요일마다 도넛을 사 오기 시작한 거야. 반만 먹어야지 하고 계속 다짐했는데, 어떻게 됐을지 알잖아.",
+      "text": "I was doing so well on my diet, but then my coworker started bringing in donuts every Friday, and I kept telling myself I'd just have half, and you know how that goes.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "My diet was going great till my coworker started bringing donuts in every Friday. I kept saying I'd just have half, and yeah, you know how that goes."
+        },
+        {
+          "style": "formal",
+          "text": "I was making excellent progress on my diet, but then my colleague began bringing in donuts every Friday. I kept telling myself I would only have half, and I am sure you can imagine how that went."
+        }
+      ],
+      "note": "**you know how that goes** 는 결과가 뻔하다는 것을 상대도 안다는 듯이 말을 맺을 때 씁니다. **kept telling myself** 는 속으로 계속 다짐했다는 뜻입니다.",
+      "situation": "다이어트가 또 실패한 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "2번 casual 이 text 와 앞부분(I ordered chicken pad thai)이 겹쳐서, 받은 것부터 말하는 더 짧은 구어로 바꿈"
+  ]
+}

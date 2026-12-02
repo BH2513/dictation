@@ -1,0 +1,114 @@
+{
+  "setId": "s337",
+  "videoId": "daily-s337",
+  "title": "Set 337",
+  "madeAt": "2026-12-03",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "사람이 그렇게 꽉 찰 줄 알았으면 그냥 집에서 커피 타 마셨을 텐데, 이미 거기까지 걸어가 버렸잖아. 그래서 결국 내내 업무 통화하는 어떤 남자랑 합석했어.",
+      "text": "If I'd known it was gonna be that packed, I would've just made coffee at home, but we'd already walked all the way there, so we ended up sharing a table with this guy who was on a work call the whole time.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Had no idea it'd be that packed, or I'd have just made coffee at home. But we'd already walked all the way there, so we ended up sharing a table with some guy who was on a work call the whole time."
+        },
+        {
+          "style": "formal",
+          "text": "Had I known it would be so crowded, I would simply have made coffee at home; however, we had already walked the entire way there, so we ended up sharing a table with a man who was on a work call the entire time."
+        }
+      ],
+      "note": "**packed** 는 사람이 발 디딜 틈 없이 꽉 찬 상태를 말해요. **ended up** 은 원래 계획과 달리 결국 그렇게 됐다는 뜻이에요.",
+      "situation": "카페에 자리가 없어서 헤맨 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "솔직히 별거 없었어. 토요일에 동생 이사 도와주기로 했는데 트럭 예약이 펑크 나서, 그냥 하루 종일 박스만 쌌어. 이제 진짜 이사는 다음 주말에 해야 돼.",
+      "text": "Not much, honestly. I was supposed to help my brother move on Saturday, but the truck rental fell through, so we just spent the whole day packing boxes, and now we have to do the actual move next weekend.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Eh, not a lot. I was gonna help my brother move Saturday, but the truck rental fell through, so we just packed boxes all day, and now we've gotta do the real move next weekend."
+        },
+        {
+          "style": "formal",
+          "text": "Not a great deal, to be honest. I was meant to help my brother move on Saturday, but the truck rental fell through, so we spent the entire day packing boxes, and now we will need to do the actual move next weekend."
+        }
+      ],
+      "note": "**fell through** 는 약속이나 계획이 막판에 틀어져 없던 일이 됐다는 뜻이에요. **the actual move** 는 짐 싸기가 아니라 진짜로 옮기는 날을 가리켜요.",
+      "situation": "친구한테 주말에 뭐 했는지 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "그러니까 팀장님이 숫자 몇 개가 빠졌다고 보고서를 통째로 다시 하라는 거야. 그 숫자는 데이브가 나한테 보내 주기로 한 거였거든. 근데 정작 데이브는 회의 내내 가만히 앉아서 한마디도 안 했어.",
+      "text": "So my manager asked me to redo the whole report because some numbers were missing, but those were the numbers Dave was supposed to send me, and he just sat there in the meeting and didn't say a word.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "My manager wants me to redo the whole report since some numbers were missing, but Dave was supposed to send me those, and he just sat there in the meeting and said nothing."
+        },
+        {
+          "style": "formal",
+          "text": "My manager asked me to redo the entire report because some figures were missing; however, those were the figures Dave was supposed to send me, and he simply sat in the meeting and did not say a word."
+        }
+      ],
+      "note": "**redo the whole report** 는 보고서를 처음부터 통째로 다시 하다라는 뜻이에요. **didn't say a word** 는 한마디도 안 했다, 끝까지 입을 다물었다는 말이에요.",
+      "situation": "회사 사람 때문에 짜증난 걸 친구한테 털어놓기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "3월에 이번엔 진짜 배워 보겠다고 기타를 샀거든. 실제로 한 2주 정도는 매일 밤 연습했는데, 손가락이 너무 아파서 하루씩 거르기 시작했어. 지금은 그냥 구석에 세워져서 볼 때마다 죄책감만 들게 해.",
+      "text": "I bought a guitar back in March because I thought I'd finally learn, and I actually practiced every night for like two weeks, but my fingers hurt so much that I started skipping days, and now it's just sitting in the corner making me feel guilty.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Got a guitar in March since I figured I'd finally learn, and I really did practice every night for like two weeks, but my fingers hurt so bad I started skipping days, and now it's just sitting in the corner making me feel guilty."
+        },
+        {
+          "style": "formal",
+          "text": "I purchased a guitar in March because I thought I would finally learn, and I did practice every night for about two weeks; however, my fingers hurt so much that I began skipping days, and now it simply sits in the corner making me feel guilty."
+        }
+      ],
+      "note": "**skipping days** 는 매일 하던 것을 하루씩 빼먹는 것을 말해요. **making me feel guilty** 는 나를 찔리게 만든다는 뜻으로, 물건이 주어여도 자연스럽게 써요.",
+      "situation": "새 취미를 시작했다가 흐지부지된 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "우리 고양이가 아침밥 달라고 매일 새벽 다섯 시에 나를 깨우기 시작했어. 문제는 내가 한 번 져 줬다는 거야. 그래서 이제 걔는 다섯 시면 원래 밥이 나오는 줄 알아.",
+      "text": "My cat's started waking me up at five every morning because she wants breakfast, and the problem is I gave in once, so now she thinks that's just how it works.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Every morning at five my cat wakes me up for breakfast, and I caved once, so now she thinks that's just how it goes."
+        },
+        {
+          "style": "formal",
+          "text": "My cat has begun waking me at five o'clock every morning because she wants breakfast, and the difficulty is that I gave in once, so she now believes that is simply how things work."
+        }
+      ],
+      "note": "**gave in** 은 버티다가 결국 상대가 원하는 대로 들어줬다는 뜻이에요. **that's just how it works** 는 원래 그렇게 돌아가는 거라는 말이에요.",
+      "situation": "키우는 강아지나 고양이 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "2번 한국어 '트럭 빌리는 게 무산돼서'가 딱딱해서 친구에게 하는 말투인 '트럭 예약이 펑크 나서'로 고침",
+    "2번 formal 'now we must do'는 의무를 강하게 밀어붙이는 말로 들려서 원문 'have to'의 뜻에 맞게 'we will need to do'로 고침",
+    "3번 한국어에 '근데'와 '그런데'가 잇달아 나와 어색해서, 뒤쪽을 '근데 정작 데이브는'으로 합쳐 원문의 억울한 느낌을 살림"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "setId": "s336",
+  "videoId": "daily-s336",
+  "title": "Set 336",
+  "madeAt": "2026-12-03",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "작동은 잘 되는데, 화면 모서리에 금이 하나 가 있다는 건 말씀드려야 할 것 같아요. 화면이 꺼져 있을 때 말고는 거의 안 보이긴 하는데, 집에 가서 발견하시고 제가 숨긴 줄 아실까 봐서요.",
+      "text": "It works, but I should tell you the screen has a crack in the corner. You can't really see it unless the screen's off, but I didn't want you to find it when you got home and think I was hiding it.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Works fine, but heads up, there's a crack in the corner of the screen. You can barely see it unless it's off, but I didn't want you getting home, finding it, and thinking I hid it from you."
+        },
+        {
+          "style": "formal",
+          "text": "It functions properly, but I should mention that there is a crack in the corner of the screen. It is not really visible unless the screen is off, but I did not want you to discover it at home and assume I had been concealing it."
+        }
+      ],
+      "note": "**I should tell you** 는 이건 말해 둬야 할 것 같다는 느낌으로 꺼내는 말이에요. 캐주얼하게는 **heads up** 이라고 하면 미리 알려 줄게라는 뜻이 됩니다.",
+      "situation": "중고로 물건 팔면서 상태 솔직히 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "첫째 주 주말은 사촌 결혼식이 있어서 안 되는데, 한 주 미루면 그 주말은 통째로 비어. 그러면 네 비행기 표가 꼬이려나?",
+      "text": "I can't do the first weekend because of my cousin's wedding, but if you can push it back a week, I'm free that whole weekend. Would that mess up your flights?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "First weekend's out, it's my cousin's wedding. Push it back a week, though, and I'm totally free that weekend. Would that screw up your flights?"
+        },
+        {
+          "style": "formal",
+          "text": "Unfortunately, I am not available the first weekend because of my cousin's wedding. However, if it could be postponed by one week, I am available that entire weekend. Would that cause any difficulty with your flights?"
+        }
+      ],
+      "note": "**push it back** 은 일정을 뒤로 미루다는 뜻이에요. **mess up** 은 계획이나 일정을 엉망으로 만들다, 꼬이게 하다라는 말입니다.",
+      "situation": "친구랑 여행 일정 맞추기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "안녕하세요, 3B호 또 저예요. 일요일부터 난방이 안 들어와서 전기 히터를 쓰고 있는데 자꾸 차단기가 내려가요. 주말 전에 사람 좀 보내 주실 수 있을까요?",
+      "text": "Hi, it's me from 3B again. The heat's been off since Sunday, and I've been using a space heater, but it keeps tripping the breaker, so could you get someone out here before the weekend?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Hey, 3B again. Heat's been out since Sunday. I've got a space heater going but it keeps tripping the breaker, so can you send someone over before the weekend?"
+        },
+        {
+          "style": "formal",
+          "text": "Hello, this is the tenant in 3B again. The heating has not been working since Sunday. I have been using a space heater, but it continues to trip the breaker. Would it be possible to send someone before the weekend?"
+        }
+      ],
+      "note": "**tripping the breaker** 는 전기를 너무 많이 써서 차단기가 떨어지게 만드는 것을 말해요. **space heater** 는 방 하나를 데우는 이동식 히터입니다.",
+      "situation": "집주인이랑 고장 난 것 고쳐 달라고 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "정말 미안해. 다리 위에서 엄청 큰 사고가 나서 한 사십 분은 꼼짝도 못 했어. 전화했을 텐데 폰이 트렁크에 있었어.",
+      "text": "I'm so sorry. There was this huge accident on the bridge, and I was stuck there for like forty minutes. I would've called, but my phone was in the trunk.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Ugh, sorry! Huge accident on the bridge, I was stuck for like forty minutes. I'd have called but my phone was in the trunk."
+        },
+        {
+          "style": "formal",
+          "text": "I sincerely apologize. There was a major accident on the bridge, and I was held up for approximately forty minutes. I would have called, but my phone was in the trunk."
+        }
+      ],
+      "note": "**stuck** 은 차가 막히거나 해서 꼼짝없이 갇혀 있다는 뜻이에요. **I would've called** 는 전화했을 텐데 그러지 못했다는 변명에 딱 맞는 표현입니다.",
+      "situation": "늦잠 자서 늦은 이유 둘러대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "요즘 나 왜 이러는지 모르겠어. 하루 종일 피곤한데 눕기만 하면 머리가 안 꺼져서, 결국 새벽 세 시쯤까지 폰만 보다가 다음 날 아침에 완전 녹초가 돼.",
+      "text": "I don't know what's going on with me lately. I'm exhausted all day, but the second I lie down my brain just won't shut off, so I end up scrolling till like three and then I'm wrecked the next morning.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "No idea what's up with me lately. I'm wiped all day, but soon as I lie down my brain won't stop, so I'm scrolling till like three and then I'm dead the next morning."
+        },
+        {
+          "style": "formal",
+          "text": "I am not sure what has been happening with me recently. I feel exhausted throughout the day, but as soon as I lie down, my mind will not settle, so I end up scrolling through my phone until around three and then feel terrible the next morning."
+        }
+      ],
+      "note": "**the second I lie down** 은 눕자마자라는 뜻이에요. **end up** 은 결국 ~하게 되다, **wrecked** 는 완전히 지쳐 버린 상태를 말합니다.",
+      "situation": "요즘 잠을 못 잔다고 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "1번 ko 끝이 생각하실까 봐요로 끊겨 어색해서, 집에 가서 발견하시고 제가 숨긴 줄 아실까 봐서요로 자연스럽게 다듬음",
+    "2번 formal 의 unable to attend 는 행사에 참석할 때 쓰는 말이라 여행 일정에는 안 맞아서 not available 로 고침",
+    "4번 ko 의 전화하려고 했는데는 I would've called(할 수 있었으면 했을 텐데)와 뜻이 조금 달라서 전화했을 텐데로 고침"
+  ]
+}

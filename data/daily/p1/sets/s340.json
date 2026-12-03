@@ -1,0 +1,113 @@
+{
+  "setId": "s340",
+  "videoId": "daily-s340",
+  "title": "Set 340",
+  "madeAt": "2026-12-04",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "현장학습 관련해서 에마 선생님한테 온 메일 받았어? 제이크는 금요일이래. 근데 걔가 지난주 내내 숙제 하나도 없다고 했던 애라서, 이번 건 별로 못 믿겠어.",
+      "text": "Did you get that email from Emma's teacher about the field trip? Jake says it's on Friday, but he also told me he had no homework all last week, so I don't really trust him on this.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Hey, you see Emma's teacher's email about the field trip? Jake's saying Friday, but he also swore he had zero homework all last week, so yeah, I'm not buying it."
+        },
+        {
+          "style": "formal",
+          "text": "Did you receive the email from Emma's teacher regarding the field trip? Jake says it is on Friday, but he also told me he had no homework at all last week, so I do not entirely trust him on this matter."
+        }
+      ],
+      "note": "**I don't really trust him on this** 는 다른 건 몰라도 이 일만큼은 그 사람 말을 못 믿겠다는 뜻입니다. casual 의 **I'm not buying it** 은 그 말 안 믿는다는 아주 흔한 구어예요.",
+      "situation": "애들 학교 얘기 나누기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "아니야 엄마, 우리 괜찮아, 진짜로. 요즘 일이 좀 정신없어서 그래. 목소리가 피곤하게 들리면 그것 때문이야. 일 좀 잠잠해지면 일요일에 전화할게.",
+      "text": "No, Mom, we're fine, really. Work's just been kind of crazy, so if I sound tired, that's all it is. I'll call you Sunday when things calm down.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Mom, seriously, we're okay. Work's been kinda nuts, so if I sound wiped, that's why. I'll call you Sunday once it settles down."
+        },
+        {
+          "style": "formal",
+          "text": "No, Mother, we are fine, truly. Work has simply been rather hectic, so if I sound tired, that is the only reason. I will call you on Sunday when things have calmed down."
+        }
+      ],
+      "note": "**that's all it is** 는 다른 이유는 없고 그게 다라는 말로, 걱정하는 상대를 안심시킬 때 씁니다. **calm down** 은 사람뿐 아니라 일이나 상황이 잠잠해질 때도 써요.",
+      "situation": "부모님 안부 전화에서 잘 지낸다고 둘러대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "저기, 솔직하게 말해도 돼? 재킷은 멋진데, 그 바지는 꼭 골프 치러 가는 사람 같아. 아직 반품할 수 있어?",
+      "text": "Okay, can I be honest? The jacket's great, but those pants make you look like you're heading out to play golf. Can you still take them back?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Can I be real with you? Love the jacket, but the pants kinda make you look like you're off to play golf. Can you still return 'em?"
+        },
+        {
+          "style": "formal",
+          "text": "May I be honest with you? The jacket is lovely, but those trousers make you look as though you are on your way to play golf. Is it still possible to return them?"
+        }
+      ],
+      "note": "**Can I be honest?** 는 듣기 싫을 수도 있는 말을 꺼내기 전에 쓰는 말입니다. **take them back** 은 산 물건을 가게에 도로 가져가 반품한다는 뜻이에요.",
+      "situation": "친구가 산 옷 어떠냐고 물었을 때 솔직하게 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "잘 돌아가긴 하는데, 배터리가 예전만큼 오래 안 가서 아마 거의 내내 충전기를 꽂아 놓고 써야 할 거야. 그래서 80달러만 받으려는 거야.",
+      "text": "It runs fine, but the battery doesn't hold a charge like it used to, so you'll probably have to keep it plugged in most of the time. That's why I'm only asking eighty bucks for it.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Works fine, it's just the battery doesn't hold a charge like it used to, so you'll pretty much have to keep it plugged in. That's why I'm only asking eighty bucks."
+        },
+        {
+          "style": "formal",
+          "text": "It works well, but the battery does not hold a charge as it once did, so you will likely need to keep it plugged in most of the time. That is why I am asking only eighty dollars for it."
+        }
+      ],
+      "note": "**doesn't hold a charge** 는 충전해도 배터리가 금방 닳는다는 뜻입니다. **bucks** 는 dollars 를 편하게 부르는 말이에요.",
+      "situation": "중고로 물건 팔면서 상태 솔직히 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "안 돼, 시즌 여섯 개짜리 드라마는 또 안 시작해. 지난번 거 볼 때 매회 잠들어서, 다음 날 아침마다 내가 무슨 일 있었는지 얘기해 줘야 했잖아!",
+      "text": "No, we are not starting another show with six seasons. You fell asleep during every episode of the last one, and then I had to tell you what happened the next morning!",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Nope, we're not starting another six-season show. You fell asleep in every single episode of the last one, and I had to fill you in the next morning!"
+        },
+        {
+          "style": "formal",
+          "text": "No, we will not be starting another series with six seasons. You fell asleep during every episode of the previous one, and I then had to explain to you what had happened the following morning!"
+        }
+      ],
+      "note": "**starting another show** 에서 show 는 TV 드라마나 프로그램을 말합니다. casual 의 **fill you in** 은 놓친 내용을 알려 준다는 뜻이에요.",
+      "situation": "넷플릭스에서 뭐 볼지 정하다가 옥신각신하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "4번 casual 의 prob 은 글로 줄여 쓰는 말이라 소리내어 말하면 어색해서 pretty much 로 바꿨습니다.",
+    "5번 note 의 별표 표현 start another show 가 문장에 그대로 나오지 않아서, 문장에 실제로 있는 starting another show 로 고쳤습니다."
+  ]
+}

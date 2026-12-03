@@ -1,0 +1,115 @@
+{
+  "setId": "s341",
+  "videoId": "daily-s341",
+  "title": "Set 341",
+  "madeAt": "2026-12-04",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "정말 미안해, 알람이 안 울렸어. 아니, 울리긴 했는데 자다가 내가 끈 것 같아. 울린 기억이 아예 없거든.",
+      "text": "I'm so sorry, my alarm didn't go off. Well, it did, but I must've turned it off in my sleep, because I don't remember hearing it at all.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Sorry! Alarm went off, but I musta killed it in my sleep. Don't even remember hearing it."
+        },
+        {
+          "style": "formal",
+          "text": "I sincerely apologize; my alarm did not go off. Actually, it did, but I must have turned it off in my sleep, because I do not recall hearing it at all."
+        }
+      ],
+      "note": "**go off** 는 알람이 울린다는 뜻이에요. **must've turned it off** 는 기억은 안 나지만 내가 껐던 게 분명하다고 짐작할 때 써요.",
+      "situation": "늦잠 자서 늦은 이유 둘러대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "점심 먹으면서 영상 하나만 보려고 앉았는데, 어쩌다 보니 벌써 밖이 깜깜하고 이메일은 아직 하나도 답장을 못 했어.",
+      "text": "I sat down to watch one video while I ate lunch, and somehow it's already dark out and I still haven't answered a single email.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Sat down for one video over lunch, and somehow it's already dark and I haven't answered a single email."
+        },
+        {
+          "style": "formal",
+          "text": "I sat down to watch a single video during lunch, and somehow it is already dark outside, yet I have not responded to a single email."
+        }
+      ],
+      "note": "**dark out** 은 밖이 어두워졌다는 말이에요. **haven't answered a single email** 처럼 부정문에 **a single** 을 붙이면 하나도 안 했다고 힘줘서 말하는 거예요.",
+      "situation": "유튜브 보다가 시간 다 날린 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "엄마가 우리 집에 와 계시고부터 우리 강아지 버릇이 엄청 나빠졌어. 엄마가 드시는 걸 자꾸 조금씩 떼어 주셔서, 이제는 저녁마다 식탁 옆에 앉아서 누가 져 줄 때까지 우리를 빤히 쳐다봐.",
+      "text": "Our dog's gotten so spoiled since my mom started staying with us. She keeps giving him little bites of whatever she's eating, so now he just sits by the table every night and stares at us until somebody gives in.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Ever since my mom started staying with us, our dog's gotten so spoiled. She keeps sneaking him bites of whatever she's eating, so now he sits by the table every night and stares at us till someone caves."
+        },
+        {
+          "style": "formal",
+          "text": "Our dog has become quite spoiled since my mother began staying with us. She continually gives him small bites of whatever she is eating, so now he sits by the table every evening and stares at us until someone relents."
+        }
+      ],
+      "note": "**spoiled** 는 너무 받아 줘서 버릇이 나빠졌다는 뜻이에요. **gives in** 은 버티다가 결국 져 준다는 말이고, casual 의 **caves** 도 같은 뜻이에요.",
+      "situation": "키우는 강아지나 고양이 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "모르겠어. 그냥 내 마음을 말해야 하나 싶다가도, 걔는 나랑 같은 마음이 아니면 같이 놀 때마다 어색해질 거잖아. 계속 같은 생각만 맴돌아. 너라면 어떻게 할 거야?",
+      "text": "I don't know, part of me thinks I should just tell her how I feel, but if she doesn't feel the same way, it's gonna be weird every time we hang out. I keep going around in circles. What would you do?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Ugh, I dunno. Part of me's like, just tell her how I feel, but if she doesn't feel the same, it's gonna be weird every time we hang out. I keep going back and forth. What would you do?"
+        },
+        {
+          "style": "formal",
+          "text": "I am not certain. Part of me believes I should simply tell her how I feel, but if she does not feel the same way, it will be awkward every time we spend time together. I keep going around in circles. What would you do?"
+        }
+      ],
+      "note": "**going around in circles** 는 결론 없이 같은 고민만 계속 맴돈다는 뜻이에요. **part of me thinks** 는 마음 한편으로는 그런 생각이 든다고 할 때 써요.",
+      "situation": "친구한테 고민 상담하면서 결론은 못 내리기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "주말 내내 아무것도 안 했어. 일요일엔 옷도 안 갈아입었는데, 솔직히 몇 달 만에 처음으로 제대로 쉰 느낌이었던 것 같아.",
+      "text": "I didn't do a single thing all weekend. I didn't even get dressed on Sunday, and honestly, I think that's the first time in months I've actually felt rested.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Did absolutely nothing all weekend. Didn't even get dressed Sunday, and honestly, I think it's the first time in months I've actually felt rested."
+        },
+        {
+          "style": "formal",
+          "text": "I did not do a single thing all weekend. I did not even get dressed on Sunday, and frankly, I believe that is the first time in months that I have truly felt rested."
+        }
+      ],
+      "note": "**get dressed** 는 잠옷을 벗고 옷을 챙겨 입는다는 뜻이에요. **felt rested** 는 푹 쉬어서 몸이 개운하다는 말이에요.",
+      "situation": "주말에 아무것도 안 하고 쉰 게 좋았다고 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "1번 casual 이 text 와 앞부분(my alarm didn't go off. Well, it did, but...)이 거의 같아서 더 짧고 축약된 구어로 새로 씀",
+    "2번 note 의 not a single 은 문장에 그대로 나오지 않아(haven't answered a single email) 실제로 나오는 a single 로 고침",
+    "4번 한국어 '걔가 나랑 마음이 다르면' 이 어색해서 '걔는 나랑 같은 마음이 아니면' 으로 고침",
+    "5번 note 의 get dressed 설명을 '갈아입다' 보다 정확한 '옷을 챙겨 입다(잠옷 벗고 나갈 차림을 하다)' 로 고침"
+  ]
+}

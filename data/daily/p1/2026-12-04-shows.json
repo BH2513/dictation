@@ -1,0 +1,248 @@
+{
+  "videoId": "shows-2026-12-04",
+  "title": "From your videos · 2026-12-04",
+  "date": "2026-12-04",
+  "source": "shows",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "난 그냥 남아 있을래. 지난번에 스키 타러 갔을 때 리프트에서 내리는 게 너무 무서웠거든.",
+      "text": "I'm going to stay cuz the last time I went skiing, I was too afraid to jump off the chairlift.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Nah, I'm staying. Last time I went skiing, I was too scared to get off the chairlift."
+        },
+        {
+          "style": "formal",
+          "text": "Actually, I will stay here, since the last time I went skiing, I was too frightened to get off the chairlift."
+        }
+      ],
+      "note": "**the last time I** 는 '지난번에 ~했을 때'로, 왜 안 가는지 경험을 꺼낼 때 씁니다. **too afraid to** 는 '너무 무서워서 ~를 못 했다'는 뜻입니다.",
+      "situation": "The Ones with the Whole Gang from Season 3 | Friends",
+      "from": {
+        "videoId": "6nVAQaiLNkY",
+        "i": 615
+      },
+      "start": 1628.559,
+      "end": 1632.799,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "그렇게까지 속상하면 걔한테 가서 직접 얘기해 봐.",
+      "text": "If you're this upset, you should go and talk to her.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "You're that upset? Just go talk to her."
+        },
+        {
+          "style": "formal",
+          "text": "Since you are so upset, you ought to go and speak with her."
+        }
+      ],
+      "note": "**this upset** 은 '이렇게까지 속상한'이라는 뜻으로, 눈앞의 상대가 많이 속상해 보일 때 씁니다. **go and talk to** 는 '가서 직접 얘기해'라고 등을 떠밀 때 씁니다.",
+      "situation": "The Ones with the Whole Gang from Season 10 | Friends",
+      "from": {
+        "videoId": "FlrWUyB_j90",
+        "i": 785
+      },
+      "start": 2024.399,
+      "end": 2027.36,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "욕먹는 것도 다 홍보야.",
+      "text": "There is no such thing as bad press.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Any press is good press."
+        },
+        {
+          "style": "formal",
+          "text": "Even negative publicity can be beneficial."
+        }
+      ],
+      "note": "**There is no such thing as** 는 '~란 건 없어'라고 딱 잘라 말할 때 씁니다. **bad press** 는 언론이나 사람들 입에 나쁘게 오르내리는 것을 말합니다.",
+      "situation": "The Ones with the Whole Gang from Season 8 | Friends",
+      "from": {
+        "videoId": "cWheLYR8moU",
+        "i": 20
+      },
+      "start": 49.52,
+      "end": 51.25,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "음, 사실 이름은 두 개로 좁혔어.",
+      "text": "Uh, actually we we've narrowed it down to two names.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "So, we're down to two names."
+        },
+        {
+          "style": "formal",
+          "text": "In fact, we have narrowed our choices down to two names."
+        }
+      ],
+      "note": "**narrowed it down to** 는 여러 후보 중에서 몇 개로 추렸다고 할 때 씁니다. 편하게는 **we're down to** 로 '이제 ~만 남았어'라고 합니다.",
+      "situation": "The Ones with the Whole Gang from Season 8 | Friends",
+      "from": {
+        "videoId": "cWheLYR8moU",
+        "i": 334
+      },
+      "start": 919.36,
+      "end": 922.4,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "그리고 머지않아 내 식당을 하나 차리고 싶어.",
+      "text": "And someday soon, I hope to open my own restaurant.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "One day soon, I wanna open my own place."
+        },
+        {
+          "style": "formal",
+          "text": "In the near future, I hope to open a restaurant of my own."
+        }
+      ],
+      "note": "**someday soon** 은 '머지않아 언젠가'로, 꿈이나 계획을 말할 때 씁니다. 가게나 식당을 편하게 말할 때는 **my own place** 라고도 합니다.",
+      "situation": "The Ones That Make You Laugh: Part 3 | Friends",
+      "from": {
+        "videoId": "Wj3ZcW-5JXc",
+        "i": 1035
+      },
+      "start": 2619.24,
+      "end": 2623.68,
+      "recording": null
+    },
+    {
+      "i": 5,
+      "ko": "그냥 술집에 갔다가, 그다음엔 한동안 좀 걸어 다녔어.",
+      "text": "I uh went to a bar and then I just uh just walked around for a while.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Hit a bar, then just wandered around a bit."
+        },
+        {
+          "style": "formal",
+          "text": "First I went to a bar, and after that I simply walked around for some time."
+        }
+      ],
+      "note": "**walked around for a while** 는 목적 없이 한동안 돌아다녔다는 뜻으로, 어디 있었냐는 물음에 대충 둘러댈 때 잘 씁니다. 캐주얼한 **wandered around** 도 같은 자리에서 씁니다.",
+      "situation": "The Ones with the Whole Gang from Season 5 | Friends",
+      "from": {
+        "videoId": "RSLnwpSfe-4",
+        "i": 380
+      },
+      "start": 937.64,
+      "end": 944.24,
+      "recording": null
+    },
+    {
+      "i": 6,
+      "ko": "그래서, 너희 오늘 나와서 뭐 하는 거야?",
+      "text": "So, what are you guys out doing today?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "What're you guys up to today?"
+        },
+        {
+          "style": "formal",
+          "text": "May I ask what you are all doing today?"
+        }
+      ],
+      "note": "밖에서 아는 사람을 우연히 만났을 때 **out doing** 으로 '나와서 뭐 하냐'를 묻습니다. 더 짧게는 **up to** 를 써서 What're you up to? 라고 합니다.",
+      "situation": "The Ones That Make You Laugh: Part 3 | Friends",
+      "from": {
+        "videoId": "Wj3ZcW-5JXc",
+        "i": 388
+      },
+      "start": 918.04,
+      "end": 919.519,
+      "recording": null
+    },
+    {
+      "i": 7,
+      "ko": "남의 인생을 내가 그렇게 좌지우지하는 건 좀 부담스러워.",
+      "text": "I'm I'm not comfortable having that kind of power and control over someone's life.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Nah, that's way too much power over someone's life for me."
+        },
+        {
+          "style": "formal",
+          "text": "I do not feel comfortable having that much control over another person's life."
+        }
+      ],
+      "note": "**not comfortable** + -ing 는 '~하는 게 마음이 편치 않다'로, 부탁을 부드럽게 거절할 때 자주 씁니다. **power and control over** 는 누군가를 좌지우지하는 힘을 말합니다.",
+      "situation": "The Ones with the Whole Gang from Season 5 | Friends",
+      "from": {
+        "videoId": "RSLnwpSfe-4",
+        "i": 559
+      },
+      "start": 1383.52,
+      "end": 1387.119,
+      "recording": null
+    },
+    {
+      "i": 8,
+      "ko": "소파로 옮겨 앉을래요?",
+      "text": "Would you like to move over to the couch?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Wanna go sit on the couch?"
+        },
+        {
+          "style": "formal",
+          "text": "Shall we move to the sofa?"
+        }
+      ],
+      "note": "**move over to** 는 지금 있는 자리에서 다른 자리로 옮기자고 할 때 씁니다. 손님에게 권할 때는 **Would you like to** 로 시작하면 정중하게 들립니다.",
+      "situation": "The Ones That Make You Laugh: Part 3 | Friends",
+      "from": {
+        "videoId": "Wj3ZcW-5JXc",
+        "i": 1059
+      },
+      "start": 2697.4,
+      "end": 2699.68,
+      "recording": null
+    },
+    {
+      "i": 9,
+      "ko": "이 쿠키 먹어 보면 레시피 알아낼 수 있을 것 같아.",
+      "text": "I think I can figure out the recipe from this cookie.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Bet I can work out the recipe just from tasting this."
+        },
+        {
+          "style": "formal",
+          "text": "I believe I could determine the recipe from this cookie alone."
+        }
+      ],
+      "note": "**figure out** 은 단서를 가지고 궁리해서 '알아내다'라는 뜻으로, 일상에서 정말 많이 씁니다. 영국식으로는 **work out** 도 같은 뜻입니다.",
+      "situation": "The Ones That Make You Laugh: Part 3 | Friends",
+      "from": {
+        "videoId": "Wj3ZcW-5JXc",
+        "i": 242
+      },
+      "start": 574.08,
+      "end": 576.48,
+      "recording": null
+    }
+  ]
+}

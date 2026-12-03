@@ -1,0 +1,112 @@
+{
+  "setId": "s339",
+  "videoId": "daily-s339",
+  "title": "Set 339",
+  "madeAt": "2026-12-04",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "윗집에 어린애가 하나 있는데 저녁 내내 이리저리 뛰어다녀요. 애들이 다 그렇지 하고 이해는 하는데, 벌써 한 달째 귀마개를 끼고 자다 보니 좀 미칠 것 같아요.",
+      "text": "The family upstairs has a little kid who runs back and forth all evening, and I get it, kids are kids, but I've been sleeping with earplugs for a month now and I'm kind of losing it.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "There's this little kid upstairs running around all evening. I mean, kids are kids, but it's been a month of earplugs and I'm kinda going nuts."
+        },
+        {
+          "style": "formal",
+          "text": "The family who lives above us has a young child who runs back and forth throughout the evening. I do understand that children behave this way, but I have been sleeping with earplugs for a month now, and I am beginning to lose my patience."
+        }
+      ],
+      "note": "**kids are kids** 는 애들이 다 그렇지 하고 너그럽게 넘어갈 때 쓰는 말이에요. **losing it** 은 참다 참다 정신이 나갈 것 같다는 뜻이고, 캐주얼하게는 **going nuts** 라고도 해요.",
+      "situation": "층간소음 때문에 힘들다고 하소연하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "요즘 계란값 봤어요? 예전엔 가격도 안 보고 열두 개짜리 한 팩을 그냥 집어 왔는데, 이젠 진열대 앞에 서서 무슨 큰 결정이라도 하는 것처럼 계산하고 있어요.",
+      "text": "Did you see what they're charging for eggs now? I used to grab a dozen without even looking, and now I actually stand there in the aisle doing math like it's a big decision.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Have you seen egg prices lately? I'd just grab a dozen, no big deal, and now I'm standing in the aisle doing math like it's some huge decision."
+        },
+        {
+          "style": "formal",
+          "text": "Have you noticed how much eggs cost now? I used to buy a dozen without checking the price, and now I find myself standing in the aisle calculating as though it were a significant decision."
+        }
+      ],
+      "note": "**what they're charging for** 는 ~에 얼마를 받는지, 즉 값이 얼마인지를 묻는 말이에요. **grab** 은 별생각 없이 휙 집어 든다는 느낌이에요.",
+      "situation": "물가 오른 거 투덜대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "정말 도와주고 싶은데 이번 주말에 일이 너무 많아서 강아지는 못 봐줄 것 같아. 다른 주였으면 무조건 해 줬을 텐데.",
+      "text": "I'd really love to help, but I've got way too much going on this weekend, so I don't think I can watch the dog. If it were any other week, I'd totally do it, though.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Wish I could, but this weekend's crazy for me, so I can't really watch the dog. Any other week and I'm totally in, though."
+        },
+        {
+          "style": "formal",
+          "text": "I would be glad to help, but I have far too many commitments this weekend, so I do not believe I will be able to look after the dog. If it were any other week, I would certainly do it."
+        }
+      ],
+      "note": "**way too much going on** 은 챙길 일이 너무 많아 정신없다는 뜻이에요. **watch the dog** 는 개를 맡아서 돌봐 준다는 말이에요.",
+      "situation": "친구 부탁을 부드럽게 거절하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "회사를 그만둘까 말까 계속 마음이 왔다 갔다 해요. 월급도 괜찮고 사람들도 대부분 좋은데, 월요일이 너무 싫어서 이제는 일요일 밤도 즐겁지가 않아요.",
+      "text": "I keep going back and forth about quitting. The pay's good and I like most of the people, but I dread Mondays so much that I can't even enjoy Sunday night anymore.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Can't decide if I should quit. Pay's good, most of the people are nice, but I hate Mondays so much I can't even enjoy Sunday nights now."
+        },
+        {
+          "style": "formal",
+          "text": "I have been going back and forth about whether to resign. The salary is good and I like most of my colleagues, but I dread Mondays so much that I am no longer able to enjoy Sunday evenings."
+        }
+      ],
+      "note": "**going back and forth** 는 결정을 못 하고 이랬다저랬다 한다는 뜻이에요. **dread** 는 다가올 일이 끔찍하게 싫고 겁난다는 말이에요.",
+      "situation": "회사를 그만둘까 고민된다고 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "원래 공원에서 바비큐 하기로 했는데 아침 내내 비가 와서 그냥 전부 우리 집으로 옮겼거든. 근데 솔직히 아무도 짐을 들고 갈 필요가 없어서 오히려 더 좋았어.",
+      "text": "We were supposed to have the barbecue at the park, but it rained all morning, so we just moved everything over to my place, and honestly it turned out better because nobody had to carry anything.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "The barbecue was gonna be at the park, but it rained all morning, so we just did it at my place. Honestly, it was better, nobody had to haul stuff around."
+        },
+        {
+          "style": "formal",
+          "text": "We had planned to hold the barbecue at the park, but it rained throughout the morning, so we moved everything to my home instead. To be honest, it turned out better, because no one had to carry anything."
+        }
+      ],
+      "note": "**were supposed to** 는 원래 ~하기로 되어 있었다는 뜻이에요. **turned out better** 는 해 보니 결과가 더 좋았다는 말이에요.",
+      "situation": "날씨 때문에 계획 바꾼 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "1번 casual 에서 running around all night 은 원문의 all evening(저녁 내내)과 뜻이 달라져 all evening 으로 맞춤"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "setId": "s342",
+  "videoId": "daily-s342",
+  "title": "Set 342",
+  "madeAt": "2026-12-05",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "자리 찾느라 한참을 돌아다녔는데, 겨우 잡은 테이블이 하필 문 바로 옆이었어. 그래서 누가 들어올 때마다 찬바람을 그대로 맞았지.",
+      "text": "We walked around for ages looking for a seat, and the only table we finally got was right by the door, so every time someone came in we got hit with all that cold air.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Took forever to find a seat, and the only table left was right by the door, so every time somebody walked in we got blasted with cold air."
+        },
+        {
+          "style": "formal",
+          "text": "We spent a long time searching for a seat, and the only table we were eventually able to get was directly beside the door, so each time someone entered, we were struck by a rush of cold air."
+        }
+      ],
+      "note": "**for ages** 는 아주 오랫동안이라는 뜻의 구어 표현이에요. **got hit with** 는 바람이나 냄새 같은 것을 정면으로 맞았다는 느낌이고, casual 의 **blasted with** 는 그걸 더 세게 말한 거예요.",
+      "situation": "카페에 자리가 없어서 헤맨 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "저기, 또 연락드려서 죄송한데요, 부엌 싱크대가 아직도 새요. 일단 밑에 양동이를 받쳐 놨는데, 물이 바닥으로 스며들기 시작하면 배관공 부르는 것보다 돈이 훨씬 많이 드실 거예요.",
+      "text": "Hey, sorry to bug you again, but the kitchen sink's still leaking. I've got a bucket under it for now, but if it starts getting into the floor, that's gonna cost you a lot more than a plumber would.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Sorry, me again, but the kitchen sink's still leaking. Got a bucket under it for now, but if it gets into the floor, that's gonna cost you way more than a plumber."
+        },
+        {
+          "style": "formal",
+          "text": "I apologize for contacting you again, but the kitchen sink is still leaking. I have placed a bucket beneath it for the time being, but if the water begins to get into the floor, it will cost you considerably more than a plumber would."
+        }
+      ],
+      "note": "**sorry to bug you again** 은 또 귀찮게 해서 미안하다는 편한 말이에요. **for now** 는 일단, 당장은 이라는 뜻이고, casual 의 **me again** 은 또 저예요 하고 짧게 꺼내는 말이에요.",
+      "situation": "집주인이랑 고장 난 것 고쳐 달라고 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "어머, 이게 얼마 만이야? 아직 거기 다녀, 아니면 맨날 그만둔다더니 드디어 나왔어?",
+      "text": "Oh my gosh, how long has it been? Are you still at the same place, or did you finally get out of there like you kept saying you would?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Wow, how long's it been? You still at the same place, or did you finally get outta there like you kept saying?"
+        },
+        {
+          "style": "formal",
+          "text": "My goodness, how long has it been? Are you still working at the same place, or did you finally leave, as you kept saying you would?"
+        }
+      ],
+      "note": "**how long has it been?** 는 오랜만에 만났을 때 이게 얼마 만이야 하고 쓰는 말이에요. **like you kept saying you would** 는 네가 계속 그러겠다고 하던 대로 라는 뜻이에요.",
+      "situation": "오랜만에 만난 친구한테 근황 묻기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "오늘 아침에 배송 완료됐다고 뜨는데 문 앞에 아무것도 없어. 이웃들한테도 벌써 물어봤고. 이제 고객센터에 전화해서 한 시간은 대기해야 하나 봐.",
+      "text": "It says it was delivered this morning, but there's nothing at my door, and I already asked the neighbors, so I guess now I have to call customer service and sit on hold for an hour.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Says it got delivered this morning, but there's nothing at my door. Already asked the neighbors, so I guess I'm stuck calling customer service and sitting on hold for an hour."
+        },
+        {
+          "style": "formal",
+          "text": "It indicates that the package was delivered this morning; however, there is nothing at my door. I have already asked my neighbors, so it appears I will now need to call customer service and wait on hold for an hour."
+        }
+      ],
+      "note": "**sit on hold** 는 전화 연결을 기다리며 대기하는 걸 말해요. casual 의 **I'm stuck calling** 은 어쩔 수 없이 전화해야 하는 신세라는 느낌이에요.",
+      "situation": "택배가 안 와서 답답한 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "그 믹서기는 진짜 사지 말았어야 했어. 세일하길래 뭐 어때 하고 샀는데, 소리가 너무 커서 집에 아무도 없을 때만 쓰거든. 근데 그런 때가 거의 없어.",
+      "text": "I really shouldn't have bought that blender. It was on sale, so I figured why not, but it's so loud that I only use it when nobody's home, which is basically never.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Ugh, that blender was such a mistake. It was on sale so I was like, why not? But it's so loud I only use it when nobody's home, which is pretty much never."
+        },
+        {
+          "style": "formal",
+          "text": "I truly should not have purchased that blender. It was on sale, so I thought there was no harm in it, but it is so loud that I only use it when no one is home, which is almost never."
+        }
+      ],
+      "note": "**I figured why not** 은 뭐 어때 싶어서 라는 뜻이에요. **which is basically never** 는 앞말을 받아 그런데 그게 거의 없다고 덧붙이는 말이고, casual 의 **I was like** 는 속으로 이렇게 생각했다는 구어 표현이에요.",
+      "situation": "새로 산 물건이 후회된다고 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "3번 formal 의 Goodness 는 혼자 쓰면 낡고 어색해서 My goodness 로 바꾸고, always said 를 text 의 뜻대로 kept saying 으로 맞췄습니다. 직장 얘기인 것이 드러나게 working 을 넣었습니다.",
+    "3번 casual 의 or'd you 는 글로 보면 읽기 어려워 or did you 로 풀었습니다.",
+    "5번 casual 이 text 와 앞부분(shouldn't have bought that blender)이 겹쳐서, 같은 뜻을 더 짧은 구어로 바꿨습니다."
+  ]
+}

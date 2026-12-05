@@ -1,0 +1,115 @@
+{
+  "setId": "s343",
+  "videoId": "daily-s343",
+  "title": "Set 343",
+  "madeAt": "2026-12-05",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "폰이 배터리 40%쯤만 되면 자꾸 꺼져서 요즘은 그냥 충전기에 꽂아 둬. 근데 그러면 엄청 뜨거워져서 밤새 충전하는 건 좀 무서워.",
+      "text": "My phone keeps dying at like forty percent, so now I just leave it plugged in, but then it gets really hot and I'm kind of scared to charge it overnight.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Phone dies at like forty percent, so it's always plugged in now. But then it gets super hot, and I'm kinda scared to charge it overnight."
+        },
+        {
+          "style": "formal",
+          "text": "My phone continues to shut down at approximately forty percent, so I now keep it plugged in. However, it becomes quite hot, and I am somewhat hesitant to charge it overnight."
+        }
+      ],
+      "note": "**keeps dying** 은 배터리가 자꾸 나가서 꺼진다는 말이에요. **leave it plugged in** 은 충전기에 꽂아 둔 채로 둔다는 뜻이에요.",
+      "situation": "폰이 자꾸 이상하다고 설명하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "나 도자기 배워 본다고 했던 거 기억나? 수업을 세 번 나갔는데 목요일 밤이라서 일이 늦게 끝날 때마다 한 번씩 빠졌어. 그러다 보니 너무 뒤처져서 그냥 안 가게 됐어.",
+      "text": "Remember when I said I was getting into pottery? I went to three classes, but they were on Thursday nights, so every time work ran late I missed one, and after a while I was so far behind that I just stopped going.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "You know how I was getting into pottery? Went to three classes, but they were Thursday nights, so whenever work ran late I'd miss one. After a while I was so behind I just quit going."
+        },
+        {
+          "style": "formal",
+          "text": "Do you recall that I mentioned I was taking up pottery? I attended three classes, but they were held on Thursday evenings, so I missed one whenever work ran late. Eventually I had fallen so far behind that I simply stopped attending."
+        }
+      ],
+      "note": "**getting into** 는 어떤 취미에 재미를 붙여 시작한다는 뜻이에요. **work ran late** 는 일이 늦게 끝났다는 말로, 야근할 때 자주 써요.",
+      "situation": "새 취미를 시작했다가 흐지부지된 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "이모들 만날 때마다 똑같은 질문이야. 만나는 사람은 있니, 집은 언제 살 거니, 아직 그 회사 다니니? 그래서 그냥 웃으면서 밥만 먹어. 진짜 대답하면 일이 커지거든.",
+      "text": "Every time I see my aunts, it's the same questions. Are you seeing anyone, when are you buying a place, are you still at that job? So I just smile and keep eating, because if I actually answer, it turns into a whole thing.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Same questions every time with my aunts. Seeing anyone? When're you buying a place? Still at that job? I just smile and keep eating, 'cause if I actually answer, it's a whole thing."
+        },
+        {
+          "style": "formal",
+          "text": "Whenever I visit my aunts, they ask the same questions. Am I seeing anyone, when will I purchase a home, and am I still with the same employer? I simply smile and continue eating, because if I answer, it becomes a lengthy discussion."
+        }
+      ],
+      "note": "**seeing anyone** 은 사귀는 사람이 있냐는 뜻이에요. **turns into a whole thing** 은 별것 아닌 일이 크게 번진다는 말이에요.",
+      "situation": "친척들 모인 자리에서 질문 공세 받은 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "어젯밤에 애 재우는 데 두 시간 걸렸어. 잠든 줄 알고 방에서 살금살금 나가려고 할 때마다 벌떡 일어나서 물 달라고 하는 거야. 그래서 겨우 잠들었을 때는 너무 지쳐서 저녁 먹을 힘도 없었어.",
+      "text": "It took me two hours to get her down last night. Every time I thought she was out and tried to sneak out of the room, she'd sit right up and ask for water, so by the time she finally fell asleep, I was too tired to even eat dinner.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Bedtime took two hours last night. Every time I figured she was out and tried sneaking out, she'd pop right up asking for water. By the time she finally dropped off, I was too wiped to even eat dinner."
+        },
+        {
+          "style": "formal",
+          "text": "It took me two hours to get her to sleep last night. Each time I believed she was asleep and attempted to leave the room quietly, she would sit up and ask for water. By the time she finally fell asleep, I was too exhausted to eat dinner."
+        }
+      ],
+      "note": "**get her down** 은 아이를 재운다는 뜻이에요. **she was out** 은 곯아떨어졌다는 말이고, **sneak out** 은 몰래 빠져나간다는 뜻이에요.",
+      "situation": "아이 재우다가 진 빠진 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "네가 말해 준 그 식당 드디어 가 봤는데, 파스타는 네 말대로 진짜 맛있더라. 근데 자리 나는 데 40분쯤 기다려서, 미리 예약 안 하면 다시는 안 갈 것 같아.",
+      "text": "So we finally tried that place you told us about, and you were right about the pasta, it was amazing. But we waited like forty minutes for a table, so I don't think I'd go back unless we booked ahead.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Tried that place you told us about. Yeah, the pasta was amazing. But like forty minutes for a table, so I wouldn't go back unless we book ahead."
+        },
+        {
+          "style": "formal",
+          "text": "We finally visited the restaurant you recommended, and you were correct about the pasta; it was excellent. However, we waited approximately forty minutes for a table, so I would not return unless we made a reservation in advance."
+        }
+      ],
+      "note": "**you were right about** 은 그것에 대해서는 네 말이 맞았다는 뜻이에요. **booked ahead** 는 미리 예약한다는 말이에요.",
+      "situation": "친구가 추천한 식당 다녀와서 후기 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "1번 casual 이 text 와 앞부분이 거의 같아서 더 짧은 구어로 다시 씀",
+    "4번 casual 첫머리가 text 와 겹쳐서 Bedtime 으로 시작하게 바꿈",
+    "4번 formal 의 put her to bed 는 잠자리에 눕힌다는 뜻이라 재우다(get her down)와 달라서 get her to sleep 으로 고침",
+    "5번 casual 이 We finally 로 text 와 겹치고, I'm not going back 은 text 의 I don't think I'd go back 보다 단정적이라 뜻이 세져서 고침"
+  ]
+}

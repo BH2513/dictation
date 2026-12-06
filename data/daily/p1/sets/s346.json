@@ -1,0 +1,112 @@
+{
+  "setId": "s346",
+  "videoId": "daily-s346",
+  "title": "Set 346",
+  "madeAt": "2026-12-06",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "좋아, 다 듣고 싶어. 지난번에 얘기했을 때 너 크리스랑 같이 살기 직전이었잖아. 그래서 진짜 합쳤어, 아니면 정신 차렸어?",
+      "text": "Okay, I want to hear everything. Last time we talked, you were about to move in with Chris, so did that actually happen, or did you come to your senses?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Alright, spill, I wanna hear it all. Last time we talked you were about to move in with Chris. Did you actually do it, or did you come to your senses?"
+        },
+        {
+          "style": "formal",
+          "text": "I would love to hear all of your news. When we last spoke, you were about to move in with Chris. Did that actually happen, or did you think better of it?"
+        }
+      ],
+      "note": "**come to your senses** 는 정신을 차리다, 잘못 생각한 걸 접는다는 뜻이에요. **about to** 는 막 ~하려던 참이라는 말이에요.",
+      "situation": "오랜만에 만난 친구한테 근황 묻기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "그래서 드디어 허리 때문에 병원에 갔는데, 의사가 한마디로 너무 오래 앉아 있으니까 좀 더 걸으라는 거야. 아니 그건 돈 안 내고 나 혼자서도 알 수 있는 얘기잖아.",
+      "text": "So I finally went in about my back, and the doctor basically told me I sit too much and need to walk more, which, I mean, I could've told myself that for free.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Finally got my back checked out, and the doc pretty much said I sit too much and gotta walk more. Like, I could've told myself that for free."
+        },
+        {
+          "style": "formal",
+          "text": "I finally saw a doctor about my back, and I was essentially told that I sit too much and need to walk more, which, frankly, I could have told myself at no cost."
+        }
+      ],
+      "note": "**went in about** 은 어디가 아파서 진료받으러 갔다는 말이에요. **for free** 는 공짜로라는 뜻이에요.",
+      "situation": "병원 갔다 온 얘기 가볍게 하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "요즘 잠을 하나도 못 자. 하루 종일 피곤한데, 눕기만 하면 회사에서 했던 바보 같은 말이 하나하나 다 떠올라. 그래서 결국 새벽 세 시쯤까지 폰만 보고 있어.",
+      "text": "I haven't been sleeping at all lately. I'm exhausted all day, but the second I lie down, my brain starts going over every dumb thing I said at work, so I end up on my phone until like three.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Can't sleep at all lately. I'm wiped all day, but the second I lie down my brain replays every dumb thing I said at work, so I'm on my phone till like three."
+        },
+        {
+          "style": "formal",
+          "text": "I have not been sleeping at all recently. I am exhausted throughout the day, but as soon as I lie down, my mind starts revisiting every foolish thing I said at work, so I end up on my phone until around three."
+        }
+      ],
+      "note": "**the second I lie down** 은 눕자마자라는 뜻이에요. **end up** 은 결국 ~하게 되다예요.",
+      "situation": "요즘 잠을 못 잔다고 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "네 아빠, 밥 잘 먹고 있어요, 진짜예요. 어젯밤엔 요리도 했어요. 음, 뭘 데우긴 했는데 채소가 들어 있었으니까 그것도 요리로 쳐 주는 거죠?",
+      "text": "Yes, Dad, I'm eating fine, I promise. I actually cooked last night. Well, I heated something up, but it had vegetables in it, so that counts, right?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Dad, I'm eating fine, I swear. I even cooked last night. Okay, I heated something up, but it had veggies in it, so that counts, right?"
+        },
+        {
+          "style": "formal",
+          "text": "Yes, Father, I assure you that I am eating properly. I actually cooked last night. To be precise, I heated something up, but it contained vegetables, so surely that counts?"
+        }
+      ],
+      "note": "**that counts** 는 그것도 인정된다, 쳐 준다는 말이에요. **heated something up** 은 뭔가를 데웠다는 뜻이에요.",
+      "situation": "부모님 안부 전화에서 잘 지낸다고 둘러대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "회사 가까운 아파트로 가면 하루에 한 시간쯤 아낄 텐데, 집이 훨씬 작고 너희를 거의 못 보게 될 거야. 잘 모르겠어. 다음 주에 다시 물어봐 줘, 지금은 매일 마음이 바뀌거든.",
+      "text": "If I take the apartment closer to work, I'd save like an hour a day, but it's way smaller and I'd barely get to see you guys. I don't know. Ask me again next week, because right now I change my mind every day.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Taking the place closer to work would save me like an hour a day, but it's way smaller and I'd hardly see you guys. Dunno. Ask me again next week, since right now I'm changing my mind every day."
+        },
+        {
+          "style": "formal",
+          "text": "Were I to take the apartment closer to work, I would save roughly an hour each day, but it is considerably smaller and I would rarely see all of you. I am not certain. Please ask me again next week, because at the moment I change my mind daily."
+        }
+      ],
+      "note": "**change my mind** 는 마음이 바뀌다, 생각을 바꾸다예요. **way smaller** 의 way 는 훨씬이라는 뜻으로 비교를 강조해요.",
+      "situation": "친구한테 고민 상담하면서 결론은 못 내리기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "2번 한국어 끝 문장이 영어의 told myself(나 스스로도 알 수 있었다)를 살리지 못하고 '나도 말해 줄 수 있었다'로 뜻이 흐려져 있어 영어에 맞게 고침"
+  ]
+}

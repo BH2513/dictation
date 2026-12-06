@@ -1,0 +1,116 @@
+{
+  "setId": "s345",
+  "videoId": "daily-s345",
+  "title": "Set 345",
+  "madeAt": "2026-12-06",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "나 그렇게 쳐다보지 마. 진짜 헬스장 가려고 했어, 맹세해. 근데 퇴근하고 소파에 딱 1초 앉았는데, 이제 도저히 못 일어나겠어.",
+      "text": "Don't look at me like that. I was totally gonna go to the gym, I swear, but I sat down on the couch for one second after work, and now there's no way I'm getting back up.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Quit giving me that look. I swear I was gonna hit the gym, but I sat on the couch for a sec after work, and now I'm so not getting up."
+        },
+        {
+          "style": "formal",
+          "text": "Please do not look at me that way. I fully intended to go to the gym, I assure you, but I sat down on the couch for a moment after work, and now I cannot possibly get back up."
+        }
+      ],
+      "note": "**there's no way I'm getting back up** 은 절대 다시 못 일어나겠다는 뜻이에요. casual 의 **I'm so not getting up** 도 같은 말을 더 가볍게 한 거예요.",
+      "situation": "운동 가려다 말게 된 핑계 대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "자 그러니까, 걔 간호사인데 밤 근무를 해서 답장이 좀 늦을 수도 있어. 근데 진짜 다정하고, 내가 아는 남자 중에 폰 알림 없이 내 생일 기억하는 사람은 걔밖에 없어.",
+      "text": "Okay, so he's a nurse and he works nights, so he might be kind of slow to text back, but he's really sweet, and he's the only guy I know who remembers my birthday without his phone telling him.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Heads up, he's a night nurse, so he might take a while to text back, but he's a total sweetheart, and he's the only guy I know who remembers my birthday without a phone reminder."
+        },
+        {
+          "style": "formal",
+          "text": "He is a nurse who works nights, so he may be somewhat slow to respond to messages, but he is very kind, and he is the only man I know who remembers my birthday without a reminder from his phone."
+        }
+      ],
+      "note": "**slow to text back** 은 문자 답장이 늦다는 말이에요. **works nights** 는 밤 근무를 한다는 뜻이에요.",
+      "situation": "친구 소개팅 주선하면서 상대가 어떤 사람인지 설명하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "한 세 개 사러 들어갔는데 40달러가 나왔어. 40달러! 좋은 커피도 아니고 마트 자체 브랜드 걸로 샀는데도.",
+      "text": "I went in for like three things and it came to forty dollars. Forty! And I didn't even get the good coffee, I got the store brand.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Ran in for like three things and it was forty bucks. Forty! And I didn't even get the good coffee, just the store brand."
+        },
+        {
+          "style": "formal",
+          "text": "I went in for approximately three items, and the total came to forty dollars. Forty dollars! And I did not even purchase the good coffee; I bought the store brand."
+        }
+      ],
+      "note": "**it came to forty dollars** 는 계산하니 40달러가 나왔다는 말이에요. **store brand** 는 마트 자체 브랜드 상품이에요.",
+      "situation": "물가 오른 거 투덜대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "디저트까지 먹고 가고 싶은데, 베이비시터한테 9시까지 들어간다고 했거든. 또 늦으면 진짜 두 배로 받을걸.",
+      "text": "I'd love to stay for dessert, but I told the babysitter I'd be back by nine, and if I'm late again she's gonna start charging me double.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Wish I could stick around for dessert, but I told the sitter I'd be home by nine, and if I'm late again she'll charge me double."
+        },
+        {
+          "style": "formal",
+          "text": "I would love to stay for dessert, but I told the babysitter I would return by nine o'clock, and if I am late again, she will begin charging me double."
+        }
+      ],
+      "note": "**I'd love to stay for dessert, but** 처럼 I'd love to 로 시작하면 하고 싶지만 안 된다고 부드럽게 거절할 수 있어요. casual 의 **stick around** 는 좀 더 머물다는 뜻이에요.",
+      "situation": "저녁 모임에서 먼저 일어날 구실 만들기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "차 빌려주고 싶은데, 요즘 브레이크가 좀 이상하거든. 너 타고 있을 때 무슨 일 생기면 나 너무 미안할 것 같아.",
+      "text": "I'd love to lend you the car, but the brakes have been acting kind of weird lately, and I'd feel awful if something happened while you had it.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Wish I could let you borrow the car, but the brakes have been kinda weird lately, and I'd feel awful if something happened while you had it."
+        },
+        {
+          "style": "formal",
+          "text": "I would be glad to lend you the car, but the brakes have been behaving somewhat strangely recently, and I would feel terrible if anything happened while it was in your care."
+        }
+      ],
+      "note": "**acting kind of weird** 는 기계가 좀 이상하게 군다는 말이에요. **I'd feel awful if** 는 ~하면 너무 미안할 것 같다는 표현이에요.",
+      "situation": "친구 부탁을 부드럽게 거절하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "2번 한국어에서 같은 사람을 '그 사람'이라 했다가 '걔'라고 해서 하나로 맞춤",
+    "3번 한국어 '딱 세 개 정도'는 '딱'과 '정도'가 부딪혀서 like 의 느낌대로 '한 세 개'로 고치고, '자체 상표'를 더 흔히 쓰는 '자체 브랜드'로 바꿈",
+    "4번 casual 끝부분이 text 와 글자까지 같아서 she'll charge me double 로 줄임",
+    "4번 한국어 '두 배로 받기 시작할 거야'가 번역투라 '진짜 두 배로 받을걸'로 고침",
+    "4번 note 의 I'd love to ~, but 은 문장에 그대로 나오지 않아서, 실제로 나오는 I'd love to stay for dessert, but 을 짚도록 고침"
+  ]
+}

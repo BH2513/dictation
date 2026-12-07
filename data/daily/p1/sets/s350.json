@@ -1,0 +1,114 @@
+{
+  "setId": "s350",
+  "videoId": "daily-s350",
+  "title": "Set 350",
+  "madeAt": "2026-12-07",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "아니야 엄마, 나 괜찮아, 진짜야. 소파에서 깜빡 잠들어서 목소리가 피곤하게 들리는 것뿐이야. 무슨 일 있으면 내가 말하지, 그러니까 진짜 걱정 안 해도 돼.",
+      "text": "No, Mom, I'm fine, I promise. I just sound tired because I fell asleep on the couch. If something was wrong I'd tell you, so you really don't have to worry.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Mom, seriously, I'm okay. I conked out on the couch, that's why I sound tired. I'd tell you if something was up, so don't worry."
+        },
+        {
+          "style": "formal",
+          "text": "No, Mother, I am perfectly fine, I assure you. I only sound tired because I fell asleep on the couch. If anything were wrong, I would tell you, so there is truly no need to worry."
+        }
+      ],
+      "note": "**I promise** 는 진짜야, 정말이야 하고 상대를 안심시킬 때 붙이는 말입니다. **fell asleep on the couch** 는 소파에서 잠들었다는 뜻이고, 캐주얼의 **conked out** 은 곯아떨어졌다는 구어입니다.",
+      "situation": "부모님 안부 전화에서 잘 지낸다고 둘러대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "그냥 더 싼 청소기 살 걸 그랬어. 이건 쓰지도 않을 스마트 기능만 잔뜩 있고, 반품 기한도 벌써 지나서 이제 그냥 써야 될 것 같아.",
+      "text": "I really wish I'd just gotten the cheaper vacuum. This one has all these smart settings I'm never going to use, and it's already past the return date, so I'm kind of stuck with it now.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Ugh, should've just bought the cheaper vacuum. This one's got a ton of smart settings I'm never gonna touch, and I missed the return date, so I'm kinda stuck with it."
+        },
+        {
+          "style": "formal",
+          "text": "I sincerely wish I had purchased the less expensive vacuum. This one has numerous smart settings that I will never use, and the return period has already passed, so I am now obliged to keep it."
+        }
+      ],
+      "note": "**I wish I'd just gotten** 은 그냥 ~할 걸 그랬다는 후회입니다. **stuck with it** 은 원하지 않아도 그걸 떠안고 있어야 한다는 뜻입니다.",
+      "situation": "새로 산 물건이 후회된다고 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "한 1년 쉬다가 스피닝 수업을 딱 한 번 갔는데, 다음 날 온몸이 너무 아파서 몸살 오는 줄 알았어. 강사 따라가려고 하는 건 이번이 마지막이야.",
+      "text": "I went to one spin class after like a year off, and the next day everything hurt so much I thought I was coming down with something. That's the last time I try to keep up with the instructor.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "So I did one spin class after like a whole year off, and the next day I hurt so bad I figured I was getting sick. I'm never trying to keep up with the instructor again."
+        },
+        {
+          "style": "formal",
+          "text": "I attended a single spin class after approximately a year without exercise, and the following day I was in so much pain that I believed I was becoming ill. I will not attempt to match the instructor's pace again."
+        }
+      ],
+      "note": "**coming down with something** 은 감기나 몸살 같은 게 오려고 한다는 뜻입니다. **That's the last time I** 는 다시는 ~ 안 한다는 다짐이고, **keep up with** 는 속도를 따라가다라는 말입니다.",
+      "situation": "오랜만에 운동했다가 몸살 난 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "잘 돼요, 근데 솔직히 말하면 소리를 아주 크게 키우면 왼쪽 스피커가 가끔 끊겨요. 그래서 50달러만 받으려는 거예요.",
+      "text": "It works fine, but I'll be honest, the left speaker cuts out sometimes if you turn it up really loud. That's why I'm only asking fifty bucks for it.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Works fine, but honestly, the left speaker cuts out sometimes if you crank it way up. That's why I'm only asking fifty bucks."
+        },
+        {
+          "style": "formal",
+          "text": "It functions well, but to be candid, the left speaker occasionally cuts out at very high volume. That is the reason I am asking only fifty dollars for it."
+        }
+      ],
+      "note": "**cuts out** 은 소리나 신호가 잠깐 끊긴다는 뜻입니다. **fifty bucks** 의 **bucks** 는 달러를 편하게 부르는 말이고, 캐주얼의 **crank it way up** 은 볼륨을 확 올린다는 뜻입니다.",
+      "situation": "중고로 물건 팔면서 상태 솔직히 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "잠깐, 너 아직 푸드트럭 하고 있어, 아니면 결국 회사로 다시 들어갔어? 지난번에 얘기할 때 그만둘까 고민 중이었잖아, 그래서 어떻게 됐는지 너무 궁금했어.",
+      "text": "Wait, are you still doing the food truck thing, or did you end up going back to an office job? Last time we talked you were thinking about quitting, so I've been dying to know what happened.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Hold on, you still doing the food truck? Or did you go back to an office job? Last we talked you were thinking of quitting, and I've been dying to know how it went."
+        },
+        {
+          "style": "formal",
+          "text": "One moment, are you still operating the food truck, or did you ultimately return to office work? When we last spoke, you were considering leaving it, so I have been very eager to learn what happened."
+        }
+      ],
+      "note": "**end up** 은 결국 ~하게 되다라는 뜻입니다. **I've been dying to know** 는 궁금해 죽겠다, 너무 알고 싶었다는 말입니다.",
+      "situation": "오랜만에 만난 친구한테 근황 묻기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "3번 casual 의 Never again am I trying 은 도치가 글말처럼 딱딱해서 구어인 I'm never trying to keep up with the instructor again 으로 고침",
+    "5번 casual 의 Or'd you go back 은 글자로 적으면 알아보기 어려워서 Or did you go back 으로 풀어 씀",
+    "5번 formal 의 Excuse me 는 남의 말을 끊거나 실례를 구할 때 쓰는 말이라 text 의 Wait 와 뜻이 다름. One moment 로 바꿈"
+  ]
+}

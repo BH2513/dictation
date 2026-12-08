@@ -1,0 +1,112 @@
+{
+  "setId": "s351",
+  "videoId": "daily-s351",
+  "title": "Set 351",
+  "madeAt": "2026-12-08",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "응, 다이어트 끝났어. 언니 생일 전까지는 진짜 잘하고 있었는데, 케이크 한 조각 먹고 나니까 어차피 이번 주는 다 망했다 싶어서 그냥 계속 먹었어.",
+      "text": "Yeah, the diet's over. I was doing really well until my sister's birthday, but once I had one slice of cake I figured the whole week was ruined anyway, so I just kept going.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Diet's done. I was crushing it till my sister's birthday, but after one slice of cake I figured the whole week was shot anyway, so I just kept going."
+        },
+        {
+          "style": "formal",
+          "text": "Yes, my diet is over. I was making excellent progress until my sister's birthday; however, after I had a single slice of cake, I assumed the entire week was already ruined, so I simply continued."
+        }
+      ],
+      "note": "**figured** 는 속으로 그렇게 생각했다, 판단했다는 뜻입니다. **kept going** 은 멈추지 않고 계속했다는 말이고, 캐주얼의 **shot** 은 망가졌다는 뜻입니다.",
+      "situation": "다이어트가 또 실패한 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "금요일에 휴가 못 내면 토요일 아침에 출발해도 되는데, 그러면 거기서 제대로 있는 게 하루밖에 안 돼서 굳이 차 끌고 갈 만한지 잘 모르겠어.",
+      "text": "If you can't get Friday off, we could leave Saturday morning, but then we'd only have one full day there, so I'm not sure it's even worth the drive.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Can't get Friday off? Then we could go Saturday morning, but that's just one full day there, so I dunno if the drive's even worth it."
+        },
+        {
+          "style": "formal",
+          "text": "If you are unable to take Friday off, we could depart on Saturday morning; however, we would then have only one full day there, so I am not certain the drive would be worthwhile."
+        }
+      ],
+      "note": "**get Friday off** 는 금요일에 휴가를 받다, 쉬다는 뜻입니다. **worth the drive** 는 운전해서 갈 만한 가치가 있다는 말입니다.",
+      "situation": "친구랑 여행 일정 맞추기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "아니, 시즌 다섯 개짜리 드라마 또 시작하는 건 안 돼. 지난번에 네가 고른 것도 아직 다 못 봤잖아. 게다가 어차피 너 맨날 나 빼고 먼저 보잖아!",
+      "text": "No, we are not starting another show with five seasons. We still haven't finished the last one you picked, and you keep watching ahead without me anyway!",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Nope, not starting another five-season show. We haven't even finished your last pick, and you keep watching ahead without me anyway!"
+        },
+        {
+          "style": "formal",
+          "text": "No, we will not begin another series with five seasons. We have not yet finished the last one you chose, and you continue to watch ahead without me regardless."
+        }
+      ],
+      "note": "**watching ahead** 는 같이 보던 것을 혼자 앞서서 먼저 본다는 뜻입니다. 캐주얼의 **your last pick** 은 네가 지난번에 고른 것이라는 말입니다.",
+      "situation": "넷플릭스에서 뭐 볼지 정하다가 옥신각신하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "나 메인 요리까지만 먹고 일어날게. 내일 아침 일찍 비행기라서, 한 잔만 더 하면 자정까지 여기 눌러앉을 게 뻔하거든.",
+      "text": "I'm gonna head out after the main course. I've got an early flight tomorrow, and I know if I stay for one more drink, I'll end up here till midnight.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Gonna take off after the main course. Got an early flight tomorrow, and if I stay for one more drink, I'll be stuck here till midnight, I know it."
+        },
+        {
+          "style": "formal",
+          "text": "I will be leaving after the main course. I have an early flight tomorrow, and I know that if I stay for one more drink, I will end up remaining here until midnight."
+        }
+      ],
+      "note": "**head out** 은 자리를 뜨다, 나가다는 뜻입니다. **end up** 은 의도와 달리 결국 그렇게 되어 버린다는 말입니다.",
+      "situation": "저녁 모임에서 먼저 일어날 구실 만들기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "이사 도와주고 싶은데, 허리 또 다칠까 봐 진짜 무리를 못 하겠어. 지난번엔 일주일 내내 꼼짝도 못 했거든. 대신 끝나고 내가 피자 사 들고 들를까?",
+      "text": "I wish I could help you move, but I really can't risk hurting my back again. Last time I was out for a whole week. How about I come by after and bring pizza?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Wish I could help you move, but I can't risk messing up my back again. Last time I was down for a whole week. How about I swing by after with pizza?"
+        },
+        {
+          "style": "formal",
+          "text": "I wish I were able to help you move, but I cannot risk injuring my back again. The last time, I was out of action for an entire week. Perhaps I could come by afterward and bring pizza?"
+        }
+      ],
+      "note": "**can't risk** 는 그 위험을 감수할 수 없다는 뜻입니다. **out for a whole week** 는 일주일 내내 아무것도 못 하고 앓아누웠다는 말이고, 캐주얼의 **swing by** 는 잠깐 들르다는 뜻입니다.",
+      "situation": "친구 부탁을 부드럽게 거절하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "1번 formal: I have ended my diet 는 내가 일부러 그만둔 것처럼 들려 다이어트가 무너졌다는 원문의 뜻과 어긋남. My diet is over 로 바꿈"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "setId": "s355",
+  "videoId": "daily-s355",
+  "title": "Set 355",
+  "madeAt": "2026-12-09",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "한 달 정도 저녁 8시 이후로 안 먹었더니 진짜 살이 좀 빠졌거든. 근데 야근을 하기 시작했고, 배고픈 채로 잘 수는 없잖아. 그래서 다 도로 쪘어.",
+      "text": "I stopped eating after eight for like a month and I actually lost a few pounds, but then I started working late, and I'm not going to bed hungry, so it all came right back.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Tried not eating past eight for about a month and actually dropped a few pounds. Then I started working late, and I'm not going to bed starving, so yeah, it all came back."
+        },
+        {
+          "style": "formal",
+          "text": "For about a month, I did not eat anything after eight, and I did lose a few pounds. However, I then began working late, and I am not willing to go to bed hungry, so I regained all of it."
+        }
+      ],
+      "note": "**came right back** 는 빠졌던 살 같은 것이 금방 그대로 돌아왔다는 뜻입니다. casual 의 **dropped a few pounds** 는 살이 몇 파운드 빠졌다는 구어 표현입니다.",
+      "situation": "다이어트가 또 실패한 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "바비큐를 뒷마당에서 하기로 했는데 아침부터 비가 쏟아져서 전부 안으로 옮겼어. 괜찮아, 그냥 우리 거실에 들이기엔 사람이 좀 많을 뿐이야.",
+      "text": "We were supposed to do the barbecue out back, but it's been pouring since this morning, so we moved everything inside. It's fine, it's just a lot of people for our living room.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Barbecue was gonna be out back, but it's been pouring all morning, so it's all inside now. It's fine, just a ton of people crammed in the living room."
+        },
+        {
+          "style": "formal",
+          "text": "We had planned to hold the barbecue in the backyard, but it has been raining heavily since this morning, so we have moved everything indoors. It is perfectly fine; it is simply rather a lot of people for our living room."
+        }
+      ],
+      "note": "**out back** 는 집 뒤쪽, 즉 뒷마당을 말합니다. **it's been pouring** 는 비가 계속 억수같이 쏟아지고 있다는 뜻입니다.",
+      "situation": "날씨 때문에 계획 바꾼 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "아니, 오늘 밤에 내가 고른 걸 하나도 빠짐없이 다 싫다고 했잖아. 마음에 드는 게 없으면 네가 골라. 또 요리 프로그램이어도 불평 안 할게, 약속해.",
+      "text": "Okay, you've said no to every single thing I've picked tonight. If you don't like anything, then you choose, and I promise I won't complain, even if it's another cooking show.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Seriously, you've shot down everything I picked tonight. Don't like any of it? Then you pick, and I won't complain, promise. Even if it's another cooking show."
+        },
+        {
+          "style": "formal",
+          "text": "You have declined every option I have suggested this evening. If none of them appeal to you, then please choose something yourself, and I promise I will not complain, even if it is another cooking show."
+        }
+      ],
+      "note": "**every single thing** 는 하나도 빠짐없이 전부라는 걸 강조하는 말입니다. casual 의 **shot down** 는 남의 제안을 딱 잘라 거절했다는 뜻입니다.",
+      "situation": "넷플릭스에서 뭐 볼지 정하다가 옥신각신하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "자전거 상태는 좋은데, 뒷브레이크가 좀 물렁하다는 건 말씀드려야 할 것 같아요. 안 그래도 고치려고 했던 거라 먼저 고쳐 드리길 원하시면 그렇게 할 수 있어요. 대신 그러면 값을 조금 더 받아야 해요.",
+      "text": "The bike's in good shape, but I should tell you the back brake's a little soft. I've been meaning to fix it, so if you'd rather I take care of that first, I can, but then I'd have to ask a bit more for it.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Heads up, the bike's in good shape but the back brake's kinda soft. I've been meaning to fix it, so if you want me to do that first, I can, but then I'd need a bit more for it."
+        },
+        {
+          "style": "formal",
+          "text": "The bicycle is in good condition, but I should mention that the rear brake is slightly soft. I have been intending to repair it, so if you would prefer that I do so first, I can, although I would then need to ask a little more for it."
+        }
+      ],
+      "note": "**I've been meaning to** 는 진작부터 하려고 했는데 아직 못 했다는 뜻입니다. **take care of** 는 문제를 처리하거나 해결한다는 말입니다.",
+      "situation": "중고로 물건 팔면서 상태 솔직히 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "그 집 아들도 올해 파커 선생님 반이에요? 우리 딸은 매일 집에 와서 파커 선생님이 못됐다고 하는데, 또 그 선생님한테 스티커를 받았다고 하더라고요. 그래서 솔직히 좋아하는 건지 싫어하는 건지 모르겠어요.",
+      "text": "Does your son have Mrs. Parker this year too? My daughter comes home every day saying Mrs. Parker's mean, but then she tells me she got a sticker from her, so I honestly can't tell if she likes her or not.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Your son got Mrs. Parker this year too? Every day my daughter comes home going Mrs. Parker's mean, but then she says she got a sticker from her, so honestly, no clue if she likes her or not."
+        },
+        {
+          "style": "formal",
+          "text": "Does your son also have Mrs. Parker this year? My daughter comes home every day saying that Mrs. Parker is mean, yet she then tells me she received a sticker from her, so I genuinely cannot tell whether she likes her or not."
+        }
+      ],
+      "note": "**have Mrs. Parker** 처럼 have 뒤에 선생님 이름을 쓰면 그 선생님 반이라는 뜻입니다. **can't tell if** 는 ~인지 아닌지 분간이 안 된다는 말입니다.",
+      "situation": "애들 학교 얘기 나누기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "2번 formal 의 a great many people for our living room 은 원어민이 그렇게 말하지 않아 rather a lot of people 로 고침",
+    "2번 casual 이 text 와 가운데 대목(but it's been pouring since this morning, so)이 그대로 겹쳐서 더 짧은 구어로 새로 씀",
+    "3번 formal 의 please choose yourself 는 목적어가 빠져 어색해서 please choose something yourself 로 고침"
+  ]
+}

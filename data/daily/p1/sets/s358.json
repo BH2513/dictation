@@ -1,0 +1,115 @@
+{
+  "setId": "s358",
+  "videoId": "daily-s358",
+  "title": "Set 358",
+  "madeAt": "2026-12-10",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "진짜 미안해, 어젯밤에 정전이 돼서 시계가 다 초기화됐거든. 그래서 일어났을 때 6시인 줄 알았는데 알고 보니 거의 9시였어.",
+      "text": "I'm so sorry, the power went out last night and reset all the clocks, so when I woke up I thought it was six, but it was actually almost nine.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Ugh, power went out last night and reset all the clocks, so I woke up thinking it was six. It was almost nine. So sorry!"
+        },
+        {
+          "style": "formal",
+          "text": "I sincerely apologize. There was a power outage last night that reset all of the clocks, so when I woke up I believed it was six o'clock, when in fact it was nearly nine."
+        }
+      ],
+      "note": "**the power went out** 은 정전이 됐다는 뜻이에요. **reset** 은 설정이 처음으로 돌아갔다는 말이고, **actually** 는 생각했던 것과 실제가 다를 때 씁니다.",
+      "situation": "늦잠 자서 늦은 이유 둘러대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "새 매니저가 들어온 뒤로 아침마다 출근하기가 너무 싫어. 근데 거기서 6년이나 일했으니까 지금 그만두면 그 6년을 다 버리는 것 같아.",
+      "text": "Ever since they brought in the new manager, I kind of dread going in every morning, but I've been there six years, so if I leave now it feels like I'm throwing all that away.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Since the new manager started, I kinda dread going in every day. But I've been there six years, so leaving now would feel like tossing all that away."
+        },
+        {
+          "style": "formal",
+          "text": "Since the new manager was brought in, I have come to dread going to work each morning. However, I have been there for six years, so leaving now would feel like throwing all of that away."
+        }
+      ],
+      "note": "**dread** 는 앞으로 할 일이 싫고 겁난다는 뜻이에요. **brought in** 은 사람을 새로 데려왔다는 말이고, **throwing all that away** 는 그동안 쌓은 것을 다 버린다는 뜻입니다.",
+      "situation": "회사를 그만둘까 고민된다고 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "솔직히 스탠딩 책상 산 거 좀 후회돼. 실제로 서서 써 본 게 두 번쯤밖에 안 돼서, 이제는 그냥 엄청 비싼 빨래 쌓아 두는 곳이야.",
+      "text": "Honestly, I kind of regret buying the standing desk. I've only actually stood at it like twice, so now it's basically a really expensive place to pile laundry.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Not gonna lie, I kinda regret getting the standing desk. I've stood at it maybe twice, so now it's basically a super pricey laundry rack."
+        },
+        {
+          "style": "formal",
+          "text": "To be honest, I somewhat regret purchasing the standing desk. I have only actually stood at it about twice, so it has essentially become a very expensive place to pile laundry."
+        }
+      ],
+      "note": "**kind of** 는 좀, 약간이라는 뜻으로 말을 부드럽게 해 줘요. casual 의 **Not gonna lie** 는 솔직히 말하면이라는 뜻의 구어체입니다.",
+      "situation": "새로 산 물건이 후회된다고 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "정말 배우고 싶어서 3월에 기타를 샀는데, 첫 주에 손가락이 너무 아파서 자꾸 미뤘어. 그랬더니 지금은 구석에 놓여서 볼 때마다 찔리기만 해.",
+      "text": "I bought a guitar back in March because I really wanted to learn, but my fingers hurt so much the first week that I kept putting it off, and now it's just sitting in the corner making me feel guilty.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Got a guitar in March, really wanted to learn, but my fingers hurt so bad that first week I kept putting it off. Now it just sits in the corner making me feel bad."
+        },
+        {
+          "style": "formal",
+          "text": "I purchased a guitar in March because I genuinely wanted to learn, but my fingers were so sore during the first week that I kept postponing practice, and now it simply sits in the corner, making me feel guilty."
+        }
+      ],
+      "note": "**putting it off** 는 할 일을 자꾸 미룬다는 뜻이에요. **making me feel guilty** 는 죄책감이 들게 한다는 말이고, casual 의 **making me feel bad** 는 같은 뜻을 좀 더 가볍게 하는 말입니다.",
+      "situation": "새 취미를 시작했다가 흐지부지된 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "요즘 잠을 하나도 못 자. 하루 종일 피곤한데 눕기만 하면 머릿속에 못 끝낸 일들이 줄줄이 떠올라서, 결국 새벽 두 시쯤까지 폰을 보게 돼.",
+      "text": "I haven't been sleeping at all lately. I'm exhausted all day, but the second I lie down, my brain starts going through everything I didn't get done, so I end up on my phone till like two.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Can't sleep at all lately. I'm wiped out all day, but as soon as I lie down my brain starts listing everything I didn't get done, so I'm on my phone till like two."
+        },
+        {
+          "style": "formal",
+          "text": "I have not been sleeping at all recently. I am exhausted throughout the day, but the moment I lie down, my mind begins going over everything I did not accomplish, and I end up on my phone until around two."
+        }
+      ],
+      "note": "**the second I lie down** 은 눕자마자라는 뜻이에요. **end up** 은 결국 ~하게 된다는 말이고, casual 의 **wiped out** 은 완전히 녹초가 됐다는 뜻입니다.",
+      "situation": "요즘 잠을 못 잔다고 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "2번 casual 의 tossing all that 은 away 가 빠져 어색하게 끊겨서 tossing all that away 로 고침",
+    "2번 한국어 출근하는 게 좀 끔찍해 가 dread 를 직역한 느낌이라 출근하기가 너무 싫어 로 고침",
+    "3번 casual 의 a super pricey laundry pile 은 책상이 빨래 더미 자체가 된 것처럼 읽혀서 a super pricey laundry rack 으로 고침",
+    "4번 casual 의 guilt-tripping 은 보통 사람이 일부러 죄책감을 줄 때 쓰는 말이라 making me feel bad 로 바꾸고, 앞부분도 text 와 덜 겹치게 줄이고 note 를 그에 맞게 고침"
+  ]
+}

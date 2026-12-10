@@ -1,0 +1,114 @@
+{
+  "setId": "s357",
+  "videoId": "daily-s357",
+  "title": "Set 357",
+  "madeAt": "2026-12-10",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "헬스장 갈 준비 다 해 놨는데, 언니한테 전화가 와서 한 시간 정도 수다 떨었거든. 끊고 나니까 그냥 가기가 싫어지더라.",
+      "text": "I was all set to go to the gym, but then my sister called and we ended up talking for like an hour, and by the time we hung up I just didn't feel like going anymore.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Had my gym stuff all ready, then my sister called and we talked for like an hour, and after that I just wasn't feeling it anymore."
+        },
+        {
+          "style": "formal",
+          "text": "I had fully intended to go to the gym, but my sister telephoned and we ended up speaking for about an hour, and by the time we finished, I no longer wished to go."
+        }
+      ],
+      "note": "**all set** 은 준비가 다 됐다는 뜻이에요. **ended up** 은 계획과 달리 결국 그렇게 됐다는 말이고, casual 의 **wasn't feeling it** 은 마음이 안 내킨다는 뜻이에요.",
+      "situation": "운동 가려다 말게 된 핑계 대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "요즘 계란값 얼마인지 봤어? 예전엔 가격도 안 보고 열두 개짜리 한 팩 그냥 집었는데, 이젠 진짜 그 앞에 서서 머릿속으로 계산하고 있어.",
+      "text": "Have you seen how much eggs cost now? I used to just grab a dozen without even looking, but now I actually stand there and do the math in my head.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Seen egg prices lately? I used to grab a dozen without even looking, and now I'm standing there doing math in my head."
+        },
+        {
+          "style": "formal",
+          "text": "Have you noticed how much eggs cost now? I used to purchase a dozen without even checking the price, but now I find myself standing there calculating it in my head."
+        }
+      ],
+      "note": "**do the math** 는 머릿속으로 계산해 본다는 말이에요. **grab** 은 가볍게 집어 든다는 느낌이고, **a dozen** 은 열두 개 묶음이에요.",
+      "situation": "물가 오른 거 투덜대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "호수 쪽으로 차 타고 가려고 했는데, 토요일 아침에 차 시동이 안 걸려서 그냥 집에서 영화 봤어. 근데 솔직히 나쁘지 않았어.",
+      "text": "We were gonna drive up to the lake, but my car wouldn't start on Saturday morning, so we just stayed home and watched movies, and honestly, it wasn't that bad.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Lake trip was the plan, but my car wouldn't start Saturday morning, so we stayed in and watched movies, and honestly? Wasn't that bad."
+        },
+        {
+          "style": "formal",
+          "text": "We had planned to drive up to the lake, but my car would not start on Saturday morning, so we remained at home and watched films, and to be honest, it was not too bad."
+        }
+      ],
+      "note": "**wouldn't start** 는 시동이 안 걸렸다는 말이에요. **wasn't that bad** 는 생각보다 괜찮았다는 뜻이고, casual 의 **stayed in** 은 밖에 안 나가고 집에 있었다는 뜻이에요.",
+      "situation": "친구한테 주말에 뭐 했는지 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "앉을 데 찾으려고 카페를 세 군데나 가 봤는데, 다 노트북 하는 사람들로 꽉 차 있어서 결국 차에서 일했어.",
+      "text": "I went to three different coffee shops looking for a place to sit, but every single one was packed with people on laptops, so I ended up working in my car.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Tried three coffee shops to find a seat, and every one was packed with laptop people, so I just ended up working in my car."
+        },
+        {
+          "style": "formal",
+          "text": "I visited three different coffee shops in search of a place to sit, but every one of them was full of people working on laptops, so I ultimately worked in my car."
+        }
+      ],
+      "note": "**packed with** 는 무엇으로 꽉 차 있다는 말이에요. **every single one** 은 하나도 빠짐없이 전부라고 힘줘 말할 때 써요.",
+      "situation": "카페에 자리가 없어서 헤맨 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "우리 고양이가 이제 욕조를 자기 침대로 정했나 봐. 자기 침대가 세 개나 있는데 왜 그러는지 모르겠어. 매일 아침 거기 들어가 있으면서 무슨 내가 이상한 애인 것처럼 쳐다본다니까.",
+      "text": "My cat has apparently decided that the bathtub is her new bed. I don't get it, because she has like three beds of her own, but every morning she's in there, looking at me like I'm the weird one.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "So my cat's decided the bathtub's her bed now. No clue why, she's got like three beds, but every morning she's in there giving me this look like I'm the weird one."
+        },
+        {
+          "style": "formal",
+          "text": "My cat appears to have decided that the bathtub is her new bed. I do not understand it, as she has three beds of her own, yet every morning she is in there, looking at me as though I am the strange one."
+        }
+      ],
+      "note": "**apparently** 는 보아하니 그런 것 같다는 말이에요. **I don't get it** 은 이해가 안 된다는 뜻이고, **like I'm the weird one** 은 내가 이상한 사람인 것처럼이라는 말이에요.",
+      "situation": "키우는 강아지나 고양이 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "2번 한국어의 '한 판'은 계란 30개라 영어의 a dozen(12개)과 수가 안 맞아서 '열두 개짜리 한 팩'으로 고침",
+    "5번 formal 의 'roughly three beds'가 어색함. 여기서 like 는 대충 몇 개인지 어림하는 말이 아니라 말버릇이라서 'three beds of her own'으로 고침",
+    "5번 한국어가 번역투로 끊겨 있어서 친구에게 하는 말처럼 자연스럽게 이어 다시 씀"
+  ]
+}

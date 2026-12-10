@@ -1,0 +1,114 @@
+{
+  "setId": "s359",
+  "videoId": "daily-s359",
+  "title": "Set 359",
+  "madeAt": "2026-12-10",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "3월 첫째 주로 하면 안 될까? 그 주에 이미 휴가 내 놨거든. 그래도 정말 안 되겠으면 바꿔 볼 수는 있을 것 같아.",
+      "text": "Can you do the first week of March instead? I already asked for that week off, but if it really doesn't work for you, I guess I could try and switch it.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Any chance the first week of March works? I already put in for that week off, but if it's really a problem I guess I can try and swap it."
+        },
+        {
+          "style": "formal",
+          "text": "Would the first week of March be possible instead? I have already requested that week off, but if it is truly inconvenient for you, I suppose I could try to change it."
+        }
+      ],
+      "note": "**asked for that week off** 는 그 주에 쉬겠다고 휴가를 신청해 뒀다는 말입니다. casual 의 **put in for** 도 같은 뜻으로, 휴가나 요청을 넣었다고 할 때 씁니다.",
+      "situation": "친구랑 여행 일정 맞추기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "무릎 때문에 병원에 갔는데 의사가 거의 내내 혈압 얘기만 했어. 그래서 무릎이 왜 그런지는 아직도 모르고, 소금은 줄여야 한대.",
+      "text": "I went in about my knee, and the doctor spent pretty much the whole time on my blood pressure, so I still don't know what's going on with my knee, but apparently I need to cut back on salt.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "So I go in for my knee, and the doc basically spends the whole visit on my blood pressure. Still no clue what's up with my knee, but hey, apparently I gotta cut back on salt."
+        },
+        {
+          "style": "formal",
+          "text": "I went to see the doctor about my knee, and the doctor spent nearly the entire appointment discussing my blood pressure. I still do not know what is wrong with my knee, but apparently I need to reduce my salt intake."
+        }
+      ],
+      "note": "**cut back on** 은 무언가를 줄인다는 뜻입니다. **apparently** 는 남한테 들은 말을 전할 때 쓰는 말로, 우리말의 ~래, ~라더라에 가깝습니다.",
+      "situation": "병원 갔다 온 얘기 가볍게 하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "마당 있는 집을 찾았어. 애들은 엄청 좋아하겠지만, 출퇴근 시간이 한 40분은 더 걸릴 거야. 내 인생에서 그만큼을 차 안에 앉아서 보내고 싶은지 잘 모르겠어.",
+      "text": "We found a place with a yard, which the kids would love, but it'd add like forty minutes to my commute, and I'm not sure I want to spend that much of my life sitting in the car.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Okay, there's this place with a yard, and the kids would totally love it, but it's like forty more minutes on my commute, and I dunno if I wanna spend that much of my life stuck in the car."
+        },
+        {
+          "style": "formal",
+          "text": "We found a house with a yard, which the children would love, but it would add approximately forty minutes to my commute, and I am not certain I want to spend that much of my life sitting in the car."
+        }
+      ],
+      "note": "**commute** 는 출퇴근 길이나 출퇴근 시간을 말합니다. 숫자 앞의 **like** 는 대충, 한 정도의 뜻으로 말할 때 자주 붙습니다.",
+      "situation": "이사를 갈까 말까 고민 털어놓기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "내 폰이 자꾸 혼자 이상한 짓을 해. 테이블에 내려놨다가 다시 집으면 앱이 세 개나 열려 있고, 우리 상사한테 아무 글자나 잔뜩 문자로 보내 놨더라니까.",
+      "text": "My phone keeps doing stuff on its own. Like, I'll put it down on the table, and when I pick it back up, it's opened three apps and texted my boss a bunch of random letters.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Ugh, my phone's got a mind of its own. I'll set it down on the table, pick it back up, and boom, three apps are open and it's sent my boss a bunch of random letters."
+        },
+        {
+          "style": "formal",
+          "text": "My phone continues to do things on its own. For example, I will set it down on the table, and when I pick it up again, it has opened three applications and sent my manager a message full of random letters."
+        }
+      ],
+      "note": "**on its own** 은 누가 시키지 않았는데 저절로라는 뜻입니다. casual 의 **got a mind of its own** 은 물건이 제멋대로 군다고 할 때 쓰는 말입니다.",
+      "situation": "폰이 자꾸 이상하다고 설명하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "오늘 밤에 애한테 같은 책을 네 번이나 읽어 줬어. 끝날 때마다 한 번 더! 그러는 거야. 너무 피곤해서 결국 애보다 내가 먼저 잠들어 버렸어.",
+      "text": "I read him the same book four times tonight, because every time I got to the end he'd go, one more, and I was so tired I actually fell asleep before he did.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Four times! That's how many times I read him the same book tonight. Every time I hit the end he'd say one more, and I was so wiped I actually dozed off before he did."
+        },
+        {
+          "style": "formal",
+          "text": "I read him the same book four times this evening, because each time I reached the end he would ask for one more, and I was so exhausted that I actually fell asleep before he did."
+        }
+      ],
+      "note": "**he'd go** 는 그 애가 매번 그렇게 말했다는 뜻의 구어입니다. 말을 전할 때 say 대신 go 를 자주 씁니다. casual 의 **wiped** 는 완전히 녹초가 됐다는 말입니다.",
+      "situation": "아이 재우다가 진 빠진 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "1번: 첫째 주에 휴가를 냈다면서 둘째 주로 바꾸자고 해 앞뒤가 안 맞았습니다. 영어·casual·formal·한국어를 모두 첫째 주로 바꾸자는 내용으로 고쳤고, note 의 별표 표현도 고친 문장에 나오는 그대로(asked for that week off) 맞췄습니다.",
+    "2번 formal: 의사를 he 로 적어 성별을 정해 버려서 원문처럼 the doctor 로 바꿨습니다.",
+    "4번 formal: a message of random letters 는 어색해서 a message full of random letters 로 고쳤습니다."
+  ]
+}

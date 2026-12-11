@@ -1,0 +1,115 @@
+{
+  "setId": "s362",
+  "videoId": "daily-s362",
+  "title": "Set 362",
+  "madeAt": "2026-12-11",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "헬스장에서 보자고 한 건 아는데, 옆집 사람이 문이 잠겨서 집에 못 들어가는 바람에 열쇠 기사 올 때까지 같이 기다리게 됐어. 그냥 내일 하면 안 될까?",
+      "text": "I know I said I'd meet you at the gym, but my neighbor locked herself out and I ended up waiting with her for the locksmith, so can we just do tomorrow instead?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Sorry, I know we said the gym, but my neighbor got locked out and I was stuck waiting with her for the locksmith. Tomorrow work?"
+        },
+        {
+          "style": "formal",
+          "text": "I apologize. I know I said I would meet you at the gym, but my neighbor locked herself out and I ended up waiting with her for the locksmith. Would it be possible to meet tomorrow instead?"
+        }
+      ],
+      "note": "**locked herself out** 은 열쇠를 안에 두고 나와서 문이 잠겨 못 들어간 상황을 말합니다. **ended up** 은 계획에 없이 결국 ~하게 됐다는 뜻입니다.",
+      "situation": "운동 가려다 말게 된 핑계 대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "자꾸 새벽 네 시쯤에 깨서 그냥 누운 채로 천장만 보고 있어. 딱히 스트레스 받는 것도 없는 것 같은데, 왜 자꾸 이러는지 모르겠어.",
+      "text": "I keep waking up at like four and then I just lie there staring at the ceiling. I'm not even stressed about anything, I don't think, so I have no idea why it keeps happening.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "I'm up at like four every night, just lying there staring at the ceiling. Not even stressed, I don't think, so no clue why it keeps happening."
+        },
+        {
+          "style": "formal",
+          "text": "I keep waking up at around four and then lying awake staring at the ceiling. I do not believe I am stressed about anything, so I have no idea why this keeps happening."
+        }
+      ],
+      "note": "**like** 는 숫자 앞에서 대략 ~쯤이라는 뜻으로 씁니다. 말 끝에 붙인 **I don't think** 는 확신이 없다는 느낌을 더해 줍니다.",
+      "situation": "요즘 잠을 못 잔다고 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "아니 예쁘긴 한데, 마음에 드냐고 벌써 두 번이나 물어봤잖아. 너도 마음 한구석으로는 이미 반품할 거라는 거 아는 것 같은데.",
+      "text": "I mean, it's nice, but you've asked me twice now if I like it, so I think part of you already knows you're gonna take it back.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Yeah, it's nice, but that's twice you've asked if I like it, so I'm guessing you kinda already know you're gonna return it."
+        },
+        {
+          "style": "formal",
+          "text": "It is nice, but you have now asked me twice whether I like it, so I suspect part of you already knows you are going to return it."
+        }
+      ],
+      "note": "**take it back** 은 산 물건을 가게에 도로 가져가 반품한다는 뜻입니다. **part of you** 는 마음 한구석으로는 이라는 느낌입니다.",
+      "situation": "친구가 산 옷 어떠냐고 물었을 때 솔직하게 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "이번엔 목요일까지 단 거 하나도 안 먹고 버텼거든. 솔직히 나한테는 신기록이야. 근데 누가 회사에 도넛을 사 와서 하나쯤은 괜찮겠지 했는데, 그러다 세 개를 먹었어.",
+      "text": "I made it to Thursday without any sugar this time, which is honestly a record for me, but then someone brought donuts into work and I figured one wouldn't hurt, and then I had three.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Got all the way to Thursday with no sugar, which is a record for me, honestly. Then someone brought donuts to work, I figured one's fine, and yeah, I had three."
+        },
+        {
+          "style": "formal",
+          "text": "I managed to go until Thursday without any sugar this time, which is genuinely a record for me. However, someone brought donuts to work. I thought one would not hurt, and I ended up having three."
+        }
+      ],
+      "note": "**made it to** 는 어떤 시점까지 버텨 냈다는 뜻입니다. **one wouldn't hurt** 는 하나쯤은 괜찮겠지 하고 스스로 핑계를 댈 때 씁니다.",
+      "situation": "다이어트가 또 실패한 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "아니야 엄마, 나 괜찮아, 진짜로. 요즘 일이 좀 바빠서 전화를 못 한 거야. 응, 밥 잘 먹고 있어. 일이 좀 잠잠해지면 들를게, 알았지?",
+      "text": "No, I'm fine, Mom, really. Work's just been busy, that's why I haven't called. Yes, I'm eating. I'll come by when things calm down a little, okay?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Mom, relax, I'm fine. Work's been crazy, that's all. Yes, I'm eating. I'll swing by once things calm down, okay?"
+        },
+        {
+          "style": "formal",
+          "text": "No, really, I am fine, Mom. Work has simply been busy, which is why I have not called. Yes, I am eating. I will come by when things calm down a little, all right?"
+        }
+      ],
+      "note": "**come by** 는 잠깐 들르다는 뜻이고, 캐주얼한 **swing by** 도 같은 뜻입니다. **calm down** 은 사람뿐 아니라 바쁜 일이 잠잠해질 때도 씁니다.",
+      "situation": "부모님 안부 전화에서 잘 지낸다고 둘러대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "4번 formal: 쉼표로 세 마디를 이어 붙여 문장이 엉켜서 마침표로 나누고 결과를 분명하게 고침",
+    "5번 casual: 앞부분이 text와 거의 같고 that's all, that's why 가 겹쳐 어색해서 새로 씀",
+    "5번 formal: 엄마를 Mother 라고 부르는 것은 격식이 아니라 부자연스러워서 Mom 으로 되돌림",
+    "5번 ko: 바빠서 그래, 그래서 가 겹쳐 말이 늘어져서 한 마디로 줄임"
+  ]
+}

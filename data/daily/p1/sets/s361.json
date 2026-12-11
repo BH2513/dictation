@@ -1,0 +1,116 @@
+{
+  "setId": "s361",
+  "videoId": "daily-s361",
+  "title": "Set 361",
+  "madeAt": "2026-12-11",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "배송 조회에 월요일부터 배송 중이라고만 떠 있어서 이번 주 내내 거의 집에 갇혀 있었어. 딱 10분만 나가도 꼭 그때 올 게 뻔하거든.",
+      "text": "The tracking has said out for delivery since Monday, so I've basically been stuck at home all week, because I just know if I leave for ten minutes, that's when they'll show up.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "I've been stuck at home all week. Tracking's said out for delivery since Monday, and I just know the second I leave for ten minutes, that's when they'll show up."
+        },
+        {
+          "style": "formal",
+          "text": "The tracking has shown the package as out for delivery since Monday, so I have essentially remained at home all week, because I am certain that if I leave for even ten minutes, that is when the courier will arrive."
+        }
+      ],
+      "note": "**out for delivery** 는 택배 조회에서 배송 출발, 배송 중이라는 뜻이에요. **stuck at home** 은 어쩔 수 없이 집에 묶여 있다는 말이고, **that's when they'll show up** 은 하필 그때 온다는 느낌이에요.",
+      "situation": "택배가 안 와서 답답한 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "오늘 밤엔 제발 새 드라마 또 시작하지 말자. 시작해 놓고 다 안 본 게 아직 세 개나 있잖아. 그중에 하나 고르든지 아니면 그냥 영화 보자.",
+      "text": "Can we please not start another show tonight? We still haven't finished the last three we started, so either we pick one of those or we just watch a movie.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "No new show tonight, okay? We've still got three we never finished, so let's pick one of those or just do a movie."
+        },
+        {
+          "style": "formal",
+          "text": "Could we please not start another series this evening? We have not yet finished the last three we started, so we should either choose one of those or simply watch a film."
+        }
+      ],
+      "note": "**Can we please not** ~ 은 ~하지 말자고 살짝 조르듯 말할 때 써요. 여기서 **show** 는 드라마 같은 TV 시리즈예요. casual 의 **just do a movie** 는 그냥 영화나 보자를 가볍게 한 말이에요.",
+      "situation": "넷플릭스에서 뭐 볼지 정하다가 옥신각신하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "사촌들 만날 때마다 맨날 똑같은 질문이야. 결혼은 언제 하냐, 집은 언제 사냐. 그럼 난 그냥 웃으면서 고개만 끄덕여. 어느 것 하나 대답할 게 없으니까.",
+      "text": "Every time I see my cousins it's the same questions. When are you getting married, when are you buying a place, and I just smile and nod, because I don't have an answer for any of it.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "It's always the same stuff with my cousins. When're you getting married, when're you buying a place, and I just smile and nod since I've got no answer for any of it."
+        },
+        {
+          "style": "formal",
+          "text": "Whenever I see my cousins, I am asked the same questions: when I plan to marry and when I intend to buy a home. I simply smile and nod, because I do not have an answer to any of them."
+        }
+      ],
+      "note": "**smile and nod** 는 대답 대신 웃으며 고개만 끄덕이고 넘어가는 걸 말해요. **buying a place** 는 집을 장만한다는 뜻으로, house 대신 place 를 많이 써요.",
+      "situation": "친척들 모인 자리에서 질문 공세 받은 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "이번 주말에 바닷가로 드라이브 가려고 했는데, 눈이 올 수도 있다고 해서 일주일 미뤘어. 아니 근데, 막상 날씨 좋으면 나 진짜 열받을 것 같아.",
+      "text": "We were gonna drive to the coast this weekend, but they're saying it might snow, so we pushed it back a week. I mean, if it ends up being nice out, I'm gonna be so mad.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "So we were gonna hit the coast this weekend, but they're saying it might snow, so we pushed it a week. If it ends up nice out, I'm gonna be so mad."
+        },
+        {
+          "style": "formal",
+          "text": "We had planned to drive to the coast this weekend, but the forecast suggests it may snow, so we have postponed the trip by a week. That said, if the weather turns out to be pleasant, I will be quite upset."
+        }
+      ],
+      "note": "**pushed it back a week** 는 일정을 일주일 뒤로 미뤘다는 뜻이에요. **nice out** 은 바깥 날씨가 좋다는 말이고, **they're saying** 은 일기예보에서 그러더라는 느낌이에요.",
+      "situation": "날씨 때문에 계획 바꾼 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "그러니까, 그 친구가 간호사인데 야간 근무를 해서 약속 잡기가 좀 힘들어. 근데 진짜로 불러내기만 하면, 내가 아는 남자 중에 손꼽히게 착한 사람이야.",
+      "text": "Okay, so he's a nurse and he works nights, so he can be kind of hard to pin down, but if you can actually get him to come out, he's one of the nicest guys I know.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "He works nights as a nurse, so he's kinda hard to pin down, but if you actually get him out, he's one of the nicest guys I know."
+        },
+        {
+          "style": "formal",
+          "text": "He is a nurse who works night shifts, so he can be somewhat difficult to make plans with, but if you are able to persuade him to go out, he is one of the kindest men I know."
+        }
+      ],
+      "note": "**hard to pin down** 은 바빠서 약속을 딱 정하기 어려운 사람을 말해요. **works nights** 는 야간 근무를 한다는 뜻이고, **get him to come out** 은 그 사람을 밖으로 불러낸다는 말이에요.",
+      "situation": "친구 소개팅 주선하면서 상대가 어떤 사람인지 설명하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "2번 formal 의 Would it be possible not to begin 은 어색한 영어라 Could we please not start 로 고쳤습니다",
+    "3번 formal 의 When I am getting married 는 물음을 옮겨 적은 꼴이 틀려 뜻이 흐려지므로 콜론 뒤에 when I plan to marry 꼴로 다시 썼습니다",
+    "4번 formal 의 Admittedly 는 text 의 I mean 과 결이 달라 That said 로 바꿨습니다",
+    "5번 한국어 제일 착한 사람 중 하나야 는 one of the 를 그대로 옮긴 번역투라 손꼽히게 착한 사람이야 로 고쳤습니다",
+    "5번 formal 의 persuade him to join us 는 text 에 없는 us 가 끼어들어 persuade him to go out 으로 고쳤습니다"
+  ]
+}

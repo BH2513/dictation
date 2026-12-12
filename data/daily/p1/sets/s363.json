@@ -1,0 +1,115 @@
+{
+  "setId": "s363",
+  "videoId": "daily-s363",
+  "title": "Set 363",
+  "madeAt": "2026-12-12",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "주말 내내 집 밖에 한 번도 안 나갔어. 부엌 청소라도 해야지 하고 계속 생각만 하다가 결국 안 했는데, 오히려 몇 주 만에 제일 기분이 좋아.",
+      "text": "I didn't leave the house once all weekend. I kept thinking I should at least clean the kitchen, but I never did, and I actually feel better than I have in weeks.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Didn't leave the house once all weekend. Kept telling myself I should at least clean the kitchen, never did, and honestly I feel better than I have in weeks."
+        },
+        {
+          "style": "formal",
+          "text": "I did not leave the house once during the entire weekend. I kept thinking that I ought to at least clean the kitchen, but I never did, and I actually feel better than I have in weeks."
+        }
+      ],
+      "note": "**didn't leave the house once** 는 집 밖에 한 번도 안 나갔다는 뜻이에요. 부정문 끝의 once 가 한 번도의 느낌을 줍니다. **feel better than I have in weeks** 는 몇 주 만에 가장 기분이 좋다는 말이에요.",
+      "situation": "주말에 아무것도 안 하고 쉰 게 좋았다고 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "우리 예전엔 거의 금요일마다 음식 시켜 먹었는데, 요즘은 둘이서만 먹어도 60달러는 나와서 거의 끊다시피 했어. 그게 진짜 아쉬워.",
+      "text": "We used to get takeout pretty much every Friday, but now it's like sixty dollars just for the two of us, so we've kind of stopped, and I really miss it.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Friday was basically takeout night for us, but now it's like sixty bucks for just the two of us, so we kinda quit, and I really miss it."
+        },
+        {
+          "style": "formal",
+          "text": "We used to order takeout nearly every Friday, but it now costs about sixty dollars for just the two of us, so we have more or less stopped, and I genuinely miss it."
+        }
+      ],
+      "note": "**get takeout** 은 음식을 포장하거나 시켜 먹는다는 말이에요. **pretty much** 는 거의라는 뜻으로 말할 때 아주 자주 씁니다.",
+      "situation": "물가 오른 거 투덜대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "계속 다른 회사 자리를 알아보는데, 마음에 드는 데가 보일 때마다 괜히 이런저런 이유 대면서 스스로 접게 돼. 그래도 여기는 사정이 어떤지는 아니까.",
+      "text": "I keep looking at other jobs, but every time I find one I like, I talk myself out of it, because at least here I know what I'm dealing with.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Every time I look at other jobs and find one I like, I talk myself out of it, 'cause at least here I know what I'm getting."
+        },
+        {
+          "style": "formal",
+          "text": "I continue to look at other positions, but whenever I find one that I like, I talk myself out of applying, because at least here I know what I am dealing with."
+        }
+      ],
+      "note": "**talk myself out of it** 은 하려던 일을 스스로 이런저런 이유를 대며 그만둔다는 뜻이에요. **know what I'm dealing with** 는 여기 사정이 어떤지, 뭘 겪게 될지는 안다는 말입니다.",
+      "situation": "회사를 그만둘까 고민된다고 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "등에 있던 점 드디어 검사받았는데 아무것도 아니래. 다행이긴 한데, 너무 오래 걱정했던 터라 지금은 괜히 좀 바보 같은 기분이야.",
+      "text": "I finally got that mole on my back checked, and it's nothing, which is great, but I'd been worrying about it for so long that now I kind of feel stupid.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Finally had that mole on my back looked at, and it's nothing, which is great, but I worried about it for so long I kinda feel dumb now."
+        },
+        {
+          "style": "formal",
+          "text": "I finally had the mole on my back examined, and it is nothing, which is wonderful, but I had been worrying about it for so long that I now feel rather foolish."
+        }
+      ],
+      "note": "**got that mole on my back checked** 처럼 get 뒤에 대상과 checked 를 붙이면 남에게 검사를 받았다는 뜻이 돼요. **kind of feel stupid** 는 좀 바보 같은 기분이라는 말입니다.",
+      "situation": "병원 갔다 온 얘기 가볍게 하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "나 달리기 시작한다고 했던 거 기억나? 한 2주 하다가 날이 추워져서 봄에 다시 하자 했거든. 그래서 뭐, 운동화는 지금 현관 옆에 그냥 놓여 있어.",
+      "text": "Remember when I said I was gonna start running? I did it for like two weeks, but then it got cold, and I told myself I'd pick it up again in the spring, so yeah, the shoes are just sitting by the door now.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "You know how I said I was gonna start running? Lasted like two weeks, then it got cold, and I figured I'd start again in the spring, so yeah, the shoes are just sitting by the door."
+        },
+        {
+          "style": "formal",
+          "text": "Do you remember when I said I was going to start running? I kept it up for about two weeks, but then it became cold, and I told myself I would resume in the spring, so the shoes are now simply sitting by the door."
+        }
+      ],
+      "note": "**pick it up again** 은 그만뒀던 일을 다시 시작한다는 뜻이에요. **sitting by the door** 는 물건이 문 옆에 그냥 놓여 있다는 말로, 안 쓰고 방치돼 있다는 느낌을 줍니다.",
+      "situation": "새 취미를 시작했다가 흐지부지된 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "2번 한국어: '둘이 먹는데도 60달러 가까이'는 영어의 like sixty dollars(60달러쯤)와 어감이 달라서 '둘이서만 먹어도 60달러는 나와서'로 고침",
+    "3번 한국어: '내가 나를 설득해서 접어'가 번역투라서 '괜히 이런저런 이유 대면서 스스로 접게 돼'로 고침",
+    "3번 note: know what I'm dealing with 설명이 직역이라 '여기 사정이 어떤지는 안다'는 실제 뜻으로 고침",
+    "4번 한국어: '바보가 된 기분이야'가 어색해서 '괜히 좀 바보 같은 기분이야'로 고침"
+  ]
+}

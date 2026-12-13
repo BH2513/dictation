@@ -1,0 +1,114 @@
+{
+  "setId": "s366",
+  "videoId": "daily-s366",
+  "title": "Set 366",
+  "madeAt": "2026-12-13",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "폰이 하루에 세 번쯤 저절로 꺼졌다 켜져. 껐다 켜 보기도 벌써 했는데, 업데이트 때문인지 그냥 오래돼서 그런 건지 모르겠어.",
+      "text": "My phone's been restarting itself like three times a day, and I already tried turning it off and back on, so I don't know if it's the update or if it's just getting old.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Ugh, this phone keeps restarting on its own, like three times a day. I already did the off and on thing too, so is it the update or is it just old?"
+        },
+        {
+          "style": "formal",
+          "text": "My phone has been restarting itself approximately three times a day. I have already tried turning it off and on again, so I am not sure whether the update is responsible or whether it is simply getting old."
+        }
+      ],
+      "note": "**restarting itself** 는 기계가 저절로 재부팅된다는 말이에요. casual 의 **the off and on thing** 은 껐다 켜 보는 흔한 해결법을 가볍게 가리키는 말이에요.",
+      "situation": "폰이 자꾸 이상하다고 설명하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "자리 찾느라 가게를 네 군데쯤 돌았는데 하나같이 꽉 차 있어서, 결국 커피를 테이크아웃해서 차에서 마셨어.",
+      "text": "We went to like four different places looking for a table, and every single one was packed, so we ended up just getting our coffee to go and drinking it in the car.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "We tried like four places for a table and they were all packed, so we just grabbed coffee to go and drank it in the car."
+        },
+        {
+          "style": "formal",
+          "text": "We visited four different places in search of a table, and every one of them was full, so in the end we ordered our coffee to go and drank it in the car."
+        }
+      ],
+      "note": "**packed** 는 사람이 꽉 찼다는 뜻이고, **to go** 는 포장해 간다는 뜻이에요. **ended up** 은 결국 그렇게 됐다는 말이에요.",
+      "situation": "카페에 자리가 없어서 헤맨 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "토요일 아침 말고 금요일 밤에 출발하면 거기서 하루를 통째로 더 있을 수 있어. 근데 너 그만큼 일찍 퇴근할 수 있어?",
+      "text": "If we leave Friday night instead of Saturday morning, we'd get a whole extra day there, but can you actually get off work early enough for that?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Okay, so if we head out Friday night and not Saturday morning, that's a whole extra day there. Can you get off work early enough though?"
+        },
+        {
+          "style": "formal",
+          "text": "If we were to depart on Friday evening rather than Saturday morning, we would have an entire additional day there. Would you be able to leave work early enough to do that?"
+        }
+      ],
+      "note": "**get off work** 는 퇴근한다는 뜻이에요. **a whole extra day** 는 하루를 온전히 더 얻는다는 느낌이에요.",
+      "situation": "친구랑 여행 일정 맞추기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "이사 진짜 도와주고 싶어, 진심이야. 근데 그 토요일엔 누나 애들 봐 주기로 이미 말해 놨어. 다른 주말이었으면 당연히 갔지.",
+      "text": "I'd really like to help you move, I would, but I already told my sister I'd watch her kids that Saturday. If it was any other weekend, I'd be there.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Man, I really wanna help you move, I do, but I already said I'd watch my sister's kids that Saturday. Any other weekend and I'm there."
+        },
+        {
+          "style": "formal",
+          "text": "I would very much like to help you move, truly, but I have already promised my sister that I would look after her children that Saturday. If it were any other weekend, I would be there."
+        }
+      ],
+      "note": "**watch her kids** 는 아이들을 봐 준다는 뜻이에요. **I'd be there** 는 꼭 가겠다는 말이고, casual 의 **I'm there** 도 같은 뜻이에요.",
+      "situation": "친구 부탁을 부드럽게 거절하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "윗집 남자가 새벽 1시쯤까지 돌아다니는데, 진짜 부츠 신고 다니는 것 같아. 유난 떠는 이웃은 되기 싫은데 일주일째 잠을 제대로 못 자서 아무래도 한마디 해야 할 것 같아.",
+      "text": "The guy upstairs walks around in what I swear are boots until like one in the morning, and I don't want to be that neighbor, but I haven't slept properly in a week, so I think I'm gonna have to say something.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "So the upstairs guy stomps around in what's gotta be boots till like one a.m. I don't wanna be that neighbor, but I haven't really slept in a week, so I think I gotta say something."
+        },
+        {
+          "style": "formal",
+          "text": "The man who lives upstairs walks around in what I am certain are boots until approximately one in the morning. I do not wish to be a difficult neighbor, but I have not slept properly in a week, so I believe I will have to say something."
+        }
+      ],
+      "note": "**that neighbor** 는 남들이 싫어하는 그런 이웃이라는 뜻이에요. **say something** 은 불만을 말한다는 뜻이고, **what I swear are boots** 는 분명 부츠 같다고 강조하는 말이에요.",
+      "situation": "층간소음 때문에 힘들다고 하소연하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "2번 casual 맨 앞의 Honestly 는 뜻 없이 붙인 말버릇이라 뺐습니다.",
+    "5번 casual 의 I'm kinda gonna have to 는 kinda 와 gonna have to 가 겹쳐 어색해서 I think I gotta 로 고쳤습니다.",
+    "5번 한국어의 까다로운 이웃은 that neighbor 의 느낌(유난 떠는 그런 이웃)이 약해서 유난 떠는 이웃으로 바꾸고, 앞 문장도 더 자연스럽게 다듬었습니다."
+  ]
+}

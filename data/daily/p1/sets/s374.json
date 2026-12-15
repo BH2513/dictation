@@ -1,0 +1,119 @@
+{
+  "setId": "s374",
+  "videoId": "daily-s374",
+  "title": "Set 374",
+  "madeAt": "2026-12-16",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "미안, 미안, 알아. 알람은 울렸는데 자다가 꺼 버렸나 봐. 정신 차려 보니 8시 반이더라고. 커피 사러 들르지도 못했어.",
+      "text": "Sorry, sorry, I know. My alarm went off, but I must've turned it off in my sleep, because the next thing I knew it was eight thirty, and I didn't even stop for coffee.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Ugh, I know, I know. My alarm went off but I guess I shut it off half asleep, 'cause next thing I know it's eight thirty, so I didn't even grab coffee."
+        },
+        {
+          "style": "formal",
+          "text": "I apologize, I am aware that I am late. My alarm did go off, but I must have turned it off while I was still asleep, because the next thing I knew it was eight thirty, and I did not even stop for coffee."
+        }
+      ],
+      "note": "**the next thing I knew** 는 정신 차려 보니, 어느새 라는 뜻으로 시간이 훌쩍 지나간 걸 말할 때 씁니다. **must've turned it off** 는 꺼 버렸나 봐처럼 지난 일을 짐작할 때 씁니다.",
+      "situation": "늦잠 자서 늦은 이유 둘러대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "첫째 주는 사촌 결혼식 때문에 안 되는데, 12일로 미뤄 주면 나는 완전 시간 돼. 어차피 그때 비행기표도 더 싸고.",
+      "text": "I can't do the first week because of my cousin's wedding, but if you can push it back to the twelfth, I'm totally free, and the flights are cheaper then anyway.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "First week's no good, my cousin's getting married. Can you push it to the twelfth? I'm totally free then, and flights are cheaper anyway."
+        },
+        {
+          "style": "formal",
+          "text": "I am unable to travel during the first week because of my cousin's wedding. However, if the trip could be postponed to the twelfth, I would be entirely available, and the flights would be less expensive at that time as well."
+        }
+      ],
+      "note": "**push it back** 은 일정을 뒤로 미루다라는 뜻입니다. **I'm totally free** 는 그때 완전히 시간 된다는 말이에요.",
+      "situation": "친구랑 여행 일정 맞추기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "자꾸 새벽 4시쯤 깨서 다시 잠이 안 와. 그래서 오후만 되면 완전 좀비야. 그렇다고 낮잠을 자면 그날 밤에 또 4시에 눈이 떠져.",
+      "text": "I keep waking up around four and I can't fall back asleep, so by the afternoon I'm a zombie, and if I take a nap, I just end up awake at four again that night.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "I'm up at like four every night and can't get back to sleep, so I'm a zombie by the afternoon. And if I nap, I'm just up at four again."
+        },
+        {
+          "style": "formal",
+          "text": "I have been waking up at approximately four o'clock and am unable to fall asleep again, so by the afternoon I am exhausted. If I take a nap, I simply end up awake at four o'clock again that night."
+        }
+      ],
+      "note": "**fall back asleep** 은 깼다가 다시 잠드는 것을 말합니다. **end up** 은 결국 ~하게 되다라는 뜻으로, 원치 않던 결과에 자주 씁니다.",
+      "situation": "요즘 잠을 못 잔다고 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "이번엔 거의 2주 버텼는데, 그러다 아빠 생신이 있었거든. 케이크 한 조각쯤은 괜찮겠지 했고 실제로 별 문제는 없었어. 근데 그 뒤로 그냥 다시 마음을 못 잡았어.",
+      "text": "I made it almost two weeks this time, but then we had my dad's birthday, and I figured one piece of cake wouldn't hurt, and it didn't really, but I just never got back on track after that.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Got almost two weeks in this time, but then it was my dad's birthday and I figured one piece of cake wouldn't kill me. And it kinda didn't, but I just never got back on track."
+        },
+        {
+          "style": "formal",
+          "text": "I managed almost two weeks this time, but then we celebrated my father's birthday, and I thought one piece of cake would not cause any harm. It did not, really, but I never returned to my routine after that."
+        }
+      ],
+      "note": "**I made it almost two weeks** 는 거의 2주를 버텼다는 뜻입니다. **wouldn't hurt** 는 해될 거 없겠지, **got back on track** 은 다시 제 궤도로 돌아오다라는 뜻이에요.",
+      "situation": "다이어트가 또 실패한 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "진짜 신발 신고 있는데 친구한테 전화가 와서, 한 시간쯤 수다를 떨었어. 그래서 끊을 때쯤엔 어차피 헬스장 문 닫을 시간이었어.",
+      "text": "I was literally putting my shoes on when my friend called, and we ended up talking for like an hour, so by the time we hung up, the gym was about to close anyway.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Shoes literally half on, and my friend calls. We talk like an hour, and by the time we hang up the gym's about to close anyway."
+        },
+        {
+          "style": "formal",
+          "text": "I was in the middle of putting on my shoes when a friend called, and we ended up speaking for about an hour, so by the time we finished, the gym was about to close in any case."
+        }
+      ],
+      "note": "**literally** 는 말 그대로, 진짜로라는 뜻으로 딱 그 순간이었다고 강조합니다. **by the time** 은 ~할 때쯤엔이라는 뜻이고, **hung up** 은 전화를 끊다입니다.",
+      "situation": "운동 가려다 말게 된 핑계 대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "2번 formal 의 attend 는 행사에 참석한다는 말이라 여행 일정에 맞지 않아서 travel 로 고쳤습니다.",
+    "2번 한국어 '완전 괜찮아' 는 I'm totally free 의 뜻(시간이 된다)과 달라서 '완전 시간 돼' 로 고쳤습니다.",
+    "3번 casual 이 text 와 같은 I keep waking up 으로 시작해서 앞부분을 바꿨습니다.",
+    "3번 한국어 '4시에 깨 있고' 가 어색해서 '4시에 눈이 떠져' 로 고쳤습니다.",
+    "4번 casual 의 one piece of cake's fine 은 figured 뒤에 오기 어색해서 구어다운 wouldn't kill me 로 고쳤습니다.",
+    "4번 한국어 '원래 하던 대로 돌아가질 못했어' 는 예전 식습관으로 돌아갔다는 뜻으로도 읽혀서 '다시 마음을 못 잡았어' 로 고쳤습니다.",
+    "5번 casual 이 text 와 같은 I'm literally putting my shoes on 으로 시작해서 앞부분을 바꿨습니다.",
+    "5번 formal 의 was nearly closing 이 어색해서 was about to close 로 고쳤습니다."
+  ]
+}

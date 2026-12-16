@@ -1,0 +1,116 @@
+{
+  "setId": "s376",
+  "videoId": "daily-s376",
+  "title": "Set 376",
+  "madeAt": "2026-12-16",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "응, 잘 지내, 일도 괜찮아. 아니야 엄마, 그냥 하는 말 아니야. 알았어, 요즘 좀 정신없긴 했는데, 이번 주말에 제대로 통화할 수 있을 때 전화할게, 알았지?",
+      "text": "Yeah, I'm good, work's fine. No, Mom, I'm not just saying that. Okay, it's been a little crazy, but I'll call you this weekend when I can actually talk, okay?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "I'm good, Mom, really. Okay, things've been kinda nuts, but I'll call you this weekend when I've got time, okay?"
+        },
+        {
+          "style": "formal",
+          "text": "Yes, I am doing well, and work is going fine. No, Mother, I am not simply saying that. It has been somewhat hectic, I admit, but I will call you this weekend when I am able to talk properly. Is that all right?"
+        }
+      ],
+      "note": "**I'm not just saying that** 은 빈말로 하는 게 아니라는 뜻이에요. **it's been a little crazy** 는 요즘 좀 정신없었다는 말이고, 캐주얼하게는 **kinda nuts** 라고도 해요.",
+      "situation": "부모님 안부 전화에서 잘 지낸다고 둘러대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "토요일에 친구 집에 가기로 했는데 친구가 취소해서, 그냥 주말 내내 잠옷 바람으로 영화만 봤어. 솔직히 밖에 나가는 것보다 그렇게 쉬는 게 훨씬 필요했던 것 같아.",
+      "text": "We were supposed to go to my friend's place on Saturday, but she cancelled, so we just stayed in our pajamas and watched movies all weekend, and honestly, I think we needed that way more than going out.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "My friend was gonna have us over Saturday, but she bailed, so we just lazed around in our pajamas watching movies all weekend, and honestly? We needed that way more than going out."
+        },
+        {
+          "style": "formal",
+          "text": "We had planned to visit my friend's home on Saturday, but she cancelled, so we remained in our pajamas and watched films for the entire weekend. Frankly, I believe we needed that far more than going out."
+        }
+      ],
+      "note": "**stayed in our pajamas** 는 잠옷 차림 그대로 지냈다는 뜻이고, **way more** 는 훨씬 더라는 말이에요. 캐주얼 문장의 **bailed** 는 약속을 펑크 냈다는 뜻이에요.",
+      "situation": "주말에 아무것도 안 하고 쉰 게 좋았다고 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "에어프라이어 있으면 인생이 바뀐다고 다들 하도 그래서 비싼 걸로 하나 샀는데, 한두 번 썼나? 이제는 조리대 절반만 차지하고 있어.",
+      "text": "I bought one of those fancy air fryers because everybody kept telling me it'd change my life, but I've used it like twice, and now it just takes up half the counter.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Everybody kept saying an air fryer would change my life, so I got one of those fancy ones, and I've used it maybe twice. Now it's just hogging half the counter."
+        },
+        {
+          "style": "formal",
+          "text": "I purchased an expensive air fryer because many people assured me it would change my life. However, I have used it only twice, and it now occupies half of the counter."
+        }
+      ],
+      "note": "**one of those fancy air fryers** 는 다들 아는 그 비싼 에어프라이어 하나라는 느낌이에요. **takes up half the counter** 는 자리를 차지한다는 뜻이고, 캐주얼하게는 **hogging** 이라고 해요.",
+      "situation": "새로 산 물건이 후회된다고 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "누가 서명하고 받아야 하는 택배라서 하루 종일 집에서 기다렸는데, 6시에 집에 아무도 없었다고 문자가 오는 거야. 완전 거짓말이지, 집 밖에 한 발짝도 안 나갔는데!",
+      "text": "I stayed home all day waiting for a package because somebody had to sign for it, and then at six I get a text saying nobody was home, which is a lie, because I didn't leave the house once!",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "I sat around at home all day 'cause someone had to sign for this package, and then at six I get a text like, nobody was home. That's a lie! I didn't leave the house once!"
+        },
+        {
+          "style": "formal",
+          "text": "I remained at home all day awaiting a package, since someone was required to sign for it. Then, at six o'clock, I received a message stating that nobody was home, which is untrue, because I did not leave the house at all."
+        }
+      ],
+      "note": "**sign for it** 은 서명하고 물건을 받는다는 뜻이에요. **I get a text** 는 지난 일이지만 현재형으로 말해서 이야기를 생생하게 들려주는 말투예요.",
+      "situation": "택배가 안 와서 답답한 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "우리 고양이가 요즘 아침밥 달라고 매일 새벽 5시에 깨워. 일어나서 밥 주면 계속 그럴 거라는 건 아는데, 안 주면 줄 때까지 서랍장 위에 있는 물건을 막 떨어뜨려.",
+      "text": "Our cat's started waking us up at five every morning because she wants breakfast, and I know if I get up and feed her she'll just keep doing it, but if I don't, she knocks stuff off the dresser until I do.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "The cat's got us up at five every morning now 'cause she wants breakfast. I know if I feed her she'll keep doing it, but if I don't, she just knocks stuff off the dresser till I do."
+        },
+        {
+          "style": "formal",
+          "text": "Our cat has begun waking us at five o'clock every morning because she wants her breakfast. I realize that if I get up and feed her, she will continue to do so, but if I do not, she knocks items off the dresser until I feed her."
+        }
+      ],
+      "note": "**knocks stuff off the dresser** 는 서랍장 위 물건을 쳐서 떨어뜨린다는 뜻이에요. **keep doing it** 은 계속 그런다는 말이고, 캐주얼 문장의 **till I do** 는 until I do 를 줄인 말이에요.",
+      "situation": "키우는 강아지나 고양이 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "1번 casual 이 text 와 앞부분(Yeah, I'm fine, work's good)이 거의 같아서 더 짧고 다르게 고쳤습니다. note 의 kinda nuts 는 그대로 살렸습니다.",
+    "2번 formal 의 an evening out 은 원문의 going out(주말에 나가 노는 것)보다 뜻이 좁아져서 going out 으로 되돌렸습니다.",
+    "3번 한국어 '한 두 번'을 맞춤법에 맞게 '한두 번'으로 고쳤습니다.",
+    "4번 casual 의 sat around home 은 원어민이 쓰는 꼴이 아니라서 sat around at home 으로 고쳤습니다.",
+    "5번 formal 의 until I relent 는 원문에 없는 '내가 굴복할 때까지'라는 뜻을 더해서 until I feed her 로 고쳤습니다. 한국어도 '우리를 깨우기 시작했어'를 더 자연스러운 말로 다듬었습니다."
+  ]
+}

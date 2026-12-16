@@ -1,0 +1,112 @@
+{
+  "setId": "s375",
+  "videoId": "daily-s375",
+  "title": "Set 375",
+  "madeAt": "2026-12-16",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "기타 얘기는 꺼내지도 마. 한 달 정도는 매일 밤 연습했는데 회사 일이 미친 듯이 바빠지는 바람에, 지금은 그냥 구석에 세워져 있어. 옆을 지나갈 때마다 괜히 찔려.",
+      "text": "Don't even ask me about the guitar. I practiced every night for like a month, but then work got crazy, and now it just sits in the corner and I feel guilty every time I walk past it.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Ugh, the guitar. I played every night for like a month, then work went nuts, and now it's just sitting in the corner making me feel guilty whenever I walk by."
+        },
+        {
+          "style": "formal",
+          "text": "Please do not ask me about the guitar. I practiced every night for about a month, but then work became extremely busy, and now it simply sits in the corner, and I feel guilty each time I walk past it."
+        }
+      ],
+      "note": "**Don't even ask me about** ~ 는 그 얘기는 꺼내지도 말라며 한숨 섞어 말할 때 씁니다. **work got crazy** 는 일이 정신없이 바빠졌다는 뜻이고, casual 의 **went nuts** 도 같은 뜻입니다.",
+      "situation": "새 취미를 시작했다가 흐지부지된 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "모퉁이에 있는 그 빵집, 예전에는 내가 제일 좋아하던 데였거든. 근데 작년에 주인이 바뀌고 나서는 뭘 먹어도 공장에서 찍어 낸 맛이 나서 이제 잘 안 가.",
+      "text": "That bakery on the corner used to be my favorite, but they got new owners last year, and now everything tastes like it came out of a box, so I don't really go there anymore.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "I used to love that corner bakery, but new people took it over last year and now everything tastes like it's from a box, so I kinda stopped going."
+        },
+        {
+          "style": "formal",
+          "text": "The bakery on the corner was once my favorite, but it changed ownership last year, and now everything tastes as though it came from a box, so I rarely go there anymore."
+        }
+      ],
+      "note": "**used to be my favorite** 는 예전엔 제일 좋아했는데 지금은 아니라는 뜻입니다. **tastes like it came out of a box** 는 직접 만든 게 아니라 포장된 기성품 맛이 난다는 말입니다.",
+      "situation": "예전엔 좋았는데 지금은 별로라고 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "토요일 밤에 언니네 애들이 자고 갔는데, 거실에 이불로 엄청 큰 요새를 만들었어. 한 시간쯤 놀겠지 했는데 애들이 결국 거기서 잤고 나도 거기서 잤어. 그래서 아직도 허리가 난리야.",
+      "text": "My sister's kids stayed over Saturday night, so we built this giant blanket fort in the living room. I thought it'd keep them busy for an hour, but they ended up sleeping in it, and so did I, and my back's still mad at me.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Had my sister's kids over Saturday night, so we made this huge blanket fort in the living room. Figured it'd keep them busy for an hour, but they ended up crashing in it, me too, and my back's still complaining."
+        },
+        {
+          "style": "formal",
+          "text": "My sister's children stayed with us on Saturday night, so we built a very large blanket fort in the living room. I expected it to keep them occupied for an hour, but they ended up sleeping in it, as did I, and my back is still sore."
+        }
+      ],
+      "note": "**stayed over** 는 남의 집에서 자고 가는 것입니다. **ended up** ~ing 는 생각과 달리 결국 그렇게 됐다는 뜻이고, **my back's still mad at me** 는 허리가 아직도 쑤신다는 것을 재치 있게 말한 것입니다. casual 의 **crashing** 은 아무 데서나 쓰러져 잔다는 뜻입니다.",
+      "situation": "친구한테 주말에 뭐 했는지 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "정말 미안한데 나 이제 가 봐야 할 것 같아. 베이비시터한테 열 시까지 온다고 했거든. 또 늦으면 다음엔 안 와 줄 것 같아.",
+      "text": "I'm so sorry, I should probably head out. I told the babysitter I'd be back by ten, and if I'm late again, I don't think she's gonna come next time.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Ah, sorry, I kinda need to go. I told the sitter I'd be back by ten, and if I'm late again, I doubt she's gonna come next time."
+        },
+        {
+          "style": "formal",
+          "text": "I apologize, but I should probably be leaving. I told the babysitter I would return by ten o'clock, and if I am late again, I do not believe she will come next time."
+        }
+      ],
+      "note": "**head out** 은 자리에서 일어나 나간다는 뜻으로, 모임에서 먼저 갈 때 자주 씁니다. **I don't think she's gonna** ~ 는 그 사람이 ~ 안 할 것 같다고 부드럽게 말하는 방식입니다.",
+      "situation": "저녁 모임에서 먼저 일어날 구실 만들기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "링컨 선생님이 보낸 이메일 봤어? 목요일에 와서 애 읽기 실력 얘기를 하자는데, 애가 진짜 뒤처진 건지 아니면 선생님이 원래 모든 부모랑 다 상담해야 하는 건지 모르겠어.",
+      "text": "Did you get that email from Ms. Lincoln? She wants us to come in Thursday to talk about his reading, and I can't tell if he's actually behind or if she just has to meet with everybody.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "You see Ms. Lincoln's email? She wants us in Thursday to talk about his reading, and I can't tell if he's really behind or she just has to meet with everyone."
+        },
+        {
+          "style": "formal",
+          "text": "Did you receive the email from Ms. Lincoln? She would like us to come in on Thursday to discuss his reading, and I cannot tell whether he is actually behind or whether she is simply required to meet with every family."
+        }
+      ],
+      "note": "**I can't tell if** ~ 는 ~인지 아닌지 잘 모르겠다, 판단이 안 선다는 뜻입니다. **behind** 는 학업에서 또래보다 뒤처졌다는 말이고, **come in** 은 학교나 사무실로 직접 오라는 뜻입니다.",
+      "situation": "애들 학교 얘기 나누기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "5번 한국어 '애 읽기 얘기'가 어색해서 '애 읽기 실력 얘기'로 고침"
+  ]
+}

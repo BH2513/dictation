@@ -219,6 +219,246 @@
       "start": 622.679,
       "end": 625.799,
       "recording": null
+    },
+    {
+      "i": 9,
+      "ko": "너희 이번 주말에 뭐 할 거 있어?",
+      "text": "Uh, do you guys have plans for the weekend?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Got any plans this weekend?"
+        },
+        {
+          "style": "formal",
+          "text": "Are you all doing anything this weekend?"
+        }
+      ],
+      "note": "주말 약속을 물을 때는 **have plans for the weekend** 를 그대로 쓰면 됩니다. 여러 명한테 한꺼번에 물을 때는 **you guys** 라고 하는데, 남녀가 섞여 있어도 씁니다.",
+      "situation": "The Ones with the Whole Gang from Season 3 | Friends",
+      "from": {
+        "videoId": "6nVAQaiLNkY",
+        "i": 424
+      },
+      "start": 1204.64,
+      "end": 1206.559,
+      "recording": null
+    },
+    {
+      "i": 10,
+      "ko": "너 혹시 걔 화나게 할 만한 거 했어?",
+      "text": "Uh, did you do anything to make her mad?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "You do something to tick her off?"
+        },
+        {
+          "style": "formal",
+          "text": "Is there anything you did that may have upset her?"
+        }
+      ],
+      "note": "누가 갑자기 토라졌을 때 친구한테 따지듯 묻는 말입니다. **make her mad** 는 '화나게 하다'이고, 같은 뜻을 더 편하게 하려면 **tick her off** 라고 합니다.",
+      "situation": "The Ones with the Whole Gang from Season 10 | Friends",
+      "from": {
+        "videoId": "FlrWUyB_j90",
+        "i": 773
+      },
+      "start": 1998.44,
+      "end": 2000.959,
+      "recording": null
+    },
+    {
+      "i": 11,
+      "ko": "10번가에 있는 아담하고 예쁜 가게야.",
+      "text": "It's a- It's this cute little place on 10th Street.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Cute little spot on 10th Street."
+        },
+        {
+          "style": "formal",
+          "text": "There is a charming little place on 10th Street."
+        }
+      ],
+      "note": "식당이나 카페를 소개할 때 **this cute little place** 처럼 a 대신 this 를 쓰면 '내가 아는 그 가게'라는 느낌이 납니다. 가게나 식당을 그냥 **place** 라고 부르는 것도 일상에서 아주 흔합니다.",
+      "situation": "The Ones with the Whole Gang from Season 1 | Friends",
+      "from": {
+        "videoId": "QdQ58BbGRsA",
+        "i": 917
+      },
+      "start": 2521.88,
+      "end": 2523.81,
+      "recording": null
+    },
+    {
+      "i": 12,
+      "ko": "자정 되면 뽀뽀하려고 했는데, 다른 사람들은 아무도 안 할 것 같아서… 좀 그렇잖아.",
+      "text": "We wanted to kiss at midnight, but nobody else is going to, so you know.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Was gonna kiss at midnight, but no one else is, so..."
+        },
+        {
+          "style": "formal",
+          "text": "We had hoped to kiss at midnight; however, no one else intends to, so it feels rather awkward."
+        }
+      ],
+      "note": "새해 자정 같은 자리에서 쓸 만한 말입니다. 끝까지 말하기 민망할 때 **so you know** 로 흐리면 '알잖아, 좀 그렇다고'라는 뜻이 됩니다.",
+      "situation": "The Ones with the Whole Gang from Season 5 | Friends",
+      "from": {
+        "videoId": "RSLnwpSfe-4",
+        "i": 0
+      },
+      "start": 0.16,
+      "end": 3.8,
+      "recording": null
+    },
+    {
+      "i": 13,
+      "ko": "아니면 그냥 남자는 다 멀리하는 게 나으려나.",
+      "text": "Or maybe I should stay away from all men.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Maybe I should just steer clear of guys altogether."
+        },
+        {
+          "style": "formal",
+          "text": "Perhaps it would be best for me to avoid men entirely."
+        }
+      ],
+      "note": "연애가 연달아 꼬였을 때 반쯤 농담으로 하는 말입니다. **stay away from** 은 '~을 멀리하다'이고, 혼자 다른 방법을 떠올릴 때 **Or maybe I should** 로 말을 꺼냅니다.",
+      "situation": "The Ones with the Whole Gang from Season 3 | Friends",
+      "from": {
+        "videoId": "6nVAQaiLNkY",
+        "i": 480
+      },
+      "start": 1329.84,
+      "end": 1333.679,
+      "recording": null
+    },
+    {
+      "i": 14,
+      "ko": "이 승진 받으면, 내가 하는 일이 진짜 이거라고 인정하는 꼴이 되잖아.",
+      "text": "If I took this promotion, it would be like admitting that this is what I actually do.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Taking this promotion would basically mean this is my real job now."
+        },
+        {
+          "style": "formal",
+          "text": "Accepting this promotion would amount to admitting that this is truly my profession."
+        }
+      ],
+      "note": "**it would be like** 는 '~하는 꼴이 된다'는 뜻으로, 어떤 선택이 원치 않는 걸 인정하는 셈이 될 때 씁니다. **what I actually do** 는 '내가 실제로 하는 일', 꿈과 다른 일을 하고 있을 때 자주 나오는 말입니다.",
+      "situation": "The Ones with the Whole Gang from Season 1 | Friends",
+      "from": {
+        "videoId": "QdQ58BbGRsA",
+        "i": 519
+      },
+      "start": 1413.96,
+      "end": 1417.96,
+      "recording": null
+    },
+    {
+      "i": 15,
+      "ko": "머릿속에 말 좀 걸러 주는 장치라도 있으면 얼마나 좋을까.",
+      "text": "If only there was something in your head to control the things you say.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Too bad your brain doesn't come with a filter."
+        },
+        {
+          "style": "formal",
+          "text": "It would be wonderful if you had something in your mind that could control what you say."
+        }
+      ],
+      "note": "**If only there was** ~ 는 '~가 있으면 좋을 텐데'라는 뜻인데, 생각 없이 말을 내뱉은 친구에게 비꼬듯 할 때 딱 맞습니다. 더 짧게는 **doesn't come with a filter** 처럼 '말 거르는 필터가 없다'고도 합니다.",
+      "situation": "The Ones with the Whole Gang from Season 8 | Friends",
+      "from": {
+        "videoId": "cWheLYR8moU",
+        "i": 297
+      },
+      "start": 814.24,
+      "end": 818.36,
+      "recording": null
+    },
+    {
+      "i": 16,
+      "ko": "이제 네 얘기 좀 해 보자.",
+      "text": "Why don't we talk about you a little bit?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Let's talk about you for a sec."
+        },
+        {
+          "style": "formal",
+          "text": "Perhaps we could talk about you for a while."
+        }
+      ],
+      "note": "**Why don't we** ~? 는 '~하는 게 어때?'라는 가벼운 제안입니다. 상대가 계속 남 얘기만 하거나 화제를 내 쪽으로 돌릴 때, 화살을 되돌리는 말로 씁니다.",
+      "situation": "The Ones That Make You Laugh: Part 3 | Friends",
+      "from": {
+        "videoId": "Wj3ZcW-5JXc",
+        "i": 1041
+      },
+      "start": 2640.48,
+      "end": 2644.08,
+      "recording": null
+    },
+    {
+      "i": 17,
+      "ko": "와, 이제 내 의상이 제일 별로인 건 아니네.",
+      "text": "Wow, I don't have the worst costume anymore.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Ha, mine's not the worst costume anymore."
+        },
+        {
+          "style": "formal",
+          "text": "Well, my costume is no longer the worst one here."
+        }
+      ],
+      "note": "**not ... anymore** 는 '이제 더는 ~가 아니다'라는 뜻으로, 나보다 더한 사람이 나타나 안심될 때 씁니다. 격식 있게는 **no longer** 로 바꿔 말할 수 있습니다.",
+      "situation": "The Ones with the Whole Gang from Season 8 | Friends",
+      "from": {
+        "videoId": "cWheLYR8moU",
+        "i": 38
+      },
+      "start": 104.72,
+      "end": 107.516,
+      "recording": null
+    },
+    {
+      "i": 18,
+      "ko": "아니, 최소한 쿠키 하나는 통째로 남겨 줄 수 있었잖아.",
+      "text": "No, you could have at least saved me A WHOLE COOKIE.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "C'mon, you could've left me one whole cookie at least."
+        },
+        {
+          "style": "formal",
+          "text": "At the very least, you could have saved an entire cookie for me."
+        }
+      ],
+      "note": "**could have at least** ~ 는 '최소한 ~라도 해 줄 수 있었잖아'라는 서운함을 담은 말입니다. **saved me** 는 '나 먹으라고 남겨 두다'라는 뜻으로, 음식을 다 먹어 버린 가족이나 친구에게 그대로 쓸 수 있습니다.",
+      "situation": "The Ones That Make You Laugh: Part 3 | Friends",
+      "from": {
+        "videoId": "Wj3ZcW-5JXc",
+        "i": 257
+      },
+      "start": 600.92,
+      "end": 602.57,
+      "recording": null
     }
   ]
 }

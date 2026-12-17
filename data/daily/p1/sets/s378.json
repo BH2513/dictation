@@ -1,0 +1,117 @@
+{
+  "setId": "s378",
+  "videoId": "daily-s378",
+  "title": "Set 378",
+  "madeAt": "2026-12-17",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "모일 때마다 이모가 만나는 사람 있냐고 물어봐서, 이번엔 그만 좀 묻게 하려고 그냥 있다고 했거든. 근데 이제 온 가족이 그 사람을 만나 보고 싶대. 그런 사람은 없는데.",
+      "text": "Every time we get together, my aunt asks if I'm seeing anyone, so this time I said yes just to make her stop, but now the whole family wants to meet him, and he doesn't exist.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "My aunt always asks if I'm seeing anyone, so I said yes to make her drop it. Now everyone wants to meet him. And he's not real."
+        },
+        {
+          "style": "formal",
+          "text": "Whenever our family gathers, my aunt asks whether I am seeing anyone, so on this occasion I said yes simply to end the questions. However, the entire family now wishes to meet him, and he does not exist."
+        }
+      ],
+      "note": "**seeing anyone** 은 사귀는 사람이 있냐는 뜻이에요. **drop it** 은 그 얘기를 그만두다, 더 묻지 않다라는 말이에요.",
+      "situation": "친척들 모인 자리에서 질문 공세 받은 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "요즘 매일 밤 두 시쯤까지 침대에 누워서 폰을 봐. 그래서 잠이 안 오는 것도 아는데, 폰을 내려놓으면 그날 회사에서 내가 한 말이 하나하나 다시 떠올라.",
+      "text": "I've been lying in bed on my phone till like two every night, and I know that's why I can't sleep, but if I put it down, my brain just starts going over everything I said at work that day.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "I'm on my phone in bed till like two. Yeah, I know, that's why I can't sleep. But if I put it down, I just replay everything I said at work."
+        },
+        {
+          "style": "formal",
+          "text": "I have been lying in bed using my phone until around two o'clock every night, and I realize that is why I cannot sleep. However, if I put it down, my mind begins going over everything I said at work that day."
+        }
+      ],
+      "note": "**going over** 는 하나하나 되짚어 보다라는 뜻이에요. **till like two** 의 like 는 대략, 한 그쯤이라는 느낌으로 말할 때 붙여요.",
+      "situation": "요즘 잠을 못 잔다고 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "그러니까 너는 3월 마지막 주에 쉬는데, 나는 4월 전에는 휴가를 아예 못 내거든. 그럼 일단은 주말 끼고 짧게 다녀오고, 큰 여행은 여름에 가는 건 어때?",
+      "text": "Okay, so you're off the last week of March, but I can't take any time off until April, so what if we just do a long weekend for now and save the big trip for the summer?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "So you're off end of March, and I'm stuck till April. Long weekend for now, big trip in summer?"
+        },
+        {
+          "style": "formal",
+          "text": "I understand that you are not working during the last week of March, but I am unable to take any leave until April. Perhaps we could take a long weekend for now and reserve the larger trip for the summer?"
+        }
+      ],
+      "note": "**what if we** 는 우리 ~하는 건 어때 하고 제안할 때 써요. **take any time off** 는 휴가를 내다, **long weekend** 는 하루를 붙여 길게 쉬는 주말이에요.",
+      "situation": "친구랑 여행 일정 맞추기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "원래 바비큐는 마당에서 하기로 했었는데, 바람이 너무 불어서 접시가 자꾸 날아가는 바람에 결국 다 같이 우리 집 좁은 부엌에 끼어서 서서 먹었어.",
+      "text": "We were supposed to have the barbecue out in the yard, but it got so windy that the plates kept blowing away, so we all ended up crammed in my tiny kitchen eating standing up.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "The barbecue was gonna be out in the yard, but it got so windy the plates kept flying off, so we all wound up squished in my tiny kitchen eating standing up."
+        },
+        {
+          "style": "formal",
+          "text": "We had planned to hold the barbecue in the yard, but it became so windy that the plates continued to blow away, so we all ended up crowded into my small kitchen, eating while standing."
+        }
+      ],
+      "note": "**were supposed to** 는 ~하기로 되어 있었는데 그렇게 안 됐다는 뜻이에요. **ended up** 은 결국 ~하게 되다, **crammed** 는 좁은 곳에 꽉 끼어 있는 모습이에요.",
+      "situation": "날씨 때문에 계획 바꾼 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "출퇴근이 너무 지긋지긋해서 시내 가까운 집을 자꾸 알아보는데, 한 달에 600달러쯤 더 비싸더라. 하루에 한 시간을 되찾는 게 그만한 값어치가 있는지 솔직히 잘 모르겠어.",
+      "text": "I keep looking at places closer to the city because I'm so sick of the commute, but they're like six hundred dollars more a month, and I honestly can't tell if getting an hour of my day back is worth that much.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "I'm so sick of the commute. But places closer in are like six hundred bucks more a month. Is an hour back really worth that?"
+        },
+        {
+          "style": "formal",
+          "text": "I have been looking at residences closer to the city because I am very tired of the commute, but they cost approximately six hundred dollars more per month, and I honestly cannot determine whether regaining an hour of my day is worth that much."
+        }
+      ],
+      "note": "**sick of** 는 ~가 지긋지긋하다라는 뜻이에요. **getting an hour of my day back** 은 하루 중 한 시간을 되찾는다는 말로, 시간을 아낀다는 걸 자연스럽게 표현해요.",
+      "situation": "이사를 갈까 말까 고민 털어놓기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "1번 casual 이 text 와 앞부분부터 거의 같아서 더 짧게 끊어 말하는 구어로 새로 썼고, note 의 drop it 은 그대로 살렸습니다.",
+    "1번 한국어 '그만 좀 물어보라고 그냥 있다고 했거든' 은 이모한테 그만 물으라고 말한 것처럼 읽혀서, 그만 묻게 하려고 있다고 했다는 뜻이 되게 고쳤습니다.",
+    "2번 casual 이 text 와 같은 틀(I'm up in bed on my phone till like two every night...)이라 짧고 축약된 말투로 다시 썼습니다.",
+    "3번 casual 이 text 의 구조를 그대로 따라가서 더 짧게 줄였습니다.",
+    "3번 한국어 '못 내잖아' 는 상대가 이미 아는 사실처럼 들려서 '못 내거든' 으로 고쳤습니다.",
+    "5번 casual 이 뒷부분을 text 와 글자 그대로 되풀이해서 짧은 구어로 새로 썼습니다."
+  ]
+}

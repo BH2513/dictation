@@ -1,0 +1,114 @@
+{
+  "setId": "s382",
+  "videoId": "daily-s382",
+  "title": "Set 382",
+  "madeAt": "2026-12-18",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "이 기침 때문에 드디어 병원에 갔는데, 의사가 아마 그냥 알레르기일 거래. 결국 알레르기약 먹으라는 말 들으려고 40달러 낸 거야.",
+      "text": "I finally went to the doctor about this cough, and she said it's probably just allergies, so basically I paid forty bucks for someone to tell me to take allergy pills.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Finally got this cough checked out, and she's like, it's probably just allergies. So yeah, I paid forty bucks to get told to take allergy pills."
+        },
+        {
+          "style": "formal",
+          "text": "I finally saw a doctor about this cough, and she said it is most likely just allergies, so essentially I paid forty dollars to be told to take allergy medication."
+        }
+      ],
+      "note": "**went to the doctor about** 은 ~ 때문에 병원에 가 봤다는 말입니다. **bucks** 는 dollars 를 편하게 부르는 말이에요.",
+      "situation": "병원 갔다 온 얘기 가볍게 하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "마음 한편으로는 도시를 떠나서 살고 싶은데, 친구들이 다 여기 있잖아. 떠나면 주말마다 그냥 집에만 있게 될까 봐 좀 무서워.",
+      "text": "Part of me really wants to move out of the city, but all my friends are here, and I'm kind of scared that if I leave, I'll just end up sitting at home every weekend.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Kinda wanna move out of the city, but all my friends are here, and I'm scared if I go I'll just be stuck at home every weekend."
+        },
+        {
+          "style": "formal",
+          "text": "Part of me would very much like to move out of the city, but all of my friends are here, and I am somewhat afraid that if I leave, I will end up staying at home every weekend."
+        }
+      ],
+      "note": "**Part of me** 는 마음 한구석으로는 이라는 뜻이에요. **end up** 뒤에 ~ing 를 붙이면 결국 ~하게 된다는 말이 됩니다.",
+      "situation": "이사를 갈까 말까 고민 털어놓기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "추수감사절에 삼촌 댁에서 모였는데, 한 명도 빠짐없이 나한테 집은 언제 사냐고 묻더라. 내가 그 생각을 한 번도 안 해 본 것처럼. 그래서 네 번째쯤 되니까 그냥 준비하고 있다고만 했어.",
+      "text": "We had Thanksgiving at my uncle's, and every single person asked me when I'm buying a house, like I'd never thought of that, so after the fourth time I just started saying I'm working on it.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Thanksgiving was at my uncle's, and literally everybody asked when I'm gonna buy a house, like it never crossed my mind. After the fourth one I just went with I'm working on it."
+        },
+        {
+          "style": "formal",
+          "text": "We celebrated Thanksgiving at my uncle's home, and every person there asked me when I intend to buy a house, as though I had never considered it, so after the fourth time I simply began saying that I am working on it."
+        }
+      ],
+      "note": "**every single person** 은 한 사람도 빠짐없이 모두를 강조하는 말이에요. **I'm working on it** 은 지금 하고 있는 중이니 재촉하지 말라는 느낌으로 씁니다.",
+      "situation": "친척들 모인 자리에서 질문 공세 받은 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "토요일 아침 말고 금요일 밤에 출발하면 거기서 하루를 통째로 더 있을 수 있어. 근데 그러면 너 일찍 퇴근해야 하잖아. 진짜 그게 돼, 안 돼?",
+      "text": "If we leave Friday night instead of Saturday morning, we'd get a whole extra day there, but then you'd have to get off work early, so can you actually do that or not?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Leaving Friday night instead of Saturday morning gets us a whole extra day there, but you'd have to duck out of work early. Can you actually swing that or not?"
+        },
+        {
+          "style": "formal",
+          "text": "If we were to depart on Friday evening rather than Saturday morning, we would gain an entire additional day there, but you would need to leave work early, so would you actually be able to do that?"
+        }
+      ],
+      "note": "**get off work early** 는 일찍 퇴근한다는 말이에요. 캐주얼 문장의 **swing** 은 어떻게든 시간을 빼서 해낸다는 뜻입니다.",
+      "situation": "친구랑 여행 일정 맞추기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "우리 강아지가 청소기를 무서워해서, 내가 청소할 때마다 소파 뒤에 숨어서 안 나와. 그러고 나서는 그날 내내 내가 무슨 몹쓸 짓이라도 한 것처럼 굴어.",
+      "text": "Our dog's scared of the vacuum, so every time I clean, he hides behind the couch and won't come out, and then he acts like I did something terrible to him for the rest of the day.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Our dog's terrified of the vacuum. Every time I clean, he hides behind the couch and won't budge, and then he acts like I did something awful to him the rest of the day."
+        },
+        {
+          "style": "formal",
+          "text": "Our dog is afraid of the vacuum cleaner, so whenever I clean, he hides behind the sofa and refuses to come out, and for the remainder of the day he behaves as though I had done something terrible to him."
+        }
+      ],
+      "note": "**won't come out** 은 아무리 해도 안 나오려 한다는 뜻이에요. **acts like** 는 실제로는 아닌데 ~인 것처럼 군다는 말입니다.",
+      "situation": "키우는 강아지나 고양이 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "4번 한국어 끝부분이 일찍 퇴근하는 거를 한 번 더 말해서 늘어졌습니다. 영어의 can you actually do that 에 맞게 진짜 그게 돼, 안 돼? 로 줄였습니다.",
+    "5번 한국어의 하루 종일은 for the rest of the day 와 뜻이 다릅니다. 영어는 청소한 뒤부터 그날이 끝날 때까지라서 그날 내내로 고쳤습니다.",
+    "3번 한국어 네 번째부터는 을 네 번째쯤 되니까 로 고쳤습니다. 영어 after the fourth time 은 네 번을 듣고 난 뒤라는 뜻입니다."
+  ]
+}

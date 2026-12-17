@@ -1,0 +1,115 @@
+{
+  "setId": "s381",
+  "videoId": "daily-s381",
+  "title": "Set 381",
+  "madeAt": "2026-12-18",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "네가 말해 준 태국 식당 드디어 가 봤어. 음식은 진짜 맛있었는데, 현금만 받는다고 말 좀 해 주지. 마이크가 나가서 ATM 찾아올 때까지 우리를 못 나가게 하더라.",
+      "text": "We finally tried that Thai place you told me about, and the food was amazing, but you could've mentioned it's cash only, because Mike had to run out and find an ATM before they'd let us leave.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Finally hit up that Thai spot you told me about. Food was amazing, but you coulda said it's cash only. Mike had to run out and find an ATM before they'd let us go."
+        },
+        {
+          "style": "formal",
+          "text": "We finally visited the Thai restaurant you recommended, and the food was excellent. However, you might have mentioned that they only accept cash, as Mike had to leave and find an ATM before they would allow us to go."
+        }
+      ],
+      "note": "**you could've mentioned** 는 말해 줄 수도 있었잖아 하는 가벼운 아쉬움을 나타내요. **cash only** 는 현금만 받는다는 뜻이고, casual 의 **hit up** 은 어떤 가게에 가 본다는 말이에요.",
+      "situation": "친구가 추천한 식당 다녀와서 후기 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "퇴근하고 헬스장 가려고 했는데, 운동화를 언니 차에 두고 온 게 생각났어. 구두 신고 운동할 생각은 없었으니까, 그냥 내일 아침에 가기로 했어.",
+      "text": "I was gonna go to the gym after work, but I realized I left my sneakers in my sister's car, and I wasn't about to work out in my work shoes, so I figured I'd just go tomorrow morning instead.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Was gonna hit the gym after work, but my sneakers were in my sister's car. No way I was gonna work out in work shoes, so I figured I'd just go tomorrow morning."
+        },
+        {
+          "style": "formal",
+          "text": "I had intended to go to the gym after work, but I realized I had left my athletic shoes in my sister's car. As I was not willing to exercise in my work shoes, I decided to go tomorrow morning instead."
+        }
+      ],
+      "note": "**I wasn't about to** 는 ~할 생각이 전혀 없었다는 뜻이에요. **I figured** 는 이렇게 하면 되겠다 싶었다, 그래서 그러기로 했다는 느낌이에요.",
+      "situation": "운동 가려다 말게 된 핑계 대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "그래서 치킨 샌드위치를 시켰는데, 남이 시킨 샐러드가 왔어, 드레싱도 없이. 전화했더니 제대로 된 걸로 다시 보내 준다고 했는데, 그게 벌써 한 시간 전쯤이야.",
+      "text": "So I ordered a chicken sandwich, and they brought me somebody's salad with no dressing, and when I called, they said they'd send the right one, but that was like an hour ago.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Got somebody's salad instead of my chicken sandwich. No dressing, even. They said they'd send the right one, and that was like an hour ago."
+        },
+        {
+          "style": "formal",
+          "text": "I ordered a chicken sandwich, but I received someone else's salad without any dressing. When I called, they said they would send the correct order, but that was about an hour ago."
+        }
+      ],
+      "note": "**somebody's salad** 는 다른 사람이 시킨 샐러드라는 뜻이에요. **like an hour ago** 의 like 는 대충, 한 ~쯤이라는 뜻으로 말할 때 자주 써요.",
+      "situation": "배달 시켰는데 엉뚱한 게 와서 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "어머, 진짜 오랜만이다! 아직 그 회사 다녀, 아니면 맨날 그만둔다더니 드디어 그만뒀어?",
+      "text": "Oh my gosh, it's been forever! Are you still at that same company, or did you finally quit like you kept saying you would?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Wow, it's been ages! You still at the same company, or did you finally quit like you kept saying?"
+        },
+        {
+          "style": "formal",
+          "text": "It has been such a long time! Are you still with the same company, or did you finally leave as you had often said you would?"
+        }
+      ],
+      "note": "**it's been forever** 는 정말 오랜만이다라는 뜻이에요. **like you kept saying you would** 는 네가 계속 그러겠다고 하던 대로라는 말이에요.",
+      "situation": "오랜만에 만난 친구한테 근황 묻기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "이사 온 뒤로 계속 미루던 차고 정리를 이번 주말에 드디어 했어. 근데 학교 다닐 때 쓰던 물건이 든 상자가 나와서, 일요일 거의 하루 종일 청소는 안 하고 바닥에 앉아서 그거 뒤져 보고 있었어.",
+      "text": "I finally cleaned out the garage this weekend, which I've been putting off since we moved in, but I found a box of my old school stuff, so I spent most of Sunday sitting on the floor going through it instead of actually cleaning.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Finally got to the garage this weekend, been putting it off since we moved in. But I found a box of my old school stuff, so I spent most of Sunday on the floor going through it instead of cleaning."
+        },
+        {
+          "style": "formal",
+          "text": "This weekend I finally cleaned out the garage, which I had been postponing since we moved in. However, I came across a box of my old school belongings, so I spent most of Sunday sitting on the floor looking through it rather than actually cleaning."
+        }
+      ],
+      "note": "**putting off** 는 해야 할 일을 미룬다는 뜻이에요. **going through** 는 물건이나 서류를 하나하나 뒤져 본다는 말이에요.",
+      "situation": "친구한테 주말에 뭐 했는지 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "1번 formal: it would have been helpful to know 는 말해 주지 그랬냐는 아쉬움을 누그러뜨려서, 말해 줄 수도 있었다는 뜻이 살게 you might have mentioned 로 고침",
+    "2번 casual: No way I'm working out 은 현재형이라 지난 일을 말하는 앞뒤와 시제가 안 맞아서 No way I was gonna work out 으로 고침",
+    "3번 casual: 앞부분 Ordered a chicken sandwich 가 text 와 겹쳐서 샐러드가 온 이야기부터 꺼내는 더 짧은 구어로 새로 씀",
+    "5번 ko: 일요일 대부분을 ... 다 보냈어 는 같은 말이 겹쳐서 일요일 거의 하루 종일 ... 뒤져 보고 있었어 로 다듬음"
+  ]
+}

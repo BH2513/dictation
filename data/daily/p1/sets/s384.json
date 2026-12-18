@@ -1,0 +1,117 @@
+{
+  "setId": "s384",
+  "videoId": "daily-s384",
+  "title": "Set 384",
+  "madeAt": "2026-12-19",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "월요일에 여름 지나고 처음으로 헬스장에 다시 갔거든. 아무것도 안 변한 것처럼 예전에 하던 운동을 그대로 다 했더니, 지금 온몸이 쑤시고 열도 좀 나. 절반만 했으면 아마 괜찮았을 텐데.",
+      "text": "I went back to the gym on Monday for the first time since summer and did my old workout like nothing had changed, and now I'm achy all over and kind of feverish. If I'd just done half of it, I'd probably be fine.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Hit the gym Monday for the first time since summer and did my whole old routine like nothing changed. Now everything hurts and I'm kinda feverish. Should've just done half."
+        },
+        {
+          "style": "formal",
+          "text": "On Monday I returned to the gym for the first time since summer and completed my previous workout as though nothing had changed. I am now sore all over and somewhat feverish. Had I done only half of it, I would likely be fine."
+        }
+      ],
+      "note": "**achy all over** 는 온몸이 쑤시고 욱신거린다는 말입니다. **If I'd just done half of it** 처럼 If I'd + 과거분사를 쓰면 그때 그렇게 했으면 좋았을 텐데 하는 아쉬움이 됩니다.",
+      "situation": "오랜만에 운동했다가 몸살 난 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "윗집에 어린애가 둘 있는데, 아침 일곱 시쯤부터 집 안을 이리저리 뛰어다녀. 애들이니까 이해는 해. 근데 난 재택근무라서 그 소리를 피할 데가 없어. 지난주에 좋게 쪽지를 남겼는데, 솔직히 쪽지 때문에 오히려 더 심해진 것 같아.",
+      "text": "The family upstairs has two little kids who run back and forth from like seven in the morning, and I get it, they're kids, but I work from home, so I can't really get away from it. I left them a nice note last week, and I honestly think it made it worse.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Upstairs there's two little kids running back and forth starting at like seven a.m. I mean, they're kids, I get it, but I work from home so there's no escaping it. Left 'em a nice note last week and honestly I think it just made it worse."
+        },
+        {
+          "style": "formal",
+          "text": "The family who lives upstairs has two young children who run back and forth from approximately seven in the morning. I understand that they are children; however, I work from home, so I cannot really avoid the noise. I left them a polite note last week, and I genuinely believe it made the situation worse."
+        }
+      ],
+      "note": "**I get it** 은 무슨 말인지 안다, 이해한다는 뜻으로 대화에서 아주 자주 씁니다. **get away from** 은 어떤 것에서 벗어나다, 피하다라는 뜻입니다.",
+      "situation": "층간소음 때문에 힘들다고 하소연하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "배송 조회에는 화요일부터 계속 배송 출발이라고만 떠 있고, 전화할 때마다 하루만 더 기다려 보래. 원래 같으면 신경도 안 쓸 텐데, 엄마 생일 선물이거든. 엄마 생일이 토요일이야.",
+      "text": "The tracking's been saying out for delivery since Tuesday, and every time I call, they tell me to give it one more day. I wouldn't even care, but it's my mom's birthday present, and her birthday's on Saturday.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Tracking's said out for delivery since Tuesday, and whenever I call they're like, give it one more day. Wouldn't even matter, except it's my mom's birthday present and her birthday's Saturday."
+        },
+        {
+          "style": "formal",
+          "text": "The tracking information has shown the package as out for delivery since Tuesday, and each time I call, I am told to wait one more day. I would not be concerned, but it is my mother's birthday present, and her birthday is on Saturday."
+        }
+      ],
+      "note": "**out for delivery** 는 택배가 배송 기사에게 넘어가 배달 중이라는 표시입니다. **give it one more day** 는 하루만 더 두고 보다, 하루만 더 기다려 보다라는 뜻입니다.",
+      "situation": "택배가 안 와서 답답한 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "자, 그 사람 간호사라서 근무 시간이 엄청 들쭉날쭉하거든. 그래서 언젠가 약속을 갑자기 미룰 수도 있는데, 너 싫어서 그러는 거 아니니까 마음에 두지 마. 엄청 털털하고 등산을 진짜 좋아해. 그러니까 너 맨날 얘기하는 그 등산로 얘기만 꺼내면 둘이 잘 통할 거야.",
+      "text": "Okay, so she's a nurse and she works crazy hours, so she might have to reschedule on you at some point, but don't take it personally. She's super easygoing, and she's really into hiking, so if you bring up that trail you're always talking about, you guys will be fine.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "She's a nurse, so her hours are nuts and she might end up rescheduling on you. Don't take it personally. She's super chill and really into hiking, so just bring up that trail you won't stop talking about and you'll be fine."
+        },
+        {
+          "style": "formal",
+          "text": "She is a nurse and works very irregular hours, so she may need to reschedule with you at some point, but please do not take it personally. She is very easygoing and greatly enjoys hiking, so if you mention the trail you often talk about, the two of you will get along well."
+        }
+      ],
+      "note": "**reschedule on you** 처럼 on you 를 붙이면 상대 입장에서는 당하는 일이라는 느낌이 듭니다. **take it personally** 는 자기를 겨냥한 일로 받아들여 기분 나빠하다, **bring up** 은 이야기를 꺼내다라는 뜻입니다.",
+      "situation": "친구 소개팅 주선하면서 상대가 어떤 사람인지 설명하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "이 스탠딩 책상 사는 데 300달러쯤 썼어. 그러면 진짜로 서 있는 시간이 늘 줄 알았거든. 근데 한두 번 썼나? 이제는 그냥 빨래 올려 두는 엄청 비싼 자리야. 그냥 좋은 의자를 살걸.",
+      "text": "I spent like three hundred dollars on this standing desk because I thought I'd actually stand more, but I've used it maybe twice, so now it's just a really expensive place to put my laundry. I should've just gotten a better chair.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Dropped like three hundred bucks on this standing desk 'cause I figured I'd actually stand more. Used it maybe twice. Now it's just a super pricey laundry rack. Should've gotten a better chair."
+        },
+        {
+          "style": "formal",
+          "text": "I spent approximately three hundred dollars on this standing desk because I believed I would stand more often, but I have used it perhaps twice, and it is now merely a very expensive place to keep my laundry. I should have purchased a better chair instead."
+        }
+      ],
+      "note": "**should've just gotten** 은 그냥 ~를 살걸 하는 후회입니다. 숫자 앞의 **like** 는 대략, 한 ~쯤이라는 뜻으로 말할 때 아주 흔하게 붙습니다.",
+      "situation": "새로 산 물건이 후회된다고 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "1번 casual: First time at the gym since summer on Monday 는 말 순서가 꼬여서 소리내어 읽으면 어색함. Hit the gym Monday for the first time since summer 로 고침",
+    "3번 casual: It's said out for delivery 는 It 이 무엇인지 흐릿하고 It's said 가 It is said 로도 들림. Tracking's said 로 고침",
+    "3번 formal: has indicated that the package has been out for delivery 는 has 가 겹쳐 무겁고 헷갈림. has shown the package as out for delivery 로 고침",
+    "4번 casual: bail 은 약속을 아예 깨는 느낌이라 미루는 것과 뜻이 다르고 so 가 두 번 겹침. She's a nurse, so her hours are nuts and she might end up rescheduling on you 로 고침",
+    "5번 casual: 책상이 laundry pile(빨래 더미)이 될 수는 없음. a super pricey laundry rack 으로 고침",
+    "5번 ko: 한 두 번 → 한두 번 띄어쓰기 고침"
+  ]
+}

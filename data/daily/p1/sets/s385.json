@@ -1,0 +1,114 @@
+{
+  "setId": "s385",
+  "videoId": "daily-s385",
+  "title": "Set 385",
+  "madeAt": "2026-12-19",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "아니, 시즌 다섯 개쯤 되는 드라마 또 시작하는 건 안 돼. 지금 보는 거 먼저 끝내기로 했잖아. 새 거 시작하면 이건 다시는 안 볼 거 너도 알잖아.",
+      "text": "No, we're not starting another show with like five seasons. We said we'd finish the one we're on first, and you know if we start something new, we're never going back to it.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Nope, not doing another show with like five seasons. We said we'd finish this one first, and you know if we start a new one we're never coming back to it."
+        },
+        {
+          "style": "formal",
+          "text": "No, we are not going to begin another series with five seasons. We agreed that we would finish the one we are currently watching first, and you know that if we begin something new, we will never return to it."
+        }
+      ],
+      "note": "**the one we're on** 은 지금 보고 있는 것, 하고 있는 것을 가리킬 때 씁니다. **never going back to it** 은 다시는 그걸로 돌아가지 않는다, 즉 다시 손도 안 댄다는 뜻입니다.",
+      "situation": "넷플릭스에서 뭐 볼지 정하다가 옥신각신하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "점심 먹으면서 영상 하나만 봐야지 했는데, 자동 재생이 계속 다음 걸 틀어서 정신 차리고 보니 밖이 벌써 깜깜했고, 할 일 목록에 있던 건 하나도 못 했어.",
+      "text": "I told myself I'd watch one video while I ate lunch, but autoplay just kept going, and by the time I looked up it was dark out and I hadn't done a single thing on my list.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "I was gonna watch one video over lunch, but autoplay just kept going, and when I finally looked up it was dark and I hadn't done a thing on my list."
+        },
+        {
+          "style": "formal",
+          "text": "I had intended to watch only one video while I ate lunch, but autoplay kept playing videos, and by the time I looked up it was already dark outside and I had not completed a single item on my list."
+        }
+      ],
+      "note": "**by the time I looked up** 은 고개를 들어 보니, 정신 차리고 보니라는 뜻으로 시간이 훌쩍 지났을 때 씁니다. **dark out** 은 밖이 어둡다는 구어 표현입니다.",
+      "situation": "유튜브 보다가 시간 다 날린 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "커피를 받아 들고 그냥 서 있었어. 테이블마다 노트북 펴 놓은 사람이 앉아 있었는데 다들 하루 종일 거기 있었던 게 딱 보이더라고. 그래서 결국 차에서 마셨어.",
+      "text": "I got my coffee and then just stood there holding it, because every table had somebody with a laptop who'd clearly been there all day, so I ended up drinking it in my car.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Got my coffee and just stood there with it, 'cause every table had someone on a laptop who'd obviously been there all day, so I wound up drinking it in my car."
+        },
+        {
+          "style": "formal",
+          "text": "I received my coffee and then simply stood there holding it, because every table was occupied by someone with a laptop who had clearly been there all day, so I eventually drank it in my car."
+        }
+      ],
+      "note": "**ended up** 은 원래 계획과 달리 결국 ~하게 됐다는 뜻입니다. **who'd clearly been there all day** 는 하루 종일 거기 있었던 게 뻔한 사람이라는 뜻입니다.",
+      "situation": "카페에 자리가 없어서 헤맨 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "그래서 네가 계속 얘기하던 라멘집에 드디어 가 봤거든. 솔직히? 맛있긴 했는데 추운 데서 한 시간 줄 설 만큼은 아니었던 것 같아. 평일 저녁에 갔으면 좀 달랐으려나.",
+      "text": "Okay, so we finally went to that ramen place you kept talking about, and honestly? It was good, but I don't think it was worth waiting an hour out in the cold. Maybe if we'd gone on a weeknight it would've been different.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "So we finally tried that ramen place you won't stop talking about, and honestly? Good, but not worth waiting an hour in the cold. Maybe on a weeknight it'd be different."
+        },
+        {
+          "style": "formal",
+          "text": "We finally visited the ramen restaurant you had been recommending, and to be honest, it was good, but I do not believe it was worth waiting an hour outside in the cold. Perhaps it would have been different if we had gone on a weeknight."
+        }
+      ],
+      "note": "**worth waiting an hour** 는 한 시간 기다릴 만한 가치가 있다는 뜻으로, worth 뒤에 ~ing 를 붙여 씁니다. **weeknight** 는 주말이 아닌 평일 저녁을 말합니다.",
+      "situation": "친구가 추천한 식당 다녀와서 후기 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "요즘 계란 값 봤어? 예전엔 필요한 건 가격도 안 보고 그냥 집어 담았는데, 이젠 가격을 하나하나 다 확인해. 그런데도 별로 산 것도 없이 80달러 정도가 나가.",
+      "text": "Have you seen what eggs cost now? I used to just grab whatever I needed without looking, but now I check every single price, and I still end up spending like eighty bucks on basically nothing.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "You seen egg prices lately? I used to just grab stuff without looking, now I'm checking every price, and I still drop like eighty bucks on basically nothing."
+        },
+        {
+          "style": "formal",
+          "text": "Have you seen how much eggs cost now? I used to simply pick up whatever I needed without checking, but now I look at every single price, and I still end up spending about eighty dollars on very little."
+        }
+      ],
+      "note": "**grab** 은 가볍게 집어 들다, 얼른 챙기다라는 뜻입니다. **eighty bucks** 의 bucks 는 dollars 를 편하게 부르는 말입니다.",
+      "situation": "물가 오른 거 투덜대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "2번 formal 의 autoplay continued 는 무엇이 계속됐는지 흐려서 autoplay kept playing videos 로 고침",
+    "4번 casual 의 not worth an hour waiting 은 어순이 어색해서 not worth waiting an hour 로 고침",
+    "1번 한국어가 길고 번역투라 친구에게 하는 말투로 다듬음"
+  ]
+}

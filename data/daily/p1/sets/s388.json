@@ -1,0 +1,113 @@
+{
+  "setId": "s388",
+  "videoId": "daily-s388",
+  "title": "Set 388",
+  "madeAt": "2026-12-20",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "브리토 두 개 시켰는데 배달 기사가 다른 사람 이름이 적힌 초밥 봉지를 주고 벌써 가 버렸어. 식당에 전화해야 돼, 아니면 앱에 해야 돼?",
+      "text": "I ordered two burritos, and the driver handed me a bag of sushi with somebody else's name on it, and now he's already gone, so do I call the restaurant or the app?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Ordered burritos, got somebody else's sushi, and the driver's long gone. Do I call the restaurant or the app?"
+        },
+        {
+          "style": "formal",
+          "text": "I placed an order for two burritos, but the driver gave me a bag of sushi labeled with another customer's name, and he has already left. Should I contact the restaurant or the app?"
+        }
+      ],
+      "note": "**handed me** 는 손에 건네주다라는 뜻입니다. **with somebody else's name on it** 은 다른 사람 이름이 붙어 있는 이라는 뜻으로, 물건에 적힌 이름을 말할 때 on it 을 씁니다.",
+      "situation": "배달 시켰는데 엉뚱한 게 와서 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "매일 밤 자정쯤 되면 윗집 사람들이 가구를 끌고 다니는 소리가 나. 대체 매일 밤 뭘 옮기는 건지 모르겠는데, 아무튼 일주일째 잠을 제대로 못 잤어.",
+      "text": "Every night around midnight, it sounds like the people upstairs are dragging furniture around, and I don't know what they could possibly be moving every single night, but I haven't slept properly in a week.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Like every night at midnight, the upstairs people are dragging furniture around. What are they even moving every single night? I haven't slept right in a week."
+        },
+        {
+          "style": "formal",
+          "text": "Every night at approximately midnight, it sounds as though the residents upstairs are moving furniture, and I cannot imagine what they could be moving each night, but I have not slept properly in a week."
+        }
+      ],
+      "note": "**dragging furniture around** 는 가구를 이리저리 끌고 다니다라는 뜻입니다. **what they could possibly be moving** 의 could possibly 는 대체 뭘 하는 건지 모르겠다는 답답함을 살려 줍니다.",
+      "situation": "층간소음 때문에 힘들다고 하소연하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "안녕하세요, 4B호 샘인데요, 또 연락드려요. 히터가 아직도 안 돼요. 월요일에 사람 보내 주신다고 하셨는데 아무도 안 왔고, 밤에는 집 안이 정말 추워지고 있어요.",
+      "text": "Hi, it's Sam from 4B again. The heater's still not working, and I know you said you'd send someone on Monday, but nobody came, and it's getting really cold in here at night.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Hey, Sam in 4B again. Heater's still not working. You said you'd send someone Monday, but nobody showed, and it's getting really cold in here at night."
+        },
+        {
+          "style": "formal",
+          "text": "Hello, this is Sam from apartment 4B once again. The heater is still not working. I understand you said you would send someone on Monday, but no one came, and it has become very cold here at night."
+        }
+      ],
+      "note": "**it's Sam from 4B** 처럼 전화에서는 I'm 대신 it's 로 자기를 밝힙니다. casual 의 **nobody showed** 는 아무도 안 나타났다는 뜻으로 show up 을 줄여 쓴 말입니다.",
+      "situation": "집주인이랑 고장 난 것 고쳐 달라고 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "내 폰이 배터리 40퍼센트쯤에서 자꾸 꺼지고, 안 쓰고 있을 때도 엄청 뜨거워져. 그래서 그냥 배터리 문제인지, 아니면 포기하고 새 걸 사야 하는지 모르겠어.",
+      "text": "My phone keeps dying at like forty percent, and it gets really hot even when I'm not using it, so I can't tell if it's just the battery or if I should give up and get a new one.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "So my phone's dying at like forty percent all the time, and it gets super hot even when I'm not on it. Is it just the battery, or do I give up and get a new one?"
+        },
+        {
+          "style": "formal",
+          "text": "My phone repeatedly shuts down at around forty percent, and it becomes very hot even when I am not using it, so I cannot determine whether it is simply the battery or whether I should give up and purchase a new one."
+        }
+      ],
+      "note": "**keeps dying** 은 폰이 자꾸 꺼진다는 뜻으로, 원어민은 기기가 꺼지는 것을 die 로 말합니다. 여기서는 배터리가 남아 있는데도 꺼진다는 말입니다. **I can't tell** 은 구별이 안 된다, 잘 모르겠다라는 뜻입니다.",
+      "situation": "폰이 자꾸 이상하다고 설명하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "그 드라마 원래 제일 좋아했는데, 주인공 남자가 빠지고 나서부터는 그냥 질질 끄는 느낌이야. 솔직히 어떻게 끝나는지 궁금해서 아직 보는 거야.",
+      "text": "That show used to be my favorite, but ever since the main guy left, it feels like they're just dragging it out, so honestly I'm only still watching because I want to know how it ends.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "I used to love that show, but since the main guy left, they're kinda just dragging it out. Honestly I'm only still watching to see how it ends."
+        },
+        {
+          "style": "formal",
+          "text": "That program was once my favorite, but since the lead actor left, it seems they are merely prolonging it, and to be honest, I am only still watching because I would like to know how it ends."
+        }
+      ],
+      "note": "**dragging it out** 은 이야기를 쓸데없이 질질 끈다는 뜻입니다. **ever since** 는 그때 이후로 쭉이라는 뜻으로 since 보다 계속 이어져 왔다는 느낌이 강합니다.",
+      "situation": "예전엔 좋았는데 지금은 별로라고 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "1번 casual 의 some other person's name 은 원어민이 잘 안 쓰는 말이고 앞부분이 text 와 겹쳐서, 더 짧게 줄이고 somebody else's 로 바꿈",
+    "4번 note 가 keeps dying 을 배터리가 다 닳아서 꺼진다고 설명했는데, 이 문장은 40퍼센트가 남았는데도 꺼진다는 뜻이라 설명을 고침"
+  ]
+}

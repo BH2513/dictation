@@ -1,0 +1,112 @@
+{
+  "setId": "s389",
+  "videoId": "daily-s389",
+  "title": "Set 389",
+  "madeAt": "2026-12-20",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "늦어서 미안해. 앉을 데 찾느라 카페를 세 군데나 돌았는데, 남은 자리가 하필 문 바로 옆이라 누가 들어올 때마다 찬바람을 그대로 맞고 있어.",
+      "text": "Sorry I'm late, I had to try three different coffee shops to find somewhere to sit, and the only open table is right by the door, so every time somebody comes in I get hit with all this cold air.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "My bad, I went to three coffee shops before I found a seat, and the only free table's right by the door, so I get blasted with cold air every time someone walks in."
+        },
+        {
+          "style": "formal",
+          "text": "I apologize for being late. I had to try three different coffee shops before I found a place to sit, and the only available table is directly beside the door, so each time someone enters I am hit with a rush of cold air."
+        }
+      ],
+      "note": "**get hit with** 는 바람, 비, 청구서처럼 반갑지 않은 것을 갑자기 정통으로 맞는다는 말입니다. casual 의 **get blasted with** 는 그보다 더 세게 들이닥치는 느낌입니다.",
+      "situation": "카페에 자리가 없어서 헤맨 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "좋은 믹서기가 꼭 있어야 한다고 진짜 생각했거든. 근데 너무 시끄러워서 애들 깨기 전에는 못 돌리겠는데, 스무디를 만들 시간이 그때밖에 없단 말이야. 그래서 지금은 그냥 조리대에 자리만 차지하고 있어.",
+      "text": "I really thought I needed a fancy blender, but it's so loud I can't use it before the kids wake up, and that's the only time I'd ever make a smoothie, so now it's just sitting on the counter taking up space.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Thought I totally needed a fancy blender, but it's way too loud to use before the kids are up, and that's the only time I'd make a smoothie anyway, so now it just sits there hogging the counter."
+        },
+        {
+          "style": "formal",
+          "text": "I was convinced that I needed an expensive blender, but it is so loud that I cannot use it before the children wake up, and that is the only time I would ever make a smoothie, so now it simply sits on the counter taking up space."
+        }
+      ],
+      "note": "**taking up space** 는 쓰지도 않으면서 자리만 차지한다는 뜻입니다. casual 의 **hogging the counter** 는 조리대를 혼자 독차지한다는 느낌이라 불평이 더 진하게 묻어납니다.",
+      "situation": "새로 산 물건이 후회된다고 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "네가 알려 준 타코집 가 봤는데, 생선 타코는 네 말대로 맛있더라. 근데 그냥 주차장에 서 있는 트럭이라고 말 좀 해 주지 그랬어. 나 괜히 차려입고 갔잖아.",
+      "text": "We went to that taco place you sent me, and you were right about the fish tacos, but you could've told me it's basically a truck in a parking lot, because I showed up all dressed up for nothing.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Hit up that taco place you sent me, and yeah, the fish tacos were great, but you could've said it's pretty much a truck in a parking lot. I showed up all dressed up for nothing."
+        },
+        {
+          "style": "formal",
+          "text": "We visited the taco restaurant you recommended, and you were correct about the fish tacos, but I wish you had mentioned that it is essentially a truck in a parking lot, because I arrived dressed up for no reason."
+        }
+      ],
+      "note": "**you could've told me** 는 미리 좀 말해 주지 그랬냐는 가벼운 핀잔입니다. **for nothing** 은 헛되이, 괜히라는 뜻이고, casual 의 **hit up** 은 어떤 가게나 장소에 가 본다는 구어입니다.",
+      "situation": "친구가 추천한 식당 다녀와서 후기 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "9월에 도자기 수업을 등록했는데 처음엔 진짜 재밌었어. 그러다 아파서 한 주를 빠졌는데, 그 뒤로 너무 뒤처진 것 같아서 어쩌다 보니 안 나가게 됐어. 돈은 벌써 다 냈는데, 그게 제일 속상해.",
+      "text": "I signed up for a pottery class back in September and I loved it at first, but then I missed a week because I was sick, and after that I felt so behind that I just kind of stopped going. And I already paid for the whole thing, which is the worst part.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Back in September I did this pottery class and loved it at first, but then I got sick and missed a week, and after that I felt so behind I kinda just quit going. And I'd already paid for all of it, which is the worst part."
+        },
+        {
+          "style": "formal",
+          "text": "I enrolled in a pottery class in September and enjoyed it very much at first, but I then missed a week due to illness, and afterward I felt so far behind that I simply stopped attending. I had also already paid for the entire course, which is the worst part."
+        }
+      ],
+      "note": "**felt so behind** 는 남들보다 많이 뒤처진 느낌이 들었다는 말입니다. **kind of stopped going** 처럼 kind of 를 붙이면 딱 마음먹고 그만둔 게 아니라 어쩌다 보니 흐지부지 그만뒀다는 느낌이 납니다.",
+      "situation": "새 취미를 시작했다가 흐지부지된 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "나만 그런가, 여기 또 가격 올렸지? 샌드위치랑 음료 해서 10달러 정도였는데 지금은 거의 18달러야. 그리고 샌드위치도 분명 작아졌어.",
+      "text": "Is it just me, or did they raise their prices again? A sandwich and a drink used to be like ten bucks here, and now it's almost eighteen, and I'm pretty sure the sandwich got smaller.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Wait, did they jack up their prices again? A sandwich and a drink here used to be like ten bucks, now it's almost eighteen, and I swear the sandwich got smaller."
+        },
+        {
+          "style": "formal",
+          "text": "Am I mistaken, or have they increased their prices again? A sandwich and a drink here used to cost about ten dollars, and now it is nearly eighteen, and I am fairly certain the sandwich has become smaller."
+        }
+      ],
+      "note": "**Is it just me, or** 는 나만 그렇게 느끼냐고 슬쩍 동의를 구하며 말을 꺼낼 때 씁니다. **bucks** 는 달러를 가리키는 구어이고, casual 의 **jack up** 은 가격을 확 올린다는 뜻입니다.",
+      "situation": "물가 오른 거 투덜대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "2번 casual 의 hogging space 는 어색한 조합이라 원어민이 실제로 쓰는 hogging the counter 로 고치고 note 도 그에 맞췄습니다."
+  ]
+}

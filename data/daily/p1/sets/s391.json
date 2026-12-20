@@ -1,0 +1,114 @@
+{
+  "setId": "s391",
+  "videoId": "daily-s391",
+  "title": "Set 391",
+  "madeAt": "2026-12-21",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "너는 맨날 아무거나 괜찮다고 하면서, 막상 내가 뭘 고르기만 하면 에이, 그건 별로, 이러잖아. 그러니까 진짜 뭐 보고 싶은지 그냥 말해 줘.",
+      "text": "You always say you're fine with anything, but then every time I pick something, you're like, eh, not that one. So just tell me what you actually want to watch.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "You keep saying anything's fine, then shoot down every single thing I pick. Just tell me what you wanna watch."
+        },
+        {
+          "style": "formal",
+          "text": "You always say that you are fine with anything, yet every time I choose something, you seem to object to it. Please just tell me what you would actually like to watch."
+        }
+      ],
+      "note": "**you're like** 는 말투나 반응을 흉내 내며 전할 때 쓰는 구어체로, 걔가 ~하는 식이야 라는 느낌입니다. casual 의 **shoot down** 은 남의 제안을 퇴짜 놓다라는 뜻입니다.",
+      "situation": "넷플릭스에서 뭐 볼지 정하다가 옥신각신하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "모르겠어. 돈이 훨씬 많으니까 그 일을 하고 싶은 마음도 있는데, 그러면 다들 두고 멀리 이사 가야 되잖아. 그래서 계속 왔다 갔다 해. 미안, 너한테 정해 달라는 건 아니고, 그냥 누구한테든 말하면서 정리를 좀 하고 싶었어.",
+      "text": "I don't know, part of me wants to take the job because the money's way better, but then I'd be moving away from everybody, and I keep going back and forth. Sorry, I'm not even asking you to decide, I just needed to talk it through with somebody.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Ugh, I dunno. Part of me wants the job 'cause the pay's way better, but I'd be moving away from everyone, so I keep flip-flopping. Sorry, you don't have to decide, I just needed to talk it out."
+        },
+        {
+          "style": "formal",
+          "text": "I am not certain. Part of me would like to accept the position because the salary is considerably better, but I would be moving away from everyone, and I keep changing my mind. I apologize, I am not asking you to decide for me. I simply needed to discuss it with someone."
+        }
+      ],
+      "note": "**going back and forth** 는 마음을 정하지 못하고 이랬다저랬다 하는 것입니다. **talk it through** 는 누군가와 이야기하면서 생각을 정리하다라는 뜻입니다.",
+      "situation": "친구한테 고민 상담하면서 결론은 못 내리기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "일요일에 남동생 친구들이랑 농구를 했는데, 그때는 멀쩡했거든. 근데 자고 일어나니까 오한이 나고 온몸이 쑤셔. 이제 걔들 따라가기에는 확실히 나이를 먹었나 봐.",
+      "text": "I played basketball with my brother's friends on Sunday, and I felt fine at the time, but I woke up with chills and my whole body hurts, so I think I'm officially too old to keep up with them.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Played ball with my brother's friends Sunday and felt totally fine, then woke up with chills and everything hurts. Pretty sure I'm officially too old to keep up with those guys."
+        },
+        {
+          "style": "formal",
+          "text": "I played basketball with my brother's friends on Sunday, and I felt well at the time, but I woke up with chills and my entire body aches, so I believe I am now too old to keep up with them."
+        }
+      ],
+      "note": "**keep up with** 는 남에게 뒤처지지 않고 따라가다라는 뜻입니다. **officially** 는 농담처럼 이제 공식적으로, 완전히 라는 느낌을 더합니다.",
+      "situation": "오랜만에 운동했다가 몸살 난 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "진짜 신발 신고 있었는데 언니가 전화를 했어. 끊고 나니까 수업 가기엔 너무 늦었더라고. 그래서 그냥 내일 가야겠다 했지.",
+      "text": "I was literally putting my shoes on, but then my sister called, and by the time we hung up it was too late to make the class, so I figured I'd just go tomorrow instead.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Had my shoes on and everything, then my sister called, and by the time we hung up I'd missed it. So, tomorrow."
+        },
+        {
+          "style": "formal",
+          "text": "I was in the middle of putting on my shoes when my sister called, and by the time our conversation ended it was too late to attend the class, so I decided I would go tomorrow instead."
+        }
+      ],
+      "note": "**by the time** 은 ~할 즈음에는 이미 이라는 뜻으로, 뒤에 이미 늦은 상황이 이어집니다. **make the class** 는 수업 시간에 맞춰 가다라는 뜻입니다.",
+      "situation": "운동 가려다 말게 된 핑계 대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "요즘 매일 밤 새벽 세 시쯤 깨서 그냥 누운 채로 일 생각을 해. 휴대폰 보면 안 되는 건 아는데, 안 보면 알람 울릴 때까지 그냥 천장만 보고 있어.",
+      "text": "I've been waking up at like three every night and just lying there thinking about work, and I know I shouldn't grab my phone, but if I don't, I just stare at the ceiling until my alarm goes off.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Keep waking up at three and just lying there thinking about work. I know, no phone, but without it, it's just me and the ceiling till my alarm."
+        },
+        {
+          "style": "formal",
+          "text": "I have been waking up at approximately three o'clock every night and lying awake thinking about work. I know I should not reach for my phone, but if I do not, I simply stare at the ceiling until my alarm sounds."
+        }
+      ],
+      "note": "**at like three** 의 like 는 대충, ~쯤이라는 뜻으로 말할 때 자주 씁니다. **goes off** 는 알람이 울리다라는 뜻입니다.",
+      "situation": "요즘 잠을 못 잔다고 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "2번 한국어 '다들 있는 데서 멀리 떠나야 하잖아'가 어색해 '다들 두고 멀리 이사 가야 되잖아'로 고침",
+    "4번 casual이 'I was literally'로 text와 앞부분이 같아서 더 짧은 구어로 새로 씀",
+    "5번 casual이 text와 거의 같아서 더 짧게 줄인 구어로 고침"
+  ]
+}

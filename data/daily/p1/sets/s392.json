@@ -1,0 +1,113 @@
+{
+  "setId": "s392",
+  "videoId": "daily-s392",
+  "title": "Set 392",
+  "madeAt": "2026-12-21",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "음, 나쁘진 않은데 그냥 너랑은 좀 안 어울려, 알지? 사기 전에 나한테 물어봤으면 검은색으로 사라고 했을 거야.",
+      "text": "I mean, it's not bad, but it's just not really you, you know? If you'd asked me before you bought it, I would've told you to go with the black one.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Honestly? It's okay, it's just kinda not your style. If you'd asked me first, I'd have said get the black one."
+        },
+        {
+          "style": "formal",
+          "text": "To be honest, it is not unattractive, but it does not really suit you. Had you asked me before purchasing it, I would have recommended the black one."
+        }
+      ],
+      "note": "**not really you** 는 너답지 않다, 너한테 잘 안 어울린다는 뜻입니다. **go with** 는 여러 개 중에서 그걸로 고르다라는 말입니다.",
+      "situation": "친구가 산 옷 어떠냐고 물었을 때 솔직하게 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "잠깐, 지난번에 봤을 때 회사 그만둔다고 했잖아. 진짜 그만뒀어, 아니면 아직 거기 다녀?",
+      "text": "Wait, the last time I saw you, you were talking about quitting. Did you actually do it, or are you still there?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Hold on, last time we hung out you were gonna quit. So did you, or are you still working there?"
+        },
+        {
+          "style": "formal",
+          "text": "That reminds me, when we last met, you mentioned that you were thinking of resigning. Did you actually do so, or are you still with the company?"
+        }
+      ],
+      "note": "**talking about quitting** 은 그만둘까 하는 얘기를 하고 있었다는 뜻입니다. **still there** 는 아직 그 직장에 다니고 있다는 말로 자주 씁니다.",
+      "situation": "오랜만에 만난 친구한테 근황 묻기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "싱크대 고치는 법 찾으려고 유튜브에 들어갔는데, 어쩌다 보니 어떤 남자가 낡은 차 고치는 걸 한 두 시간은 보고 있었어. 싱크대는 아직도 물이 새.",
+      "text": "I only went on YouTube to figure out how to fix the sink, and somehow I ended up watching some guy fix up an old car for like two hours, and the sink's still leaking.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Went on YouTube just to see how to fix the sink, ended up watching a guy fix up an old car for like two hours. Sink's still leaking."
+        },
+        {
+          "style": "formal",
+          "text": "I went on YouTube solely to learn how to repair the sink, and somehow I ended up watching a man restore an old car for approximately two hours, and the sink is still leaking."
+        }
+      ],
+      "note": "**ended up** 은 의도와 달리 어쩌다 보니 결국 ~하게 되었다는 뜻입니다. **fix up** 은 낡은 것을 손봐서 다시 쓸 만하게 만드는 것입니다.",
+      "situation": "유튜브 보다가 시간 다 날린 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "응 아빠, 다 괜찮아요. 감기는 거의 다 나았으니까 아무것도 안 보내셔도 돼요. 이것저것 좀 밀려 있긴 한데, 이맘때는 원래 그래요.",
+      "text": "Yeah, Dad, everything's good. That cold I had is pretty much gone, so you don't need to send me anything. I'm just a little behind on stuff, but that's normal for this time of year.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "I'm fine, Dad, really. My cold's basically gone, so no need to send anything. I'm kinda behind on stuff, but that's normal this time of year."
+        },
+        {
+          "style": "formal",
+          "text": "Yes, Dad, everything is fine. The cold I had has largely passed, so there is no need to send me anything. I am slightly behind on a few things, but that is normal for this time of year."
+        }
+      ],
+      "note": "**pretty much gone** 은 거의 다 나았다는 뜻입니다. **behind on stuff** 는 해야 할 일들이 밀려 있다는 말입니다.",
+      "situation": "부모님 안부 전화에서 잘 지낸다고 둘러대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "늦어서 미안, 밤새 폰이 꺼져서 알람이 안 울렸어. 옆집 개가 짖기 시작할 때까지 못 일어났어.",
+      "text": "Sorry I'm late, my phone died overnight, so my alarm never went off, and I didn't wake up until my neighbor's dog started barking.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "My bad, my phone died overnight so no alarm, and I didn't get up till the neighbor's dog started barking."
+        },
+        {
+          "style": "formal",
+          "text": "I apologize for my lateness. My phone's battery ran out overnight, so my alarm did not go off, and I did not wake up until my neighbor's dog began barking."
+        }
+      ],
+      "note": "**my phone died** 는 폰 배터리가 나갔다는 뜻입니다. **went off** 는 알람이 울리다라는 말이고, casual 의 **My bad** 는 가볍게 내 잘못이야라고 할 때 씁니다.",
+      "situation": "늦잠 자서 늦은 이유 둘러대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "2번 formal 의 Excuse me, but 은 모르는 사람 말을 끊을 때 쓰는 말이라 오랜만에 만난 친구에게 근황을 묻는 자리와 맞지 않아 That reminds me 로 바꿨습니다.",
+    "4번 formal 의 Father 는 요즘 원어민이 아버지를 부를 때 거의 쓰지 않아 어색합니다. 호칭은 Dad 로 두고 말투만 올렸습니다."
+  ]
+}

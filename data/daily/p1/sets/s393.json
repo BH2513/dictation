@@ -1,0 +1,114 @@
+{
+  "setId": "s393",
+  "videoId": "daily-s393",
+  "title": "Set 393",
+  "madeAt": "2026-12-22",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "있잖아, 나 이번 주말에 약속이고 뭐고 다 취소하고 그냥 소파에 누워 있었는데 진짜 좋더라. 한 달 전에 그럴걸 그랬어.",
+      "text": "You know what, I canceled everything this weekend and just lay on the couch, and it was so nice. I should've done that a month ago.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "So I ditched all my plans this weekend and just stayed on the couch. So nice. Should've done it a month ago."
+        },
+        {
+          "style": "formal",
+          "text": "I canceled all of my plans this weekend and simply lay on the couch, and it was very pleasant. I should have done that a month ago."
+        }
+      ],
+      "note": "**should've done that**은 그때 그렇게 할걸 그랬다고 지난 일을 아쉬워할 때 씁니다. 뒤에 a month ago처럼 때를 붙이면 진작 그럴걸 하는 느낌이 납니다.",
+      "situation": "주말에 아무것도 안 하고 쉰 게 좋았다고 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "토요일에 형 이사하는 걸 도와줬어. 한 시간이면 된다더니 짐도 아직 안 싸 놨더라고. 그래서 밤 열 시쯤까지 거기 있었어.",
+      "text": "I helped my brother move on Saturday. He said it'd take an hour, but he hadn't even packed yet, so we were there till like ten at night.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "My brother moved Saturday and I helped him out. He told me an hour, but he hadn't even packed, so we were stuck there till like ten at night."
+        },
+        {
+          "style": "formal",
+          "text": "On Saturday, I helped my brother move. He had said it would take an hour, but he had not even packed yet, so we were there until about ten at night."
+        }
+      ],
+      "note": "**hadn't even packed yet**은 짐조차 아직 안 싸 놨더라는 말입니다. even이 들어가서 기본적인 것도 안 되어 있었다는 어이없음이 드러납니다. **till like ten**의 like는 쯤이라는 뜻입니다.",
+      "situation": "친구한테 주말에 뭐 했는지 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "윗집 애가 하루 종일 이리저리 뛰어다니는 소리 듣는 거 정말 지긋지긋해. 한마디 하고 싶어도 애가 세 살쯤밖에 안 됐는데, 부모라고 뭐 어쩌겠어, 애를 묶어 놓겠어?",
+      "text": "I'm so tired of hearing the kid upstairs run back and forth all day. I'd say something, but he's like three, so what are his parents supposed to do, tie him down?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "The kid upstairs runs back and forth all day and I'm so sick of hearing it. I'd say something, but he's like three. What are his parents gonna do, tie him down?"
+        },
+        {
+          "style": "formal",
+          "text": "I am very tired of hearing the child upstairs run back and forth all day. I would say something, but he is only about three years old, so what are his parents supposed to do, tie him down?"
+        }
+      ],
+      "note": "**so tired of**는 몸이 피곤한 게 아니라 어떤 일이 지긋지긋하다는 뜻이고, 뒤에 동사의 ing 꼴이 옵니다. **what are his parents supposed to do**는 정말 묻는 게 아니라 부모라고 뭘 어쩌겠냐는 말입니다.",
+      "situation": "층간소음 때문에 힘들다고 하소연하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "뭐, 다이어트는 끝났어. 하루 종일 괜찮다가도 밤만 되면 배가 너무 고파서 그냥 부엌에 서서 치즈를 먹고 있었거든.",
+      "text": "Well, the diet's over. I'd be fine all day, but then I'd get so hungry at night that I'd just stand in the kitchen eating cheese.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "So yeah, I'm done with the diet. I was fine all day, but then at night I'd get so hungry I'd just stand in the kitchen eating cheese."
+        },
+        {
+          "style": "formal",
+          "text": "Well, my diet is over. I would be fine all day, but at night I would become so hungry that I would simply stand in the kitchen eating cheese."
+        }
+      ],
+      "note": "여기서 **I'd**는 I would의 준말로, 지난 얼마 동안 되풀이된 일을 말할 때 씁니다. **so hungry at night that**처럼 so와 that을 같이 쓰면 너무 배고파서 어떻게 했다는 뜻이 됩니다.",
+      "situation": "다이어트가 또 실패한 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "저기, 혹시 샐러드 시키셨어요? 저는 피자를 시켰는데 방금 샐러드를 주더라고요. 우리 주문이 서로 바뀐 것 같아요.",
+      "text": "Hey, did you order a salad? Because I ordered a pizza, and they just gave me a salad, so I think they mixed up our orders.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Wait, did you get a salad? I ordered a pizza and they just handed me a salad, so I think they switched our orders."
+        },
+        {
+          "style": "formal",
+          "text": "Excuse me, did you order a salad? I ordered a pizza, but I was just given a salad, so I believe they mixed up our orders."
+        }
+      ],
+      "note": "**mixed up**은 비슷한 것끼리 헷갈려서 뒤바꿨다는 뜻입니다. 주문뿐 아니라 이름이나 날짜를 헷갈렸을 때도 씁니다.",
+      "situation": "배달 시켰는데 엉뚱한 게 와서 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "1번 casual: laid on the couch는 문법상 lay가 맞아서 text의 lay와 나란히 보면 헷갈립니다. stayed on the couch로 바꾸고 더 짧은 구어로 줄였습니다.",
+    "4번 한국어: '낮에는 하루 종일'은 뜻이 겹쳐서 '하루 종일 괜찮다가도'로 줄였습니다.",
+    "5번 formal: may have가 들어가 text보다 추측이 약해져서 뺐습니다."
+  ]
+}

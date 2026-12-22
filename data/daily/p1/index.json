@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-22",
+    "count": 0,
+    "generatedAt": "2026-12-22T02:16:24.249Z",
+    "hasShows": true,
+    "showsCount": 8
+  },
+  {
     "date": "2026-12-21",
     "count": 0,
     "generatedAt": "2026-12-20T23:46:29.939Z",

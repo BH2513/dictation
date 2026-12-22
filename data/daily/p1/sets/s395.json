@@ -1,0 +1,116 @@
+{
+  "setId": "s395",
+  "videoId": "daily-s395",
+  "title": "Set 395",
+  "madeAt": "2026-12-22",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "안녕하세요, 혹시 제 택배 맡아 두신 거 있으세요? 앱에는 어제 배송 완료됐다고 나오는데 문 앞에 아무것도 없었거든요. 전화해 봤더니 이웃분들한테 확인해 보라고만 하더라고요.",
+      "text": "Hey, did you happen to grab a package for me? The app says it got delivered yesterday, but there was nothing at my door, and when I called, they just told me to check with my neighbors.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "You didn't grab a package for me, did you? App says it came yesterday, but there was nothing at my door, and when I called, they just said to ask my neighbors."
+        },
+        {
+          "style": "formal",
+          "text": "Excuse me, did you by any chance pick up a package for me? The app indicates that it was delivered yesterday, but there was nothing at my door, and when I called, they simply told me to check with my neighbors."
+        }
+      ],
+      "note": "**did you happen to**는 혹시 ~하셨어요? 하고 부담 주지 않게 묻는 말입니다. **grab a package for me**는 내 택배를 대신 챙겨 준다는 뜻이에요.",
+      "situation": "택배가 안 와서 답답한 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "웃기지 마, 나 배 땅겨 죽겠어. 어제 몇 달 만에 헬스장에 다시 갔거든. 살살 했어야 했는데 트레이너가 자꾸 하나만 더 하라고 하고, 나도 약해 보이기 싫었어.",
+      "text": "Don't make me laugh, my abs are killing me. I went back to the gym yesterday for the first time in months, and I should've taken it easy, but the trainer kept saying one more, and I didn't want to look weak.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Stop, it hurts to laugh, my abs are so sore. Yesterday was my first time back at the gym in months, and I should've gone easy, but the trainer was like, one more, one more, and I didn't wanna look weak."
+        },
+        {
+          "style": "formal",
+          "text": "Please do not make me laugh, as my abdominal muscles are extremely sore. I returned to the gym yesterday for the first time in months. I should have taken it easy, but the trainer kept asking for one more, and I did not want to appear weak."
+        }
+      ],
+      "note": "**my abs are killing me**처럼 아픈 부위 뒤에 are killing me를 붙이면 거기가 아파 죽겠다는 말이 됩니다. should've **taken it easy**는 무리하지 말고 살살 했어야 했다는 뜻이에요.",
+      "situation": "오랜만에 운동했다가 몸살 난 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "내 폰 좀 봐 줄래? 자꾸 저 혼자 글자가 쳐져. 그냥 액정 보호 필름 때문인 줄 알고 떼어 냈는데 아직도 그래. 어젯밤에는 우리 상사한테 전화까지 걸 뻔했어.",
+      "text": "Can you take a look at my phone? It keeps typing stuff on its own. I thought it was just the screen protector, so I took that off, but it's still doing it, and last night it almost called my boss.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Hey, something's wrong with my phone, can you look at it? It's typing stuff all by itself. I figured it was just the screen protector, so I peeled that off, but it's still doing it, and it almost called my boss last night."
+        },
+        {
+          "style": "formal",
+          "text": "Would you mind taking a look at my phone? It keeps typing on its own. I assumed it was only the screen protector, so I removed it, but the problem continues, and last night it very nearly called my supervisor."
+        }
+      ],
+      "note": "**on its own**은 아무도 안 건드렸는데 저 혼자, 저절로라는 뜻입니다. **take a look at**은 문제가 있는 것을 한번 봐 달라고 할 때 자주 써요.",
+      "situation": "폰이 자꾸 이상하다고 설명하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "나도 정말 도와주고 싶은데, 그 일주일 내내 강아지를 봐 주는 건 진짜 안 되겠어. 내가 하루 종일 일하러 나가 있어서 강아지가 여기 혼자 꼼짝없이 있어야 하거든. 주말만이라면 당연히 봐 주지.",
+      "text": "I'd love to help, but I really can't watch the dog that whole week, because I'm at work all day and he'd be stuck here by himself. If it was just the weekend, I'd totally do it.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "I wish I could, but I can't take the dog that whole week. I'm at work all day and he'd just be stuck here alone. If it was only the weekend, yeah, I'd totally do it."
+        },
+        {
+          "style": "formal",
+          "text": "I would be glad to help, but I am afraid I cannot look after the dog for that entire week, because I am at work all day and he would be stuck here by himself. If it were only the weekend, I would certainly do it."
+        }
+      ],
+      "note": "**I'd love to help, but**은 돕고 싶은 마음을 먼저 말하고 부드럽게 거절할 때 씁니다. **be stuck here**는 꼼짝없이 여기 갇혀 있다는 뜻이에요.",
+      "situation": "친구 부탁을 부드럽게 거절하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "금요일 말고 목요일 밤에 출발하면 비행기표가 한 100달러쯤 싼데, 그러려면 내가 먼저 휴가를 하루 받아야 해. 뭐든 예약하기 전에 내일까지만 시간 줄 수 있어?",
+      "text": "If we leave Thursday night instead of Friday, the flights are like a hundred bucks cheaper, but I'd have to get the day off first. Can you give me till tomorrow before you book anything?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Flights are like a hundred bucks cheaper if we go Thursday night, not Friday, but I gotta get the day off first. Can you hold off on booking till tomorrow?"
+        },
+        {
+          "style": "formal",
+          "text": "If we were to depart on Thursday night rather than Friday, the flights would be approximately one hundred dollars less, but I would first need to have the day off approved. Could you please give me until tomorrow before you book anything?"
+        }
+      ],
+      "note": "**get the day off**는 하루 휴가를 받는다는 뜻입니다. **give me till tomorrow**는 내일까지 시간을 달라는 말로, 바로 답하기 어려울 때 쓰기 좋아요.",
+      "situation": "친구랑 여행 일정 맞추기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "2번 casual: kept going one more 는 '계속했다'로 잘못 읽힐 수 있어 was like, one more, one more 로 고쳤습니다.",
+    "2번 note: take it easy 가 문장에는 taken it easy 로 나와서 실제 나온 모양에 맞췄습니다.",
+    "2번 한국어: '배 근육 아파 죽겠어'가 번역투라 '배 땅겨 죽겠어'로 고쳤습니다.",
+    "3번 casual: 첫 문장이 text 와 거의 같아서 다르게 시작하도록 고쳤습니다.",
+    "4번 한국어: '강아지가 여기 혼자 갇혀 있어야 하거든'이 어색해서 자연스러운 말로 고쳤습니다."
+  ]
+}

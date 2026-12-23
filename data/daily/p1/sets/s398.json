@@ -1,0 +1,116 @@
+{
+  "setId": "s398",
+  "videoId": "daily-s398",
+  "title": "Set 398",
+  "madeAt": "2026-12-23",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "내일은 당신이 애 좀 재워 줄래? 오늘 밤에 똑같은 책을 네 번이나 읽어 줬는데, 잠든 줄 알고 살짝 빠져나오려고 할 때마다 애가 내 팔을 붙잡는 거야. 그래서 이제 힘이 하나도 없어.",
+      "text": "Can you do bedtime tomorrow? I read her the same book four times tonight, and every time I thought she was out and tried to sneak away, she grabbed my arm, so I've got nothing left.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "You wanna do bedtime tomorrow? Same book four times tonight. Every time I thought she was asleep and tried to sneak out, she grabbed my arm. I'm wiped."
+        },
+        {
+          "style": "formal",
+          "text": "Would you be able to put her to bed tomorrow? I read her the same book four times this evening, and each time I believed she was asleep and tried to leave quietly, she took hold of my arm, so I am completely exhausted."
+        }
+      ],
+      "note": "**sneak away** 는 들키지 않게 살그머니 빠져나가는 것입니다. **I've got nothing left** 는 힘을 다 써서 남은 기운이 하나도 없다는 말입니다.",
+      "situation": "아이 재우다가 진 빠진 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "안녕하세요, 2B호 제이미예요. 난방이 아직도 안 돼요. 이번 주에 사람 보내 주신다고 하신 건 아는데, 집 안이 너무 추워서요. 내일 못 오신다고 하면 전기난로 값이라도 내 주실 수 있을까요?",
+      "text": "Hi, it's Jamie in 2B. The heat's still not working, and I know you said you'd send somebody this week, but it's freezing in here, so if they can't come by tomorrow, would you at least pay for a space heater?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Hey, Jamie from 2B. Still no heat up here. You said somebody was coming this week, but I'm freezing. If they can't make it by tomorrow, can you at least cover a space heater?"
+        },
+        {
+          "style": "formal",
+          "text": "Hello, this is Jamie in apartment 2B. The heating is still not working. I understand you said you would send someone this week, but it is extremely cold in here. If they are unable to come by tomorrow, would you at least be willing to cover the cost of a space heater?"
+        }
+      ],
+      "note": "**come by** 는 잠깐 들른다는 뜻이라 수리 기사가 집에 오는 것에도 씁니다. **at least** 를 넣으면 다른 건 안 되더라도 최소한 이것만은 해 달라는 말이 됩니다.",
+      "situation": "집주인이랑 고장 난 것 고쳐 달라고 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "알아, 알아, 나 늦었지. 제때 깨긴 했는데, 한 2초 눈 감은 것 같았거든. 근데 눈 떠 보니 8시 40분인 거야. 전화하려다가 그냥 빨리 차에 타는 게 낫겠다 싶었어.",
+      "text": "I know, I know, I'm late. I woke up on time, but I closed my eyes for what felt like two seconds, and then it was 8:40. I would've called, but I figured I should just get in the car.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Yeah, I'm late, I know. I got up on time, but then I shut my eyes for like two seconds and boom, it's 8:40. I was gonna call, but I figured I'd better just get in the car."
+        },
+        {
+          "style": "formal",
+          "text": "I am aware that I am late, and I apologize. I woke up on time, but I closed my eyes for what felt like two seconds, and then it was 8:40. I would have called, but I thought it best to simply get in the car."
+        }
+      ],
+      "note": "**for what felt like two seconds** 는 실제로는 더 길었지만 느낌으로는 2초 같았다는 말입니다. **I figured** 는 나름대로 생각해 보니 그렇겠다 싶었다는 뜻으로, 말할 때 자주 씁니다.",
+      "situation": "늦잠 자서 늦은 이유 둘러대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "아니야, 엄마, 나 잘 먹고 있어. 진짜야. 방금 낮잠 자고 일어나서 목소리가 피곤하게 들리는 것뿐이야. 무슨 일 있으면 내가 엄마한테 말하지, 응? 그나저나 무릎은 좀 어때?",
+      "text": "No, Mom, I'm eating fine, I promise. I only sound tired because I just got up from a nap. If something was wrong, I'd tell you, okay? So how's your knee doing?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Mom, relax, I'm eating. I just got up from a nap, that's why I sound like this. I'd tell you if something was up, okay? So how's the knee?"
+        },
+        {
+          "style": "formal",
+          "text": "No, Mother, I am eating well, I promise you. I only sound tired because I have just woken up from a nap. If anything were wrong, I would tell you. Now, how is your knee?"
+        }
+      ],
+      "note": "**sound tired** 는 목소리가 피곤하게 들린다는 뜻입니다. sound 뒤에 형용사를 바로 붙이면 됩니다. **how's your knee doing** 처럼 아픈 곳을 주어로 놓고 좀 어떠냐고 물을 수 있습니다.",
+      "situation": "부모님 안부 전화에서 잘 지낸다고 둘러대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "너희 이웃들도 시끄러울 때 있어? 우리 윗집 남자가 얼마 전에 러닝머신을 샀는데, 밤 11시쯤에 그걸 뛰어. 그것도 딱 내 침대 바로 위쪽에서. 올라가서 얘기했더니 사람은 정말 친절하던데, 아직도 계속 뛰어.",
+      "text": "Do your neighbors ever get loud? The guy above me just got a treadmill, and he runs on it at like eleven at night, right over my bed. I went up and talked to him about it, and he was really nice, but he's still doing it.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Are your neighbors ever loud? My upstairs guy just got a treadmill, and he's on it at like eleven at night, right over my bed. I went up and said something, and he was super nice about it, but he's still doing it."
+        },
+        {
+          "style": "formal",
+          "text": "Do you ever have trouble with noise from your neighbors? The man who lives above me recently bought a treadmill, and he runs on it at around eleven at night, directly over my bed. I went upstairs and spoke with him about it, and he was very kind, but he has continued to do it."
+        }
+      ],
+      "note": "**treadmill** 은 우리가 러닝머신이라고 부르는 운동 기구입니다. **right over my bed** 의 right 는 '바로'라는 뜻으로 위치를 콕 집어 강조합니다.",
+      "situation": "층간소음 때문에 힘들다고 하소연하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "2번 casual: text와 겹치는 대목이 많아 더 짧은 구어로 줄였습니다.",
+    "4번 casual: 앞부분이 text와 거의 같아서(I'm eating fine) 다르게 시작하도록 고쳤습니다.",
+    "4번 ko: If something was wrong, I'd tell you는 '별일 있으면 말했을 것'이라는 뜻인데 '말할게'는 앞으로의 약속으로 들려 '내가 말하지'로 고쳤습니다.",
+    "4번 note: 별표 표현을 text에 나오는 그대로 소문자 how's로 맞췄습니다.",
+    "5번 ko: '바로 내 침대 위에서'는 내 침대에 올라가 뛴다는 말로 읽힐 수 있어 '내 침대 바로 위쪽에서'로 고쳤습니다."
+  ]
+}

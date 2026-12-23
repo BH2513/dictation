@@ -1,0 +1,114 @@
+{
+  "setId": "s397",
+  "videoId": "daily-s397",
+  "title": "Set 397",
+  "madeAt": "2026-12-23",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "오늘 케빈이 어쨌는지 알아? 나한테 슬라이드 좀 도와달라고 해 놓고, 회의에 들어가서는 자기가 처음부터 끝까지 다 한 것처럼 굴더라. 고맙다는 말 한마디만 했어도 화는 안 났을 거야.",
+      "text": "You know what Kevin did today? He asked me to help him with his slides, and then in the meeting he acted like he did the whole thing himself. I wouldn't even be mad if he'd just said thanks.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Guess what Kevin pulled today. He gets me to help with his slides, then he's in the meeting acting like he did it all himself. Like, just say thanks and I wouldn't even be mad."
+        },
+        {
+          "style": "formal",
+          "text": "Do you know what Kevin did today? He asked me to assist him with his slides, and then in the meeting he behaved as though he had done all of the work himself. I would not even be upset if he had simply thanked me."
+        }
+      ],
+      "note": "**acted like** 는 뒤에 문장을 붙여서 실제로는 아닌데 그런 것처럼 굴었다는 뜻으로 씁니다. **I wouldn't even be mad if** 는 그렇게만 했어도 화도 안 났을 거라고 서운함을 말할 때 좋습니다.",
+      "situation": "회사 사람 때문에 짜증난 걸 친구한테 털어놓기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "누가 회사에 도넛을 가져오기 전까지는 진짜 잘 참고 있었어. 딱 반 개만 먹자고 마음먹었는데, 어차피 오늘은 망했다 싶어서 세 개나 먹었어.",
+      "text": "I was doing so well until somebody brought donuts to work. I told myself I'd just have half of one, but then I figured the day was already ruined, so I had three.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "I was being so good, and then somebody shows up at work with donuts. I was only gonna have half of one, but then I'm like, well, today's shot anyway, so I ate three."
+        },
+        {
+          "style": "formal",
+          "text": "I had been doing very well until someone brought donuts to the office. I told myself that I would have only half of one, but then I decided that the day was already ruined, so I had three."
+        }
+      ],
+      "note": "**I told myself** 는 속으로 다짐했다는 뜻으로, 대개 그 다짐을 못 지킨 이야기가 뒤따릅니다. **figured** 는 따져 보니 그렇겠다 싶었다는 뜻으로, 말할 때 thought 대신 자주 씁니다.",
+      "situation": "다이어트가 또 실패한 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "솔직히 별거 안 했어. 등산 가려고 했는데 토요일에 하루 종일 비가 와서, 그냥 집에서 퍼즐을 맞췄어. 근데 생각했던 것보다 훨씬 더 빠져들었어.",
+      "text": "Not much, honestly. We were gonna go hiking, but it rained all day Saturday, so we stayed in and did a puzzle, and I got way more into it than I thought I would.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Eh, not a lot. We wanted to go hiking, but it poured all day Saturday, so we just stayed home and did a puzzle, and I got super into it, which I didn't expect."
+        },
+        {
+          "style": "formal",
+          "text": "Not very much, to be honest. We had planned to go hiking, but it rained all day on Saturday, so we stayed at home and completed a puzzle, and I became far more absorbed in it than I had expected."
+        }
+      ],
+      "note": "**stayed in** 은 밖에 나가지 않고 집에 있었다는 뜻입니다. **got way more into it** 의 get into 는 무언가에 재미를 붙여 빠져든다는 말이고, way 는 훨씬이라는 뜻으로 more 를 강조합니다.",
+      "situation": "친구한테 주말에 뭐 했는지 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "뛰러 나가려고 했는데 헤드폰을 못 찾았어. 나는 음악 없이는 못 뛰거든. 음악이 없으면 내 숨소리만 들려서.",
+      "text": "I was gonna go for a run, but I couldn't find my headphones, and I can't run without music because then I just hear myself breathing.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "So I wanted to go running, but I couldn't find my headphones, and I can't do it with no music, cause then it's just me listening to myself breathe."
+        },
+        {
+          "style": "formal",
+          "text": "I had intended to go for a run, but I was unable to find my headphones, and I cannot run without music because then all I hear is my own breathing."
+        }
+      ],
+      "note": "**go for a run** 은 가볍게 뛰러 나간다는 뜻으로, go for a walk 처럼 run 자리만 바꿔 쓸 수 있습니다. **I was gonna** 는 하려고 했는데 결국 못 했다는 이야기를 꺼낼 때 자주 씁니다.",
+      "situation": "운동 가려다 말게 된 핑계 대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "나 이제 슬슬 가 봐야겠다. 내일 아침 일찍 비행기 타야 하는데 짐 싸는 건 아직 시작도 못 했어. 그래도 오늘 진짜 재밌었어. 조만간 또 모이자, 알았지?",
+      "text": "I should probably get going. I've got an early flight tomorrow and I haven't even started packing, but this was really fun, so let's do it again soon, okay?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Okay, I gotta head out. My flight's super early tomorrow and I haven't packed a thing, but this was a blast, so let's do it again soon, yeah?"
+        },
+        {
+          "style": "formal",
+          "text": "I should probably be on my way. I have an early flight tomorrow and I have not even begun to pack, but this was truly enjoyable, so I hope we can do it again soon."
+        }
+      ],
+      "note": "**I should probably get going** 은 자리에서 일어날 때 부드럽게 꺼내는 말로, 이제 슬슬 가 봐야겠다는 뜻입니다. **haven't even started** 는 아직 시작조차 안 했다는 뜻이고, 뒤에 packing 처럼 ing 를 붙입니다.",
+      "situation": "저녁 모임에서 먼저 일어날 구실 만들기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "1번 한국어: '말만 했어도 화도 안 났을'은 '도'가 겹쳐 어색해서 '고맙다는 말 한마디만 했어도 화는 안 났을 거야'로 고쳤습니다.",
+    "5번 한국어: '짐도 안 싸기 시작했어'는 한국어로 어색한 번역투라 '짐 싸는 건 시작도 못 했어'로 고쳤습니다.",
+    "5번 한국어: let's do it again은 이런 자리를 또 갖자는 뜻이라 '또 보자'를 '또 모이자'로 고쳤습니다."
+  ]
+}

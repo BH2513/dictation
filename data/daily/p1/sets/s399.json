@@ -1,0 +1,116 @@
+{
+  "setId": "s399",
+  "videoId": "daily-s399",
+  "title": "Set 399",
+  "madeAt": "2026-12-24",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "이번 주말에는 집 밖에 한 발짝도 안 나갔는데, 하나도 안 찔려. 생각보다 나한테 그런 시간이 많이 필요했나 봐.",
+      "text": "I didn't even leave the house this weekend, and I don't feel bad about it at all. I think I needed that more than I realized.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Stayed home all weekend and I'm not even sorry. Guess I really needed it."
+        },
+        {
+          "style": "formal",
+          "text": "I did not leave the house at all this weekend, and I do not feel the least bit guilty about it. I believe I needed that more than I had realized."
+        }
+      ],
+      "note": "**feel bad about**은 어떤 일을 두고 미안해하거나 찔려 한다는 말입니다. **more than I realized**는 내가 알고 있던 것보다 더 그랬다는 뜻으로, 뒤늦게 깨달았을 때 씁니다.",
+      "situation": "주말에 아무것도 안 하고 쉰 게 좋았다고 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "있잖아, 네가 말해 준 그 태국 음식점에 우리 드디어 가 봤어. 국수는 진짜 맛있었는데, 오래 기다려야 한다고 미리 말 좀 해 주지! 밖에 거의 한 시간이나 서 있었어.",
+      "text": "Okay, so we finally tried that Thai place you told me about. The noodles were amazing, but you could've warned me about the wait! We stood outside for almost an hour.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Hey, we finally went to your Thai place. Noodles were so good, but you didn't say anything about the wait! We were stuck outside for almost an hour."
+        },
+        {
+          "style": "formal",
+          "text": "We finally visited the Thai restaurant you had told me about. The noodles were excellent, but I do wish you had warned me about the wait! We stood outside for almost an hour."
+        }
+      ],
+      "note": "**you could've warned me**는 미리 말 좀 해 주지 그랬냐고 가볍게 투덜대는 말입니다. could've 뒤에 과거분사를 쓰면 할 수 있었는데 안 했다는 뜻이 됩니다.",
+      "situation": "친구가 추천한 식당 다녀와서 후기 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "아니, 이제 샌드위치 하나에 18달러라는 게 말이 돼? 예전에는 별생각 없이 매일 점심을 사 먹었는데, 이제는 우리 아빠처럼 남은 음식을 싸 가지고 다녀.",
+      "text": "How is a sandwich eighteen dollars now? I used to get lunch out every day and not even think about it, and now I'm bringing leftovers like my dad.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Eighteen bucks for a sandwich now? Seriously? I used to buy lunch every day and never even think about it, and now I'm bringing leftovers like my dad."
+        },
+        {
+          "style": "formal",
+          "text": "How can a sandwich cost eighteen dollars now? I used to go out for lunch every day without giving it a thought, and now I bring leftovers, just as my father does."
+        }
+      ],
+      "note": "**not even think about it**은 고민도 안 하고 당연하게 했다는 말입니다. **leftovers**는 먹고 남은 음식인데, 다음 날 도시락으로 싸 가는 음식도 이렇게 부릅니다.",
+      "situation": "물가 오른 거 투덜대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "나는 5월 첫째 주나 6월이면 거의 아무 때나 괜찮은데, 6월로 미루면 사람이 엄청 많을 거야. 너 5월에 휴가 낼 수 있을 것 같아?",
+      "text": "I can do the first week of May or pretty much any time in June, but if we wait till June, it's gonna be really crowded. Do you think you could get May off?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "First week of May works for me, or pretty much whenever in June, but it's gonna be packed if we wait till June. Think you can get May off?"
+        },
+        {
+          "style": "formal",
+          "text": "I am available the first week of May or almost any time in June. However, if we wait until June, it will be very crowded. Do you think you would be able to take time off in May?"
+        }
+      ],
+      "note": "**pretty much any time**은 거의 아무 때나 괜찮다는 말입니다. **get May off**처럼 get과 off 사이에 날짜나 기간을 넣으면 그때 일을 쉰다는 뜻이 됩니다.",
+      "situation": "친구랑 여행 일정 맞추기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "내 폰이 또 이상해. 배터리가 40퍼센트라고 나오다가 그냥 꺼져 버리는데, 충전기를 꽂으면 아무 일 없었다는 듯이 바로 다시 켜져. 배터리 문제일까, 아니면 폰을 새로 사야 할까?",
+      "text": "My phone's being weird again. It'll say it's at forty percent, and then it just shuts off, but if I plug it in, it comes right back on like nothing happened. Do you think it's the battery, or do I need a new phone?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Ugh, my phone's acting up again. It says forty percent and then just dies, but I plug it in and it comes right back on like nothing happened. You think it's the battery, or do I need a new one?"
+        },
+        {
+          "style": "formal",
+          "text": "I am having trouble with my phone again. It indicates that it is at forty percent and then simply shuts off, but if I plug it in, it immediately turns back on as if nothing had happened. Do you think it is the battery, or do I need a new phone?"
+        }
+      ],
+      "note": "**shuts off**는 기계가 꺼진다는 말이고, **comes right back on**은 바로 다시 켜진다는 말입니다. **like nothing happened**는 아무 일 없었다는 듯이라는 뜻으로 사람에게도 씁니다.",
+      "situation": "폰이 자꾸 이상하다고 설명하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "1번 casual: 원문과 앞부분이 거의 같아서 더 짧고 축약된 구어로 바꿨습니다.",
+    "1번 한국어: '전혀 찔리지 않아', '생각했던 것보다 ~ 더 필요했나 봐'가 번역투라 친구에게 하는 말처럼 고쳤습니다.",
+    "2번 casual: 원문과 문장 틀이 겹쳐서 더 짧은 구어로 바꿨습니다.",
+    "4번 한국어: '6월까지 기다리면'은 영어를 그대로 옮긴 티가 나서 '6월로 미루면'으로 고쳤습니다.",
+    "5번 casual: 'Is it the battery, you think'의 어순이 순간 헷갈려서 'You think it's the battery'로 고쳤습니다."
+  ]
+}

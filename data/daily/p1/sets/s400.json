@@ -1,0 +1,118 @@
+{
+  "setId": "s400",
+  "videoId": "daily-s400",
+  "title": "Set 400",
+  "madeAt": "2026-12-24",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "기타 가질래? 한 달쯤 레슨 받으면서 이제 좀 치나 싶었는데, 한 주 빠지고 나니까 너무 민망해서 다시 못 가겠더라고.",
+      "text": "Do you want a guitar? I took lessons for like a month, and I was actually getting okay at it, but then I missed one week and I was too embarrassed to go back.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Want a guitar? I did lessons for about a month and was actually getting kinda okay, but then I skipped a week and got too embarrassed to go back."
+        },
+        {
+          "style": "formal",
+          "text": "Would you like to have a guitar? I took lessons for about a month, and I was actually becoming fairly competent, but then I missed one week and was too embarrassed to return."
+        }
+      ],
+      "note": "**getting okay at it**은 아주 잘하지는 않아도 그럭저럭 할 만해지고 있다는 말입니다. **too embarrassed to go back**처럼 too ~ to를 쓰면 너무 ~해서 못 한다는 뜻이 됩니다.",
+      "situation": "새 취미를 시작했다가 흐지부지된 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "우리 공원에서 바비큐 하기로 했잖아. 근데 오후 내내 비가 퍼붓는대. 그냥 너희가 우리 집으로 오는 게 어때? 음식은 다 집 안에서 하면 되지.",
+      "text": "So I know we said we'd do the barbecue in the park, but it's supposed to pour all afternoon. Why don't you guys just come to our place, and we'll cook everything inside?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Hey, the park's not gonna work for the barbecue, it's gonna pour all afternoon. Just come to our place and we'll cook inside."
+        },
+        {
+          "style": "formal",
+          "text": "I know that we had agreed to hold the barbecue in the park, but heavy rain is expected all afternoon. Would you all like to come to our home instead? We will cook everything indoors."
+        }
+      ],
+      "note": "**supposed to pour**는 비가 퍼붓는다는 예보가 있다는 말입니다. be supposed to는 이렇게 그렇다고들 하는 일을 전할 때도 씁니다. **Why don't you guys**는 이유를 묻는 게 아니라 너희가 ~하는 게 어떠냐는 제안입니다.",
+      "situation": "날씨 때문에 계획 바꾼 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "나 요즘 왜 이러는지 모르겠어. 하루 종일 피곤해 죽겠는데, 침대에 눕기만 하면 일 생각이 나기 시작해서 새벽 세 시까지 잠을 못 자.",
+      "text": "I don't know what's going on with me lately. I'm exhausted all day, but the second I get in bed, I start thinking about work, and then I'm up till three.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "No idea what's up with me lately. I'm wiped out all day, but then I get in bed and I'm just lying there thinking about work till three."
+        },
+        {
+          "style": "formal",
+          "text": "I am not sure what has been happening to me recently. I am exhausted throughout the day, but as soon as I get into bed, I begin thinking about work, and then I am awake until three."
+        }
+      ],
+      "note": "**the second I get in bed**는 침대에 눕는 바로 그 순간이라는 뜻으로, the second 뒤에 문장을 붙여 ~하자마자를 말합니다. **up till three**는 세 시까지 안 자고 깨어 있다는 말입니다.",
+      "situation": "요즘 잠을 못 잔다고 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "언니를 어떻게 해야 할지 모르겠어. 돈을 빌려주면 아마 영영 못 돌려받을 거고, 안 된다고 하면 몇 달은 나한테 삐져 있을 거야. 너라면 어떻게 할래?",
+      "text": "I don't know what to do about my sister. If I lend her the money, I'm probably never getting it back, but if I say no, she's gonna be mad at me for months. What would you do?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "So my sister wants to borrow money, and I dunno what to do. I'll probably never see it again, but if I don't do it, she'll be mad for months. What would you do?"
+        },
+        {
+          "style": "formal",
+          "text": "I am not sure what to do about my sister. If I lend her the money, I will probably never get it back, but if I refuse, she will be angry with me for months. What would you do in my position?"
+        }
+      ],
+      "note": "**never getting it back**은 빌려준 것을 영영 못 돌려받는다는 말입니다. **What would you do?**는 네가 내 입장이라면 어떻게 하겠냐고 조언을 구할 때 씁니다. sister는 언니, 누나, 여동생에 다 쓰는 말입니다.",
+      "situation": "친구한테 고민 상담하면서 결론은 못 내리기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "좋아, 내가 고른 건 다 싫다고 했으니까 네가 골라. 근데 연쇄 살인범 나오는 드라마는 더는 안 볼 거야. 이거 보고 자야 된단 말이야.",
+      "text": "Okay, you've said no to everything I picked, so you choose. But I'm not watching another show about a serial killer, because I have to sleep after this.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Fine, you pick, since you keep shooting mine down. Just no more serial killer shows, I gotta sleep after this."
+        },
+        {
+          "style": "formal",
+          "text": "Very well, you have rejected everything I suggested, so please choose something yourself. However, I will not watch another program about a serial killer, because I need to sleep afterward."
+        }
+      ],
+      "note": "**said no to**는 제안이나 부탁을 싫다고 거절했다는 말입니다. **I'm not watching another**처럼 현재진행형으로 말하면 더는 안 보겠다고 딱 잘라 거절하는 느낌이 납니다.",
+      "situation": "넷플릭스에서 뭐 볼지 정하다가 옥신각신하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "1번 한국어: '실제로 좀 칠 만해지고 있었는데'는 actually를 그대로 옮긴 번역투라 '이제 좀 치나 싶었는데'로 고쳤습니다.",
+    "2번 casual: 'I know we said'부터 text와 앞부분이 겹쳐 더 짧은 구어로 새로 썼고, 영국식으로 들리는 'come over to ours'는 'our place'로 바꿨습니다.",
+    "3번 casual: 뒷부분이 text와 거의 같아서 더 짧고 말하듯이 바꿨습니다.",
+    "4번 casual: 'My sister, I dunno what to do about her'는 어색하고 나머지도 text와 겹쳐 새로 썼습니다.",
+    "4번 한국어: '나한테 화나 있을 거야'는 번역투라 '나한테 삐져 있을 거야'로 고쳤습니다.",
+    "5번 casual: 'everything I picked'가 text와 겹치고 pick이 두 번 나와서 고쳤습니다.",
+    "5번 formal: 'declined everything I selected'는 이 자리에서 잘 쓰지 않는 말이라 'rejected everything I suggested'로 고쳤습니다."
+  ]
+}

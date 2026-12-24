@@ -1,0 +1,117 @@
+{
+  "setId": "s401",
+  "videoId": "daily-s401",
+  "title": "Set 401",
+  "madeAt": "2026-12-24",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "네 결혼식 축사, 나는 적임자가 아닌 것 같아. 부탁해 준 건 정말 영광인데, 내가 너무 긴장하는 편이라 하루 종일 괴로울 거야. 대신 다른 걸 도와줘도 될까?",
+      "text": "I don't think I'm the right person to give a speech at your wedding. I'm really flattered you asked, but I get so nervous that I'd be miserable the whole day. Can I help with something else instead?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "You should get somebody else to do your wedding speech. It means a lot that you asked, but I get so nervous I'd be miserable all day. Anything else I can help with?"
+        },
+        {
+          "style": "formal",
+          "text": "I am afraid I am not the right person to give a speech at your wedding. I am truly flattered that you asked, but I get so nervous that I would be miserable for the entire day. Is there something else I could help with instead?"
+        }
+      ],
+      "note": "**I'm really flattered you asked** 는 나에게 부탁해 줘서 영광이라는 뜻으로, 거절하기 전에 고마움을 먼저 전할 때 좋습니다. **give a speech** 는 사람들 앞에서 연설이나 축사를 한다는 말입니다.",
+      "situation": "친구 부탁을 부드럽게 거절하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "오늘 아침에 내가 동물병원에 데려갔다고 고양이가 지금 나를 엄청 미워해. 나는 쳐다보지도 않으면서 남편한테는 애교가 넘쳐. 병원 예약한 사람은 남편인데!",
+      "text": "The cat hates me right now because I took her to the vet this morning. She won't even look at me, but she's being super sweet to my husband, and he's the one who made the appointment!",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "My cat's so mad at me for taking her to the vet this morning. She won't even look at me, but she's all over my husband, and he's the one who made the appointment!"
+        },
+        {
+          "style": "formal",
+          "text": "Our cat is very upset with me at the moment because I took her to the veterinarian this morning. She will not even look at me, yet she is being extremely affectionate with my husband, and he is the one who made the appointment!"
+        }
+      ],
+      "note": "**won't even look at me** 는 쳐다보려고도 하지 않는다는 뜻으로, 여기서 won't는 미래가 아니라 고집스럽게 안 하려는 태도를 나타냅니다. 캐주얼 문장의 **she's all over my husband** 는 남편에게 착 달라붙어 애정을 퍼붓는다는 말입니다.",
+      "situation": "키우는 강아지나 고양이 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "제일 먼저 일어나서 미안한데, 베이비시터한테 10시까지 들어간다고 했거든. 이번에 또 늦으면 다시는 안 와 줄 것 같아.",
+      "text": "I hate to be the first one to leave, but I told the babysitter we'd be back by ten, and if we're late again, I don't think she'll ever come back.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Sorry, I know nobody else is leaving yet, but we told the babysitter ten. If we're late again, I don't think she's ever coming back."
+        },
+        {
+          "style": "formal",
+          "text": "I am sorry to be the first to leave, but I told the babysitter that we would be back by ten. If we are late again, I do not believe she will ever return."
+        }
+      ],
+      "note": "**I hate to be the first one to leave** 는 먼저 일어나서 미안하다는 뜻으로, 모임에서 먼저 자리를 뜰 때 쓰기 좋습니다. **I hate to** 는 미안하거나 내키지 않는 말을 꺼낼 때 앞에 붙입니다.",
+      "situation": "저녁 모임에서 먼저 일어날 구실 만들기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "아내 부모님을 뵈러 두 시간을 운전해서 갔는데, 알고 보니 주말 동안 어디 가시고 안 계신 거야. 나는 아내가 전화한 줄 알았고 아내는 내가 한 줄 알았대. 그래서 그냥 점심만 먹고 집에 왔어.",
+      "text": "We drove two hours to see my wife's parents, and it turned out they were away for the weekend. I thought she'd called them, and she thought I had, so we just got lunch and drove home.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "So we drive two hours to see my wife's parents, and they're away for the weekend. I thought she called them, she thought I did, so we just grabbed lunch and went home."
+        },
+        {
+          "style": "formal",
+          "text": "My wife and I drove two hours to visit her parents, only to discover that they were away for the weekend. I had assumed that she had called them, and she had assumed that I had, so we simply had lunch and drove home."
+        }
+      ],
+      "note": "**it turned out** 은 알고 보니 그랬다는 뜻으로, 예상과 다른 사실을 나중에 알게 됐을 때 씁니다. **she thought I had** 는 뒤에 called them이 생략된 말로, 같은 말을 되풀이하지 않고 had로 끝냅니다.",
+      "situation": "친구한테 주말에 뭐 했는지 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "일요일에 회사 사람들 몇 명이랑 농구를 했는데, 아직도 온몸이 쑤셔서 계단을 옆으로 내려가야 해. 대학 때는 매일 했으니까 정말 괜찮을 줄 알았지.",
+      "text": "I played basketball with some guys from work on Sunday, and I'm still so sore that I have to go down the stairs sideways. I used to play every day in college, so I really thought I'd be fine.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "I'm still so sore from playing basketball with the work guys Sunday, I've gotta go down the stairs sideways. I played every day in college, so I figured I'd be fine."
+        },
+        {
+          "style": "formal",
+          "text": "On Sunday, I played basketball with some colleagues, and I am still so sore that I have to go down the stairs sideways. I used to play every day in college, so I truly believed that I would be fine."
+        }
+      ],
+      "note": "**sore** 는 운동하고 나서 근육이 뻐근하고 쑤신다는 뜻입니다. **I used to play** 처럼 used to를 쓰면 예전에는 자주 했지만 지금은 안 한다는 느낌이 담깁니다.",
+      "situation": "오랜만에 운동했다가 몸살 난 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "1번 한국어: '축사는 내가 할 만한 사람이 아닌 것 같아'는 주어와 서술어가 안 맞아 자연스럽게 고쳤고, '도와주면 안 될까'도 영어 뜻에 맞게 '도와줘도 될까'로 바꿨습니다.",
+    "1번 casual: 장식으로 붙은 Honestly를 뺐습니다.",
+    "1번 formal: I become so nervous는 어색해서 I get so nervous로 고쳤습니다.",
+    "3번 한국어: 모임 자리에서 집에 간다는 말이므로 '돌아온다고'를 '들어간다고'로 고쳤습니다.",
+    "5번 casual: 앞부분이 text와 거의 같아서 몸이 쑤신다는 말부터 꺼내는 구어로 바꿨습니다.",
+    "5번 formal: must go down은 규칙처럼 들려서 have to go down으로 고쳤습니다."
+  ]
+}

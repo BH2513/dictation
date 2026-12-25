@@ -1,0 +1,118 @@
+{
+  "setId": "s403",
+  "videoId": "daily-s403",
+  "title": "Set 403",
+  "madeAt": "2026-12-25",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "안녕하세요, 제가 다른 분 주문을 받은 것 같아요. 저는 치킨 부리토를 시켰는데 샐러드 두 개랑 수프 하나가 왔어요. 웬만하면 그냥 먹겠는데, 제가 새우 알레르기가 있거든요. 근데 전부 새우가 들어 있네요. 제가 시킨 걸로 다시 보내 주실 수 있나요?",
+      "text": "Hi, I think I got somebody else's order. I asked for a chicken burrito, and this is two salads and a soup. I'd just eat it, but I'm allergic to shrimp and there's shrimp in everything. Can you send me the right one?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Hey, pretty sure you gave me the wrong order. I got two salads and a soup, and I asked for a chicken burrito. I'd just eat this, but I'm allergic to shrimp and it's in everything. Can I get the right one?"
+        },
+        {
+          "style": "formal",
+          "text": "Hello, I believe I have received another customer's order. I ordered a chicken burrito, but I was sent two salads and a soup. I would simply eat it, but I am allergic to shrimp, and there is shrimp in everything. Could you please send me the correct order?"
+        }
+      ],
+      "note": "**somebody else's order**는 다른 사람이 시킨 음식이라는 뜻으로, 주문이 바뀌었을 때 그대로 쓰면 됩니다. **I'd just eat it, but**은 웬만하면 그냥 먹겠는데 그럴 수 없는 사정이 있다고 말할 때 씁니다.",
+      "situation": "배달 시켰는데 엉뚱한 게 와서 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "계란이랑 세탁 세제 사러 들어갔다가 어쩌다 보니 60달러를 썼어요. 분명 뭔가 비싼 걸 샀겠지 싶은데, 봉투를 들여다보면 그냥 평범한 것들뿐이에요.",
+      "text": "I went in for eggs and laundry detergent and somehow spent sixty dollars. I keep thinking I must've bought something fancy, but I look in the bag and it's just normal stuff.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Sixty bucks, and all I needed was eggs and laundry detergent. I'm like, did I buy something fancy? But I look in the bag and nope, just normal stuff."
+        },
+        {
+          "style": "formal",
+          "text": "I went to the store for eggs and laundry detergent, and somehow I spent sixty dollars. I keep thinking that I must have bought something expensive, but when I look in the bag, there are only ordinary items."
+        }
+      ],
+      "note": "**went in for**는 무엇을 사러 가게에 들어갔다는 뜻입니다. **somehow**를 넣으면 어쩌다 그렇게 됐는지 나도 모르겠다는 느낌이 납니다.",
+      "situation": "물가 오른 거 투덜대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "여기까지 멀리 운전해서 오시기 전에 미리 말씀드릴게요. 테이블 한쪽에 꽤 큰 흠집이 있어요. 벽에 붙여 놓으면 절대 안 보이는데, 그래도 오셨다가 저한테 화내실까 봐서요.",
+      "text": "I should tell you before you drive all the way out here, there's a pretty big scratch on one side of the table. If you put it against the wall, you'll never see it, but I didn't want you to get here and be mad at me.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Hey, just so you know before you come out, the table's got a pretty big scratch on one side. You won't see it if it's up against the wall, I just don't want you showing up and getting mad at me."
+        },
+        {
+          "style": "formal",
+          "text": "Before you drive all the way here, I should let you know that there is a rather large scratch on one side of the table. If you place it against the wall, you will never see it, but I did not want you to arrive and be upset with me."
+        }
+      ],
+      "note": "**all the way out here**는 이 먼 곳까지라는 뜻으로, 상대가 멀리서 오는 수고를 알아주는 말입니다. **be mad at me**는 나한테 화를 낸다는 뜻이고, 화난 대상 앞에 at을 씁니다.",
+      "situation": "중고로 물건 팔면서 상태 솔직히 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "결국 다이어트는 끝났어요. 일주일 내내 잘 버텼는데 남편이 시어머니표 라자냐를 만든 거예요. 다들 라자냐 먹는데 저만 앉아서 샐러드를 먹고 있을 수는 없잖아요.",
+      "text": "So the diet's over. I was fine all week, but then my husband made his mom's lasagna, and I wasn't gonna sit there and eat a salad while everybody else had lasagna.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Well, I'm done with the diet. I did great all week, and then my husband goes and makes his mom's lasagna. No way was I gonna sit there with a salad while they all ate that."
+        },
+        {
+          "style": "formal",
+          "text": "I am afraid my diet is over. I did well all week, but then my husband made his mother's lasagna, and I was not going to sit there and eat a salad while everyone else had lasagna."
+        }
+      ],
+      "note": "**I wasn't gonna sit there and**는 가만히 앉아서 그러고 있을 생각은 없었다는 뜻으로, 내키지 않는 일을 안 했다고 할 때 씁니다. 여기서 **his mom's lasagna**는 시어머니가 하시던 방식대로 만든 라자냐를 말합니다.",
+      "situation": "다이어트가 또 실패한 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "코트도 벗기 전에 이모가 결혼 언제 하냐고 물어보셨어요. 그다음엔 이모부가 얼마 버냐고 물으셔서, 그냥 부엌에 숨다시피 해서 저녁 내내 설거지만 했어요.",
+      "text": "My aunt asked me when I'm getting married before I even got my coat off. And then my uncle wanted to know how much I make, so I basically hid in the kitchen and did dishes all night.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "I didn't even have my coat off yet and my aunt's asking when I'm getting married. Then my uncle wants to know how much I make, so I pretty much hid in the kitchen and did dishes all night."
+        },
+        {
+          "style": "formal",
+          "text": "Before I had even taken off my coat, my aunt asked me when I was getting married. Then my uncle wanted to know how much I earn, so I essentially hid in the kitchen and washed dishes all evening."
+        }
+      ],
+      "note": "**before I even got my coat off**는 코트를 벗을 틈도 없이라는 뜻으로, even이 들어가서 그만큼 빨랐다는 느낌을 살립니다. **how much I make**는 내가 얼마를 버는지라는 뜻이고, 돈을 번다고 할 때 make를 자주 씁니다.",
+      "situation": "친척들 모인 자리에서 질문 공세 받은 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "1번 ko: '그냥 먹으려고 해도'는 I'd just eat it, but의 뜻(웬만하면 먹겠는데)과 어긋나서 '웬만하면 그냥 먹겠는데'로 고침",
+    "2번 casual: 뒷문장이 text와 거의 같아서 더 짧은 구어로 새로 씀",
+    "3번 casual: 앞부분과 뒷부분이 text와 많이 겹쳐서 새로 씀",
+    "3번 ko: '먼 길 운전해서 오시기 전에 말씀드려야 할 것 같은데'가 번역투라 자연스럽게 다듬음",
+    "4번 casual: 가운데와 끝이 text와 그대로 겹쳐서 더 구어체로 바꿈",
+    "4번 ko: So를 '그래서'로 직역해 앞말 없이 튀어나오므로 '결국'으로 고침",
+    "5번 ko: basically를 '거의'로 옮겨 어색했고 '궁금해하셔서'도 번역투라 자연스럽게 고침"
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "setId": "s404",
+  "videoId": "daily-s404",
+  "title": "Set 404",
+  "madeAt": "2026-12-25",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "미안, 내가 자리 잡아 놓겠다고 했는데 여기가 벌써 세 번째 집이거든. 근데 다 꽉 찼어. 그냥 포장해서 내 차에 앉아서 먹을래?",
+      "text": "Sorry, I know I said I'd find us a table, but this is the third place I've tried and they're all packed. Do you wanna just get it to go and sit in my car?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Ugh, my bad, still no table. This is place number three and they're all packed. Wanna just get it to go and sit in my car?"
+        },
+        {
+          "style": "formal",
+          "text": "I apologize. I know I told you I would find us a table, but this is the third place I have tried, and they are all full. Would you like to get it to go and sit in my car instead?"
+        }
+      ],
+      "note": "**packed** 는 가게나 장소가 사람으로 꽉 찼다는 뜻입니다. **get it to go** 는 음식을 먹고 가지 않고 포장해 간다는 말입니다.",
+      "situation": "카페에 자리가 없어서 헤맨 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "우리 지금 30분째 고르고 있잖아. 빨리 안 정하면 나 잠들 것 같아. 그냥 표지에 닭 나온 거 보면 안 돼?",
+      "text": "We've been looking for half an hour, and if we don't pick something soon, I'm gonna fall asleep. Can we just watch the one with the chicken on the cover?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "It's been half an hour, and I'm gonna pass out if we don't pick something soon. Can't we just do the one with the chicken on the cover?"
+        },
+        {
+          "style": "formal",
+          "text": "We have been searching for half an hour, and if we do not choose something soon, I am going to fall asleep. Could we simply watch the one with the chicken on the cover?"
+        }
+      ],
+      "note": "**pick something** 은 여러 개 중에서 하나를 고른다는 말로, choose보다 편하게 씁니다. **the one with** 는 뒤에 특징을 붙여서 어떤 것인지 콕 집어 말할 때 씁니다.",
+      "situation": "넷플릭스에서 뭐 볼지 정하다가 옥신각신하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "내가 우리 먹을 빵은 전부 직접 만들겠다고 했던 거 기억나? 두 번인가 만들고 말았는데, 이제 옷장에 엄청 큰 밀가루 포대만 남아서 외투 꺼낼 때마다 죄책감이 들어.",
+      "text": "Remember when I was gonna make all our own bread? I did it like twice, and now there's just this huge bag of flour in the closet that I feel guilty about every time I get my coat.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "You know how I was gonna make all our bread? Yeah, I did it like twice, and now there's this giant bag of flour in the closet, and I feel bad every time I grab my coat."
+        },
+        {
+          "style": "formal",
+          "text": "Do you remember when I was planning to make all of our own bread? I did it only about twice, and now there is a very large bag of flour in the closet that I feel guilty about every time I get my coat."
+        }
+      ],
+      "note": "**was gonna** 는 하려고 했는데 결국 그렇게 안 된 일을 말할 때 자주 씁니다. **feel guilty about** 은 뒤에 나오는 것 때문에 죄책감이 들거나 마음에 찔린다는 뜻입니다.",
+      "situation": "새 취미를 시작했다가 흐지부지된 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "정말 미안해. 알람을 아침 6시가 아니라 저녁 6시로 맞춰 놨어. 개가 안 짖었으면 지금도 자고 있었을 거야.",
+      "text": "I'm so sorry, I set my alarm for six at night instead of six in the morning. I'd still be asleep right now if the dog hadn't started barking.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Oh my god, sorry, my alarm was set for six at night, not six in the morning. If the dog hadn't started barking, I'd still be out cold."
+        },
+        {
+          "style": "formal",
+          "text": "I sincerely apologize. I set my alarm for six in the evening instead of six in the morning. I would still be asleep right now if the dog had not started barking."
+        }
+      ],
+      "note": "**set my alarm for** 는 뒤에 시각을 붙여 알람을 몇 시로 맞춘다는 뜻입니다. **I'd still be asleep** 은 실제로는 깼지만 안 그랬으면 지금도 자고 있을 거라고 반대 상황을 떠올려 하는 말입니다.",
+      "situation": "늦잠 자서 늦은 이유 둘러대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "윗집 애들이 거실에서 축구를 하나 봐. 애들 갖고 뭐라고 하는 이웃은 되기 싫은데, 토요일에도 또 이러면 한마디 해야겠어.",
+      "text": "I think the kids upstairs are playing soccer in the living room. I don't wanna be the neighbor who complains about kids, but if it's like this again on Saturday, I'm gonna have to say something.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Pretty sure those kids upstairs have a soccer game going in the living room. I don't wanna be that neighbor, but if they do this again Saturday, I gotta say something."
+        },
+        {
+          "style": "formal",
+          "text": "I believe the children upstairs are playing soccer in the living room. I do not want to be the neighbor who complains about children, but if it is like this again on Saturday, I will have to say something."
+        }
+      ],
+      "note": "**complains about** 은 뒤에 나오는 것에 대해 불평하거나 항의한다는 뜻입니다. **say something** 은 글자대로는 무언가 말한다는 뜻이지만, 여기서는 참지 않고 한마디 한다는 말입니다.",
+      "situation": "층간소음 때문에 힘들다고 하소연하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "1번 formal: 카페 얘기인데 restaurant 로 바뀌어 있어 text 와 같은 place 로 고치고, order the food to go 도 get it to go 로 맞췄습니다.",
+    "1번 casual: 앞부분이 text 와 거의 같아서 더 짧은 구어로 다시 썼습니다.",
+    "3번 casual: gonma 오타를 gonna 로 고쳤습니다.",
+    "3번 한국어: '한 두 번 만들었나, 그러고는 이제' 가 매끄럽지 않아 '두 번인가 만들고 말았는데' 로 다듬었습니다.",
+    "4번 casual: text 와 많이 겹쳐서 더 짧게 줄였습니다.",
+    "4번 한국어: '짖기 시작하지 않았으면' 이 번역투라 '안 짖었으면' 으로 고쳤습니다.",
+    "5번 casual: 첫 문장이 text 와 거의 같아서 짧은 구어로 다시 썼습니다.",
+    "5번 note: 문장에는 complains about 으로 나오는데 complain about 으로 적혀 있어 실제 나온 형태로 맞췄습니다."
+  ]
+}

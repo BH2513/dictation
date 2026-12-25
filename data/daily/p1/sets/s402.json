@@ -1,0 +1,115 @@
+{
+  "setId": "s402",
+  "videoId": "daily-s402",
+  "title": "Set 402",
+  "madeAt": "2026-12-25",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "사실 헬스장에 가던 길이었는데, 가다 보니까 운동화를 두고 온 거야. 가지러 집에 들어가면 다시 안 나올 게 뻔했거든. 그래서 뭐, 지금 소파에 있어.",
+      "text": "I was actually on my way to the gym, but then I realized I forgot my sneakers, and I knew if I went home to get them, I wasn't coming back out. So yeah, I'm on the couch.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "So I'm heading to the gym, right, and I realize I don't have my sneakers. And if I went home for them, no way was I going back out. So yeah, now I'm on the couch."
+        },
+        {
+          "style": "formal",
+          "text": "I was on my way to the gym when I realized that I had forgotten my sneakers, and I knew that if I returned home to get them, I would not go out again. So I am now on the couch."
+        }
+      ],
+      "note": "**on my way to**는 어디로 가는 길이라는 뜻입니다. **I wasn't coming back out**은 한번 들어가면 다시 안 나올 게 뻔했다는 말로, 이미 정해진 일처럼 말하는 느낌입니다.",
+      "situation": "운동 가려다 말게 된 핑계 대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "우리 상사는 꼭 이래. 급한 거 아니라고 해 놓고 한 시간 뒤에 다 됐냐고 물어봐. 오늘 필요하면 그냥 오늘 필요하다고 말을 하라고!",
+      "text": "My boss does this thing where she says there's no rush, and then an hour later she's asking me if it's done. If you need it today, just tell me you need it today!",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "You know what my boss does? She'll go, no rush, and then an hour later she's like, is it done? If you need it today, just say so!"
+        },
+        {
+          "style": "formal",
+          "text": "My boss has a habit of telling me that there is no rush, and then asking me an hour later whether it is finished. If you need it today, please simply tell me that you need it today."
+        }
+      ],
+      "note": "**does this thing where**는 누가 자주 하는 특이한 버릇이나 행동을 꺼낼 때 씁니다. 뒤에 그 행동을 문장으로 이어 붙이면 됩니다. **there's no rush**는 급하지 않으니 천천히 해도 된다는 말입니다.",
+      "situation": "회사 사람 때문에 짜증난 걸 친구한테 털어놓기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "자, 싫다고 하기 전에 내 말 좀 끝까지 들어 봐. 걔 진짜 똑똑하고, 여행도 엄청 좋아해. 그리고 오래 사귄 사람이랑 헤어진 지 얼마 안 돼서, 걔도 급하게 누구 사귈 생각은 없어.",
+      "text": "Okay, before you say no, just hear me out. She's really smart, she loves to travel, and she just got out of a long relationship, so she's not looking to rush into anything either.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Wait, don't say no yet, just listen. She's super smart, loves to travel, and she's fresh out of a long relationship, so she's in no rush either."
+        },
+        {
+          "style": "formal",
+          "text": "Before you decline, please allow me to explain. She is very intelligent, she loves to travel, and she has just come out of a long relationship, so she is not looking to rush into anything either."
+        }
+      ],
+      "note": "**hear me out**은 반대하기 전에 내 말을 끝까지 들어 달라는 뜻입니다. **rush into**는 깊이 생각하지 않고 성급하게 뛰어든다는 말로, 연애나 결혼 이야기에 자주 씁니다.",
+      "situation": "친구 소개팅 주선하면서 상대가 어떤 사람인지 설명하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "나 회사 그만둘까 생각 중이야. 돈을 많이 주는 건 아는데, 일요일 밤마다 속이 꽉 뭉치는 것 같아. 앞으로 5년을 더 그런 기분으로 살고 싶진 않아.",
+      "text": "I'm thinking about quitting my job. I know the money's good, but I get this knot in my stomach every Sunday night, and I don't want to feel like that for another five years.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "I might quit my job. Yeah, the money's good, but every Sunday night my stomach's in knots, and I can't do another five years of that."
+        },
+        {
+          "style": "formal",
+          "text": "I am considering leaving my job. I know that the pay is good, but I feel a knot in my stomach every Sunday night, and I do not wish to feel that way for another five years."
+        }
+      ],
+      "note": "**knot in my stomach**는 긴장되거나 불안해서 속이 뭉치고 조이는 느낌을 말합니다. **another five years**는 앞으로 5년을 더라는 뜻으로, 이미 겪은 시간에 5년이 더 붙는다는 느낌입니다.",
+      "situation": "회사를 그만둘까 고민된다고 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "누가 꼭 서명하고 받아야 한다고 해서 이 택배 때문에 하루 종일 집에 있었거든. 그런데 이제 와서 배송하러 왔는데 집에 아무도 없었다고 나와. 나 바로 여기 앉아 있었는데!",
+      "text": "I stayed home all day for this package because they said somebody had to sign for it, and now it says they tried to deliver it and nobody was home. I was sitting right here!",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "So they said somebody had to sign for this package, and I sat at home all day for it. Now it's saying they tried to drop it off and nobody was home. I was right here!"
+        },
+        {
+          "style": "formal",
+          "text": "I remained at home all day for this package because I was told that someone had to sign for it, and now the notice says that they attempted to deliver it and no one was home. I was sitting right here!"
+        }
+      ],
+      "note": "**sign for**는 택배나 등기를 서명하고 받는다는 뜻입니다. **right here**의 right는 바로라는 뜻으로, 바로 여기 있었다고 억울함을 강조해 줍니다.",
+      "situation": "택배가 안 와서 답답한 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "1번 formal: I was in fact on my way 는 actually 를 기계적으로 바꾼 말이라 어색해서 in fact 를 뺐습니다.",
+    "3번 casual: 뒷부분이 text 와 거의 같아서 더 짧은 구어로 바꿨습니다.",
+    "3번 한국어: '그 여자'는 친구에게 소개하는 말로 차갑게 들리고 '뭐든 서두를 생각'은 번역투라서 자연스럽게 고쳤습니다.",
+    "4번 note: another five years 설명이 어색해서 알아듣기 쉽게 다시 썼습니다."
+  ]
+}

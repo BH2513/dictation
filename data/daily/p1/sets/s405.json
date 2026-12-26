@@ -1,0 +1,120 @@
+{
+  "setId": "s405",
+  "videoId": "daily-s405",
+  "title": "Set 405",
+  "madeAt": "2026-12-26",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "안녕하세요, 부엌 싱크대가 또 새요. 지난번에 보내 주신 분은 친절하긴 했는데, 그냥 테이프만 붙여 놓고 가신 것 같아요. 며칠은 밑에 양동이 받쳐 놓고 지낼 수 있는데, 이번에는 제대로 된 배관공을 보내 주시겠어요?",
+      "text": "Hey, the kitchen sink's leaking again. The guy you sent last time was nice, but I think he just put tape on it. I can live with a bucket under there for a couple days, but could you get a real plumber this time?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Sink's leaking again. Last guy was nice, but I'm pretty sure he just taped it up. I'm okay with a bucket for a couple days, but can you send an actual plumber this time?"
+        },
+        {
+          "style": "formal",
+          "text": "Hello, I am writing to let you know that the kitchen sink is leaking again. The man you sent last time was very pleasant, but I believe he only put tape on it. I can manage with a bucket under it for a couple of days, but could you please send a qualified plumber this time?"
+        }
+      ],
+      "note": "**live with**는 마음에 쏙 들지는 않아도 그 정도는 참고 지낼 수 있다는 뜻입니다. 불편하지만 당분간 괜찮다고 할 때 I can live with 뒤에 그 대상을 붙여 말합니다.",
+      "situation": "집주인이랑 고장 난 것 고쳐 달라고 얘기하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "어머, 이게 얼마 만이야! 지난번에 봤을 때 너 그 일자리 때문에 캘리포니아로 이사 가기 직전이었잖아. 결국 갔어, 아니면 마음이 바뀌었어?",
+      "text": "Oh my god, it's been forever! Last time I saw you, you were about to move to California for that job. Did you end up going, or did you change your mind?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "No way, I haven't seen you in ages! Weren't you about to move to California for that job? So did you go, or did you end up staying?"
+        },
+        {
+          "style": "formal",
+          "text": "My goodness, it has been such a long time! When I last saw you, you were about to move to California for that position. Did you go in the end, or did you change your mind?"
+        }
+      ],
+      "note": "**end up going**은 이런저런 과정 끝에 결국 가게 됐다는 뜻입니다. end up 뒤에는 동사의 ing 꼴이 옵니다. **it's been forever**는 정말 오랜만에 만났을 때 하는 인사입니다.",
+      "situation": "오랜만에 만난 친구한테 근황 묻기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "네가 금요일 밤이나 돼야 올 수 있으면, 내가 목요일에 혼자 먼저 비행기 타고 가 있을 테니까 거기서 만나는 게 어때? 하루 혼자 있는 건 괜찮아. 그냥 네 일정이 확실해질 때까지는 아무것도 예약하고 싶지 않아서 그래.",
+      "text": "If you can't get there till Friday night, why don't I just fly out Thursday by myself and you meet me there? I don't mind a day alone, I just don't wanna book anything until you're sure.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "So you can't make it till Friday night? How about I fly out Thursday and just see you there? I'm fine on my own for a day, but I'm not booking anything till you know for sure."
+        },
+        {
+          "style": "formal",
+          "text": "If you are unable to arrive until Friday night, perhaps I could fly out on Thursday by myself and you could meet me there. I do not mind spending a day alone, but I would prefer not to book anything until you are certain."
+        }
+      ],
+      "note": "**why don't I**는 이유를 묻는 말이 아니라 내가 이렇게 하면 어떻겠냐고 제안하는 말입니다. **can't get there till Friday night**처럼 can't와 till을 같이 쓰면 그때가 돼야 도착할 수 있다는 뜻이 됩니다.",
+      "situation": "친구랑 여행 일정 맞추기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "어제 애들 데리고 바닷가에 가기로 했었는데, 바람이 너무 심해져서 반쯤 가다가 차를 돌려 볼링 치러 갔어. 그런데 이제 애들이 주말마다 볼링 치러 가자고 하네. 뭐, 결국 잘된 거지.",
+      "text": "We were supposed to take the kids to the beach yesterday, but it got so windy that we turned around halfway there and went bowling. And now they wanna go bowling every weekend, so I guess it worked out.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Yesterday was gonna be a beach day with the kids, but it got crazy windy, so we turned around and went bowling. Now they wanna go every weekend, so hey, it all worked out."
+        },
+        {
+          "style": "formal",
+          "text": "We had planned to take the children to the beach yesterday, but it became so windy that we turned back halfway there and went bowling instead. Now they would like to go bowling every weekend, so I suppose it turned out well."
+        }
+      ],
+      "note": "**were supposed to**는 원래 그러기로 했는데 그렇게 되지 않았을 때 자주 씁니다. **worked out**은 계획과는 달라졌어도 결국 일이 잘 풀렸다는 뜻입니다.",
+      "situation": "날씨 때문에 계획 바꾼 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "트럭에 치인 것 같아. 한 여섯 달 동안 운동을 안 했으니까 살살 했어야 했는데, 트레이너가 자꾸 잘하고 있다고 하니까 계속했지. 이제는 웃기만 해도 배가 당겨서 아파.",
+      "text": "I feel like I got hit by a truck. I hadn't worked out in like six months, and I should've taken it easy, but the trainer kept saying I was doing great, so I kept going. Now I can't even laugh without my stomach hurting.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Ugh, I'm so sore. It was my first workout in like six months and I should've gone easy, but the trainer kept telling me I was doing great, so I didn't stop. Now it hurts just to laugh."
+        },
+        {
+          "style": "formal",
+          "text": "I feel as though I have been hit by a truck. I had not exercised in about six months, and I should have taken it easy, but the trainer kept telling me that I was doing very well, so I continued. Now I cannot even laugh without my stomach hurting."
+        }
+      ],
+      "note": "**should've taken it easy**는 살살 했어야 했는데 그러지 않았다고 후회하는 말입니다. take it easy가 무리하지 않고 살살 한다는 뜻입니다. **got hit by a truck**은 온몸이 쑤시고 녹초가 됐을 때 쓰는 과장된 표현입니다.",
+      "situation": "오랜만에 운동했다가 몸살 난 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "1번 casual: text와 거의 같고 오히려 더 길어서, 더 짧고 축약된 구어로 고쳤습니다.",
+    "2번 casual: 뒷부분이 text와 그대로 겹쳐서 말투가 다르게 다시 썼습니다.",
+    "3번 casual: text와 문장 구조가 똑같아서 더 짧은 구어로 고쳤습니다.",
+    "3번 한국어: '먼저 비행기 타고 가고 넌 거기서 만나는 게'가 앞뒤 호응이 안 맞아 자연스럽게 고쳤습니다.",
+    "4번 casual: 뒷부분이 text와 겹쳐서 더 짧게 고쳤습니다.",
+    "4번 한국어: '그러니까 결과적으로는 잘된 것 같아'가 번역투라 말하듯이 고쳤습니다.",
+    "5번 casual: text와 거의 같아서 더 짧은 구어로 고쳤습니다.",
+    "5번 한국어: '배가 아파'는 배탈로 읽힐 수 있어 근육통으로 들리게 '배가 당겨'로 고쳤습니다.",
+    "5번 note: 별표로 감싼 take it easy가 문장에 그 꼴로 나오지 않아, 실제로 나오는 should've taken it easy만 감쌌습니다."
+  ]
+}

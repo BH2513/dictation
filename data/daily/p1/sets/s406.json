@@ -1,0 +1,116 @@
+{
+  "setId": "s406",
+  "videoId": "daily-s406",
+  "title": "Set 406",
+  "madeAt": "2026-12-26",
+  "source": "daily",
+  "sentences": [
+    {
+      "i": 0,
+      "ko": "기침 때문에 드디어 병원에 갔는데, 알고 보니 그냥 알레르기래요. 한 시간 반이나 기다려서 들은 말이 창문 열어 놓고 자지 말라는 거였어요.",
+      "text": "I finally went to the doctor about my cough, and it turns out it's just allergies. I waited an hour and a half for her to tell me to stop sleeping with the window open.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "So I finally got my cough checked out, and it's just allergies. An hour and a half in the waiting room, and she just tells me to quit sleeping with the window open."
+        },
+        {
+          "style": "formal",
+          "text": "I finally saw the doctor about my cough, and it appears that it is only allergies. I waited an hour and a half for her to advise me to stop sleeping with the window open."
+        }
+      ],
+      "note": "**it turns out**은 알고 보니 그렇더라는 뜻으로, 예상과 다른 결과를 전할 때 씁니다. **with the window open**처럼 with 뒤에 물건과 상태를 이어 붙이면 창문을 열어 둔 채로라는 말이 됩니다.",
+      "situation": "병원 갔다 온 얘기 가볍게 하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 1,
+      "ko": "혹시 제 택배 상자 하나 받으셨어요? 화요일에 배송됐다고 나오는데 저희 집 문 앞에는 없고, 업체에서는 자꾸 하루만 더 기다려 보래요. 그냥 하나 더 사면 되는데, 엄마 생신 선물인 데다 지금은 품절이에요.",
+      "text": "Did you get a box of mine by any chance? It says it was delivered on Tuesday, but it's not at my door, and the company keeps telling me to wait one more day. I'd just buy another one, but it's my mom's birthday present and they're sold out now.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Hey, you didn't end up with a box of mine, did you? It says it came Tuesday, but there's nothing at my door, and they keep telling me to give it one more day. I'd just get another one, but it's for my mom's birthday and they're sold out."
+        },
+        {
+          "style": "formal",
+          "text": "Would you happen to have received a box of mine? It is listed as delivered on Tuesday, but it is not at my door, and the company keeps telling me to wait one more day. I would simply buy another one, but it is my mother's birthday present and it is now sold out."
+        }
+      ],
+      "note": "**by any chance**는 혹시라는 뜻으로, 조심스럽게 물어볼 때 붙입니다. **keeps telling me to**는 자꾸 나한테 어떻게 하라고 한다는 말로, 같은 말을 되풀이해 들어 답답할 때 잘 씁니다.",
+      "situation": "택배가 안 와서 답답한 얘기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 2,
+      "ko": "이사 도와주고 싶은데 이번 주 토요일은 진짜 안 돼. 형이랑 한 약속을 벌써 두 번이나 취소했거든. 또 그러면 나 진짜 형한테 죽어. 대신 일요일에 들러서 짐 푸는 건 도와줄 수 있어.",
+      "text": "I'd love to help you move, but I really can't this Saturday. I've already canceled on my brother twice, and if I do it again, he's gonna kill me. I could come by Sunday and help you unpack, though.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Ugh, I wish I could help you move, but I can't do this Saturday. I already bailed on my brother twice, and he's gonna kill me if I do it again. I can come by Sunday and help you unpack, though."
+        },
+        {
+          "style": "formal",
+          "text": "I would be very glad to help you move, but I am afraid I am unable to this Saturday. I have already canceled on my brother twice, and he will be furious with me if I do so again. I could, however, come by on Sunday and help you unpack."
+        }
+      ],
+      "note": "**canceled on my brother**처럼 cancel on 뒤에 사람을 쓰면 그 사람과 한 약속을 취소했다는 뜻입니다. casual의 **bailed on**도 같은 상황에서 쓰는데, 약속을 펑크 냈다는 느낌이 더 강합니다.",
+      "situation": "친구 부탁을 부드럽게 거절하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 3,
+      "ko": "이 소파 괜히 샀나 싶어. 매장에서 볼 땐 정말 좋아 보였는데, 앉는 자리가 너무 깊어서 발이 바닥에 닿지도 않아. 반품하고 싶은데, 가지러 오는 데만 200달러를 달래.",
+      "text": "I kind of wish I hadn't bought this couch. It looked great in the store, but it's so deep that my feet don't even touch the floor. I'd take it back, but they want two hundred dollars just to come pick it up.",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "I'm kinda sorry I got this couch. Looked great in the store, but it's so deep my feet don't even touch the floor. I'd return it, but they want two hundred bucks just to come get it."
+        },
+        {
+          "style": "formal",
+          "text": "I somewhat regret buying this couch. It looked wonderful in the store, but it is so deep that my feet do not even touch the floor. I would return it, but they charge two hundred dollars simply to come and collect it."
+        }
+      ],
+      "note": "**I kind of wish I hadn't**는 이미 한 일을 두고 괜히 그랬나 싶다고 살짝 후회할 때 씁니다. **take it back**은 여기서 산 물건을 반품한다는 뜻입니다.",
+      "situation": "새로 산 물건이 후회된다고 말하기",
+      "start": null,
+      "end": null,
+      "recording": null
+    },
+    {
+      "i": 4,
+      "ko": "네, 일도 잘되고 다 좋아요. 요즘 좀 바쁘긴 했는데 아빠가 걱정하실 일은 아니에요. 아무튼 두 분은 이번 주말에 뭐 하셨어요?",
+      "text": "Yeah, work's good, everything's good. It's been a little busy, but it's nothing you need to worry about, Dad. Anyway, what did you guys do this weekend?",
+      "alts": [
+        {
+          "style": "casual",
+          "text": "Oh, work's fine, it's all good. Kinda busy lately, but nothing to worry about, Dad. So what'd you guys get up to this weekend?"
+        },
+        {
+          "style": "formal",
+          "text": "Yes, work is going well, and everything is fine. It has been a little busy, but it is nothing you need to worry about, Dad. In any case, what did the two of you do this weekend?"
+        }
+      ],
+      "note": "**it's nothing you need to worry about**은 걱정할 일이 아니라고 상대를 안심시키는 말입니다. **Anyway**는 하던 이야기를 접고 화제를 돌릴 때 문장 앞에 붙입니다.",
+      "situation": "부모님 안부 전화에서 잘 지낸다고 둘러대기",
+      "start": null,
+      "end": null,
+      "recording": null
+    }
+  ],
+  "reviewed": [
+    "2번 casual: text보다 길고 뒷부분이 거의 겹쳐서 더 짧은 구어로 줄였습니다.",
+    "2번 formal: keeps asking은 계속 기다리라고만 한다는 답답함을 눅여서 keeps telling으로 되돌렸습니다.",
+    "3번 한국어: 형이 날 죽이려고 할 거야는 번역투라 나 진짜 형한테 죽어로 고쳤습니다.",
+    "4번 note: take it back을 가게에 도로 가져간다고만 설명하면 업체가 가지러 온다는 내용과 어긋나 보여서, 산 물건을 반품한다는 뜻으로 고쳤습니다.",
+    "5번 formal: 요즘 원어민은 아버지를 Father라고 거의 부르지 않아 Dad로 고쳤습니다."
+  ]
+}
